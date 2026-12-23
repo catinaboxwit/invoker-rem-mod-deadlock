@@ -1,0 +1,300 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	VrfExportedSound = 
+	{
+		_class = "CVoiceContainerDefault"
+		m_vSound = 
+		{
+			m_nRate = 44100
+			m_nFormat = "MP3"
+			m_nChannels = 2
+			m_nLoopStart = -1
+			m_nSampleCount = 58162
+			m_flDuration = 1.318866
+			m_Sentences = [  ]
+			m_nStreamingSize = 21998
+			m_nSeekTable = [  ]
+			m_nLoopEnd = 0
+			m_encodedHeader = #[  ]
+		}
+		m_pEnvelopeAnalyzer = 
+		{
+			_class = "CVoiceContainerEnvelopeAnalyzer"
+			m_bRegenerateCurveOnCompile = true
+			m_curve = 
+			{
+				m_spline = 
+				[
+					{
+						x = 0.0
+						y = 0.013454
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.995066
+					},
+					{
+						x = 0.05
+						y = 0.063207
+						m_flSlopeIncoming = 0.995066
+						m_flSlopeOutgoing = 1.275427
+					},
+					{
+						x = 0.1
+						y = 0.126978
+						m_flSlopeIncoming = 1.275427
+						m_flSlopeOutgoing = 0.647863
+					},
+					{
+						x = 0.15
+						y = 0.159371
+						m_flSlopeIncoming = 0.647863
+						m_flSlopeOutgoing = -0.474329
+					},
+					{
+						x = 0.2
+						y = 0.135655
+						m_flSlopeIncoming = -0.474329
+						m_flSlopeOutgoing = -0.229545
+					},
+					{
+						x = 0.25
+						y = 0.124178
+						m_flSlopeIncoming = -0.229545
+						m_flSlopeOutgoing = -1.307018
+					},
+					{
+						x = 0.3
+						y = 0.058827
+						m_flSlopeIncoming = -1.307018
+						m_flSlopeOutgoing = -0.061594
+					},
+					{
+						x = 0.35
+						y = 0.055747
+						m_flSlopeIncoming = -0.061594
+						m_flSlopeOutgoing = -0.806325
+					},
+					{
+						x = 0.4
+						y = 0.015431
+						m_flSlopeIncoming = -0.806325
+						m_flSlopeOutgoing = -0.308615
+					},
+					{
+						x = 0.45
+						y = 0.0
+						m_flSlopeIncoming = -0.308615
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.5
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.55
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.6
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.65
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.7
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.75
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.8
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.85
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.9
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 0.95
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.0
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.05
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.1
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.15
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.2
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+					{
+						x = 1.25
+						y = 0.0
+						m_flSlopeIncoming = 0.0
+						m_flSlopeOutgoing = 0.0
+					},
+				]
+				m_tangents = 
+				[
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+					{
+						m_nIncomingTangent = "CURVE_TANGENT_LINEAR"
+						m_nOutgoingTangent = "CURVE_TANGENT_LINEAR"
+					},
+				]
+				m_vDomainMins = [ 0.0, 0.0 ]
+				m_vDomainMaxs = [ 1.318866, 1.0 ]
+			}
+			m_mode = "RMS"
+			m_fAnalysisWindowMs = 50.0
+			m_flThreshold = 0.01
+		}
+	}
+}

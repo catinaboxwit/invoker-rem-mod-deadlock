@@ -1,0 +1,32 @@
+[
+  {
+    "name": "quas",
+    "idle": "invoker_quas_idle",
+    "start": 0,
+    "end": 159,
+    "fps": 30,
+    "scale": 0.06465203360263408,
+    "bounding_radius_m_all_frames": 0.03281262523302102,
+    "root_translation_removed": true
+  },
+  {
+    "name": "wex",
+    "idle": "invoker_wex_idle",
+    "start": 0,
+    "end": 199,
+    "fps": 30,
+    "scale": 0.059188859632250936,
+    "bounding_radius_m_all_frames": 0.03067354903358021,
+    "root_translation_removed": true
+  },
+  {
+    "name": "exort",
+    "idle": "invoker_exort_idle",
+    "start": 0,
+    "end": 199,
+    "fps": 30,
+    "scale": 0.0552269322690845,
+    "bounding_radius_m_all_frames": 0.03269515021799126,
+    "root_translation_removed": true
+  }
+]

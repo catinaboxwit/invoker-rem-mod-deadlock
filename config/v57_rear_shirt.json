@@ -1,0 +1,1666 @@
+{
+  "rear_source_positions": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1949,
+    1950,
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1972,
+    1974,
+    1975,
+    1976,
+    1977,
+    1978,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1994,
+    1995,
+    2000,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2083,
+    2084,
+    2085,
+    2090,
+    2091,
+    2092,
+    2093,
+    2094,
+    2095,
+    2096,
+    2097,
+    2098,
+    2099,
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    2123,
+    2124,
+    2125,
+    2126,
+    2127,
+    2128,
+    2129,
+    2130,
+    2131,
+    2132,
+    2133,
+    2134,
+    2135,
+    2136,
+    2137,
+    2138,
+    2139,
+    2140,
+    2141,
+    2142,
+    2143,
+    2144,
+    2145,
+    2155,
+    2156,
+    2164,
+    2165,
+    2166,
+    2167,
+    2168,
+    2169,
+    2170,
+    2171,
+    2187,
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2197,
+    2198,
+    2199,
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2213,
+    2459,
+    2460,
+    2461,
+    2462,
+    2507,
+    2516,
+    2517,
+    2518,
+    2519,
+    2520,
+    2521,
+    2522,
+    2523,
+    2530,
+    2532,
+    2533,
+    2534,
+    2535,
+    2536,
+    2545,
+    2546,
+    2547,
+    2548,
+    2549,
+    2552,
+    2553,
+    2558,
+    2567,
+    2568,
+    2569,
+    2570,
+    2571,
+    2572,
+    2573,
+    2574,
+    2575,
+    2576,
+    2577,
+    2578,
+    2582,
+    2583,
+    2584,
+    2585,
+    2586,
+    2587,
+    2588,
+    2589,
+    2590,
+    2591,
+    2592,
+    2593,
+    2594,
+    2595,
+    2596,
+    2597,
+    2641,
+    2642,
+    2643,
+    2648,
+    2649,
+    2650,
+    2651,
+    2652,
+    2653,
+    2654,
+    2655,
+    2656,
+    2657,
+    2658,
+    2659,
+    2660,
+    2661,
+    2662,
+    2663,
+    2664,
+    2665,
+    2666,
+    2667,
+    2668,
+    2669,
+    2670,
+    2681,
+    2682,
+    2683,
+    2684,
+    2685,
+    2686,
+    2687,
+    2688,
+    2689,
+    2690,
+    2691,
+    2692,
+    2693,
+    2694,
+    2695,
+    2696,
+    2697,
+    2698,
+    2699,
+    2700,
+    2701,
+    2702,
+    2703,
+    2713,
+    2714,
+    2722,
+    2723,
+    2724,
+    2725,
+    2726,
+    2727,
+    2728,
+    2729,
+    2745,
+    2748,
+    2749,
+    2750,
+    2751,
+    2752,
+    2753,
+    2754,
+    2755,
+    2756,
+    2757,
+    2758,
+    2759,
+    2760,
+    2761,
+    2762,
+    2763,
+    2764,
+    2765,
+    2766,
+    2767,
+    2768,
+    2771
+  ],
+  "release_samples": [
+    {
+      "id": 1901,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004001354320624928
+    },
+    {
+      "id": 1902,
+      "release": 0.012655699254055009,
+      "distance_from_belt_plane_m": 0.005903330604208723
+    },
+    {
+      "id": 1903,
+      "release": 0.004625518296327331,
+      "distance_from_belt_plane_m": 0.0021998048013338045
+    },
+    {
+      "id": 1904,
+      "release": 0.019773705022442516,
+      "distance_from_belt_plane_m": 0.0036367535230548143
+    },
+    {
+      "id": 1949,
+      "release": 1.0,
+      "distance_from_belt_plane_m": 0.11721698339803327
+    },
+    {
+      "id": 1950,
+      "release": 0.42060399569590234,
+      "distance_from_belt_plane_m": 0.07043897937223992
+    },
+    {
+      "id": 1958,
+      "release": 0.042879318932060186,
+      "distance_from_belt_plane_m": 0.08317932603218631
+    },
+    {
+      "id": 1959,
+      "release": 0.0005720246628411982,
+      "distance_from_belt_plane_m": 0.03626318806079726
+    },
+    {
+      "id": 1960,
+      "release": 0.006335598558313677,
+      "distance_from_belt_plane_m": 0.02217951805879842
+    },
+    {
+      "id": 1961,
+      "release": 0.0013826012034138446,
+      "distance_from_belt_plane_m": 0.0012970291006744739
+    },
+    {
+      "id": 1962,
+      "release": 0.012655699254055009,
+      "distance_from_belt_plane_m": 0.005903330604208723
+    },
+    {
+      "id": 1963,
+      "release": 0.005983502153143607,
+      "distance_from_belt_plane_m": 0.04971969293490158
+    },
+    {
+      "id": 1964,
+      "release": 0.23862691692534205,
+      "distance_from_belt_plane_m": 0.08858083756471119
+    },
+    {
+      "id": 1965,
+      "release": 0.7763938046694695,
+      "distance_from_belt_plane_m": 0.09154675400500839
+    },
+    {
+      "id": 1972,
+      "release": 0.0013826012034138446,
+      "distance_from_belt_plane_m": 0.0012970291006744739
+    },
+    {
+      "id": 1974,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004001354320624928
+    },
+    {
+      "id": 1975,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.01381822852884046
+    },
+    {
+      "id": 1976,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.020993265955298046
+    },
+    {
+      "id": 1977,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.047114619965998694
+    },
+    {
+      "id": 1978,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.02522165553621203
+    },
+    {
+      "id": 1987,
+      "release": 0.004625518296327331,
+      "distance_from_belt_plane_m": 0.0021998048013338045
+    },
+    {
+      "id": 1988,
+      "release": 0.004392303754845124,
+      "distance_from_belt_plane_m": 0.0030202578268175295
+    },
+    {
+      "id": 1989,
+      "release": 0.019897256147529636,
+      "distance_from_belt_plane_m": 0.005240459256888763
+    },
+    {
+      "id": 1990,
+      "release": 0.019773705022442516,
+      "distance_from_belt_plane_m": 0.0036367535230548143
+    },
+    {
+      "id": 1991,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.008482097375382358
+    },
+    {
+      "id": 1994,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004401763920776125
+    },
+    {
+      "id": 1995,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.008482097375382358
+    },
+    {
+      "id": 2000,
+      "release": 0.7652123544164954,
+      "distance_from_belt_plane_m": 0.08802103849063753
+    },
+    {
+      "id": 2009,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.028483681411960726
+    },
+    {
+      "id": 2010,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.042311996572324706
+    },
+    {
+      "id": 2011,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.012119620838653089
+    },
+    {
+      "id": 2012,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.01619006091147973
+    },
+    {
+      "id": 2013,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00039724917496342105
+    },
+    {
+      "id": 2014,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005365511068050055
+    },
+    {
+      "id": 2015,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.01619006091147973
+    },
+    {
+      "id": 2016,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.012119620838653089
+    },
+    {
+      "id": 2017,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0016994524937343214
+    },
+    {
+      "id": 2018,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015078414593670209
+    },
+    {
+      "id": 2019,
+      "release": 0.14835192044167406,
+      "distance_from_belt_plane_m": 0.05654856736947317
+    },
+    {
+      "id": 2020,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015078414593670209
+    },
+    {
+      "id": 2024,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.006235010871320723
+    },
+    {
+      "id": 2025,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004401763920776125
+    },
+    {
+      "id": 2026,
+      "release": 0.019016704404832437,
+      "distance_from_belt_plane_m": 0.020653730659561997
+    },
+    {
+      "id": 2027,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0196061044209776
+    },
+    {
+      "id": 2028,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.006235010871320723
+    },
+    {
+      "id": 2029,
+      "release": 0.019897256147529636,
+      "distance_from_belt_plane_m": 0.005240459256888763
+    },
+    {
+      "id": 2030,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022118490705583804
+    },
+    {
+      "id": 2031,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.01294768826686088
+    },
+    {
+      "id": 2032,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015299751314477306
+    },
+    {
+      "id": 2033,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00034670969644945426
+    },
+    {
+      "id": 2034,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00039724917496342105
+    },
+    {
+      "id": 2035,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022118490705583804
+    },
+    {
+      "id": 2036,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00034670969644945426
+    },
+    {
+      "id": 2037,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005365511068050055
+    },
+    {
+      "id": 2038,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0016994524937343214
+    },
+    {
+      "id": 2039,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00032422256164121865
+    },
+    {
+      "id": 2083,
+      "release": 0.08259868526811388,
+      "distance_from_belt_plane_m": 0.053276396841818674
+    },
+    {
+      "id": 2084,
+      "release": 0.01200122686225634,
+      "distance_from_belt_plane_m": 0.016672009160812518
+    },
+    {
+      "id": 2085,
+      "release": 0.004392303754845124,
+      "distance_from_belt_plane_m": 0.0030202578268175295
+    },
+    {
+      "id": 2090,
+      "release": 0.011497110600520357,
+      "distance_from_belt_plane_m": 0.11262040647802318
+    },
+    {
+      "id": 2091,
+      "release": 0.25270847240250993,
+      "distance_from_belt_plane_m": 0.114991069123423
+    },
+    {
+      "id": 2092,
+      "release": 0.10634854963029088,
+      "distance_from_belt_plane_m": 0.07377817838647749
+    },
+    {
+      "id": 2093,
+      "release": 0.3014852285458119,
+      "distance_from_belt_plane_m": 0.07968037920342103
+    },
+    {
+      "id": 2094,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1342543781438042
+    },
+    {
+      "id": 2095,
+      "release": 0.44791050292174595,
+      "distance_from_belt_plane_m": 0.09366433703283122
+    },
+    {
+      "id": 2096,
+      "release": 0.36924076366073183,
+      "distance_from_belt_plane_m": 0.08563681261844203
+    },
+    {
+      "id": 2097,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.12680347742587028
+    },
+    {
+      "id": 2098,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1345066735022955
+    },
+    {
+      "id": 2099,
+      "release": 0.4492699840668356,
+      "distance_from_belt_plane_m": 0.0938030595986567
+    },
+    {
+      "id": 2100,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00980109453252398
+    },
+    {
+      "id": 2101,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00032422256164121865
+    },
+    {
+      "id": 2102,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0073732894285902795
+    },
+    {
+      "id": 2103,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00018057487769690406
+    },
+    {
+      "id": 2104,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00018057487769690406
+    },
+    {
+      "id": 2105,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022622390880845944
+    },
+    {
+      "id": 2106,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022622390880845944
+    },
+    {
+      "id": 2107,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014343904655488238
+    },
+    {
+      "id": 2108,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014343904655488238
+    },
+    {
+      "id": 2109,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.048471479283558716
+    },
+    {
+      "id": 2110,
+      "release": 0.19193810082827903,
+      "distance_from_belt_plane_m": 0.05877235208307546
+    },
+    {
+      "id": 2111,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014167287848106613
+    },
+    {
+      "id": 2112,
+      "release": 0.35898486359675175,
+      "distance_from_belt_plane_m": 0.06729514610187509
+    },
+    {
+      "id": 2123,
+      "release": 0.2839336049893652,
+      "distance_from_belt_plane_m": 0.06346600025455945
+    },
+    {
+      "id": 2124,
+      "release": 0.4156772102323312,
+      "distance_from_belt_plane_m": 0.07018761276695568
+    },
+    {
+      "id": 2125,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015031024527573267
+    },
+    {
+      "id": 2126,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015029521278209057
+    },
+    {
+      "id": 2127,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 8.936167916751003e-09
+    },
+    {
+      "id": 2128,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015031024527573267
+    },
+    {
+      "id": 2129,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014167287848106613
+    },
+    {
+      "id": 2130,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005329118637930064
+    },
+    {
+      "id": 2131,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 8.936167916751003e-09
+    },
+    {
+      "id": 2132,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004908561837074499
+    },
+    {
+      "id": 2133,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015029521278209057
+    },
+    {
+      "id": 2134,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0007927327585436905
+    },
+    {
+      "id": 2135,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004908561837074499
+    },
+    {
+      "id": 2136,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005329118637930064
+    },
+    {
+      "id": 2137,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0026273296194544993
+    },
+    {
+      "id": 2138,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004467291963258624
+    },
+    {
+      "id": 2139,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0007927327585436905
+    },
+    {
+      "id": 2140,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1365064856313698
+    },
+    {
+      "id": 2141,
+      "release": 0.41810722407498546,
+      "distance_from_belt_plane_m": 0.09062318613010056
+    },
+    {
+      "id": 2142,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.13008997804530276
+    },
+    {
+      "id": 2143,
+      "release": 0.2615699898082297,
+      "distance_from_belt_plane_m": 0.07464999896002344
+    },
+    {
+      "id": 2144,
+      "release": 0.3678526958911863,
+      "distance_from_belt_plane_m": 0.08549517305012105
+    },
+    {
+      "id": 2145,
+      "release": 0.062077454921254244,
+      "distance_from_belt_plane_m": 0.05429361784910758
+    },
+    {
+      "id": 2155,
+      "release": 0.008504129009925806,
+      "distance_from_belt_plane_m": 0.03576435001527184
+    },
+    {
+      "id": 2156,
+      "release": 0.0004367203210378645,
+      "distance_from_belt_plane_m": 0.029723268490342347
+    },
+    {
+      "id": 2164,
+      "release": 0.017843710919934183,
+      "distance_from_belt_plane_m": 0.03829824499418516
+    },
+    {
+      "id": 2165,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.03485762678491788
+    },
+    {
+      "id": 2166,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.037004805489139536
+    },
+    {
+      "id": 2167,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.04260474727423247
+    },
+    {
+      "id": 2168,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.04097131754304778
+    },
+    {
+      "id": 2169,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.030531078430733993
+    },
+    {
+      "id": 2170,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.012087289113058286
+    },
+    {
+      "id": 2171,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015398091844635031
+    },
+    {
+      "id": 2187,
+      "release": 0.005990036327379066,
+      "distance_from_belt_plane_m": 0.12085077297464786
+    },
+    {
+      "id": 2190,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.13513855064065422
+    },
+    {
+      "id": 2191,
+      "release": 0.24898498219170564,
+      "distance_from_belt_plane_m": 0.12474635683942786
+    },
+    {
+      "id": 2192,
+      "release": 0.41679305637046066,
+      "distance_from_belt_plane_m": 0.1820603748029157
+    },
+    {
+      "id": 2193,
+      "release": 0.009864031296393117,
+      "distance_from_belt_plane_m": 0.1786322658064648
+    },
+    {
+      "id": 2194,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.14132330500580398
+    },
+    {
+      "id": 2195,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.18670077911249988
+    },
+    {
+      "id": 2196,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.13977008748491437
+    },
+    {
+      "id": 2197,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.14347867523539837
+    },
+    {
+      "id": 2198,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.13114049728709498
+    },
+    {
+      "id": 2199,
+      "release": 0.4272521850561107,
+      "distance_from_belt_plane_m": 0.09155634541388885
+    },
+    {
+      "id": 2200,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.17904861117374898
+    },
+    {
+      "id": 2201,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11875784309314058
+    },
+    {
+      "id": 2202,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.21362092477829964
+    },
+    {
+      "id": 2203,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.20094219132465557
+    },
+    {
+      "id": 2204,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11359091434570084
+    },
+    {
+      "id": 2205,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.15934035838281713
+    },
+    {
+      "id": 2206,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.21971209195336294
+    },
+    {
+      "id": 2207,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.20543103351929703
+    },
+    {
+      "id": 2208,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.19310701413458936
+    },
+    {
+      "id": 2209,
+      "release": 0.30119696061366247,
+      "distance_from_belt_plane_m": 0.18773323437092682
+    },
+    {
+      "id": 2210,
+      "release": 0.004021249567996408,
+      "distance_from_belt_plane_m": 0.18574667813382378
+    },
+    {
+      "id": 2213,
+      "release": 0.003120630451266665,
+      "distance_from_belt_plane_m": 0.011596222399393619
+    },
+    {
+      "id": 2459,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0012881432874201626
+    },
+    {
+      "id": 2460,
+      "release": 0.019773694766606068,
+      "distance_from_belt_plane_m": 0.009902838551527682
+    },
+    {
+      "id": 2461,
+      "release": 0.004625468380370655,
+      "distance_from_belt_plane_m": 0.0010834467428349481
+    },
+    {
+      "id": 2462,
+      "release": 0.012655678151244729,
+      "distance_from_belt_plane_m": 0.0044480022220453885
+    },
+    {
+      "id": 2507,
+      "release": 0.4511053666880522,
+      "distance_from_belt_plane_m": 0.07199517176979858
+    },
+    {
+      "id": 2516,
+      "release": 0.04546778334842487,
+      "distance_from_belt_plane_m": 0.08524389003746707
+    },
+    {
+      "id": 2517,
+      "release": 0.0005720193791558937,
+      "distance_from_belt_plane_m": 0.03740556979118986
+    },
+    {
+      "id": 2518,
+      "release": 0.006335595150944094,
+      "distance_from_belt_plane_m": 0.022410872809999594
+    },
+    {
+      "id": 2519,
+      "release": 0.0013825914046741673,
+      "distance_from_belt_plane_m": 0.0017554434524572615
+    },
+    {
+      "id": 2520,
+      "release": 0.012655678151244729,
+      "distance_from_belt_plane_m": 0.0044480022220453885
+    },
+    {
+      "id": 2521,
+      "release": 0.005983502153143607,
+      "distance_from_belt_plane_m": 0.049136945831404766
+    },
+    {
+      "id": 2522,
+      "release": 0.2493827409801758,
+      "distance_from_belt_plane_m": 0.09036587346620834
+    },
+    {
+      "id": 2523,
+      "release": 0.8294640336188345,
+      "distance_from_belt_plane_m": 0.09445643267290554
+    },
+    {
+      "id": 2530,
+      "release": 0.0013825914046741673,
+      "distance_from_belt_plane_m": 0.0017554434524572615
+    },
+    {
+      "id": 2532,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.011537604128325385
+    },
+    {
+      "id": 2533,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0012881432874201626
+    },
+    {
+      "id": 2534,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.023793938930596004
+    },
+    {
+      "id": 2535,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.04633778562596219
+    },
+    {
+      "id": 2536,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0189045892320569
+    },
+    {
+      "id": 2545,
+      "release": 0.004625468380370655,
+      "distance_from_belt_plane_m": 0.0010834467428349481
+    },
+    {
+      "id": 2546,
+      "release": 0.019773694766606068,
+      "distance_from_belt_plane_m": 0.009902838551527682
+    },
+    {
+      "id": 2547,
+      "release": 0.019897248549880505,
+      "distance_from_belt_plane_m": 0.012879829940780796
+    },
+    {
+      "id": 2548,
+      "release": 0.004392262328058844,
+      "distance_from_belt_plane_m": 0.008367079531131139
+    },
+    {
+      "id": 2549,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0056964345547021455
+    },
+    {
+      "id": 2552,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0056964345547021455
+    },
+    {
+      "id": 2553,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.011225053828832765
+    },
+    {
+      "id": 2558,
+      "release": 0.8223752067691706,
+      "distance_from_belt_plane_m": 0.09093751054944749
+    },
+    {
+      "id": 2567,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.026455192574048547
+    },
+    {
+      "id": 2568,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0412640101122041
+    },
+    {
+      "id": 2569,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.010660262790687602
+    },
+    {
+      "id": 2570,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013321799691201563
+    },
+    {
+      "id": 2571,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005669820888062893
+    },
+    {
+      "id": 2572,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.010660262790687602
+    },
+    {
+      "id": 2573,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013321799691201563
+    },
+    {
+      "id": 2574,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00048392423703380594
+    },
+    {
+      "id": 2575,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0010216084978942885
+    },
+    {
+      "id": 2576,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013234207042268353
+    },
+    {
+      "id": 2577,
+      "release": 0.14312818231100632,
+      "distance_from_belt_plane_m": 0.05628205011790849
+    },
+    {
+      "id": 2578,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013234207042268353
+    },
+    {
+      "id": 2582,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013610604749665134
+    },
+    {
+      "id": 2583,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.011225053828832765
+    },
+    {
+      "id": 2584,
+      "release": 0.019016706093079046,
+      "distance_from_belt_plane_m": 0.04676868442005655
+    },
+    {
+      "id": 2585,
+      "release": 0.019897248549880505,
+      "distance_from_belt_plane_m": 0.012879829940780796
+    },
+    {
+      "id": 2586,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013610604749665134
+    },
+    {
+      "id": 2587,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.03748805660127391
+    },
+    {
+      "id": 2588,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.002814643134928685
+    },
+    {
+      "id": 2589,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0001014431570535157
+    },
+    {
+      "id": 2590,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.011831879089850172
+    },
+    {
+      "id": 2591,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.017183532404097535
+    },
+    {
+      "id": 2592,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005669820888062893
+    },
+    {
+      "id": 2593,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00048392423703380594
+    },
+    {
+      "id": 2594,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0001014431570535157
+    },
+    {
+      "id": 2595,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.002814643134928685
+    },
+    {
+      "id": 2596,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0010216084978942885
+    },
+    {
+      "id": 2597,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0018032543178468918
+    },
+    {
+      "id": 2641,
+      "release": 0.06228763737423299,
+      "distance_from_belt_plane_m": 0.05221981123152902
+    },
+    {
+      "id": 2642,
+      "release": 0.012001198317924622,
+      "distance_from_belt_plane_m": 0.031274928112641764
+    },
+    {
+      "id": 2643,
+      "release": 0.004392262328058844,
+      "distance_from_belt_plane_m": 0.008367079531131139
+    },
+    {
+      "id": 2648,
+      "release": 0.011498709562892973,
+      "distance_from_belt_plane_m": 0.1786349833960616
+    },
+    {
+      "id": 2649,
+      "release": 0.21435945939298187,
+      "distance_from_belt_plane_m": 0.1292442646685294
+    },
+    {
+      "id": 2650,
+      "release": 0.2527136608534805,
+      "distance_from_belt_plane_m": 0.17123804434565532
+    },
+    {
+      "id": 2651,
+      "release": 0.49460851912529424,
+      "distance_from_belt_plane_m": 0.12374130867246208
+    },
+    {
+      "id": 2652,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1379220902148482
+    },
+    {
+      "id": 2653,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.16271081901517737
+    },
+    {
+      "id": 2654,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11372386692615671
+    },
+    {
+      "id": 2655,
+      "release": 0.44689920808137684,
+      "distance_from_belt_plane_m": 0.09356114368177315
+    },
+    {
+      "id": 2656,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11087500125488409
+    },
+    {
+      "id": 2657,
+      "release": 0.2600011127066971,
+      "distance_from_belt_plane_m": 0.07448990945986705
+    },
+    {
+      "id": 2658,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0018032543178468918
+    },
+    {
+      "id": 2659,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.006123362916436503
+    },
+    {
+      "id": 2660,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00100666721390269
+    },
+    {
+      "id": 2661,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00416114159175307
+    },
+    {
+      "id": 2662,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.00100666721390269
+    },
+    {
+      "id": 2663,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0010217866125056818
+    },
+    {
+      "id": 2664,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013245009697873567
+    },
+    {
+      "id": 2665,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0010217866125056818
+    },
+    {
+      "id": 2666,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.04794063373295693
+    },
+    {
+      "id": 2667,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013245009697873567
+    },
+    {
+      "id": 2668,
+      "release": 0.18546314458262836,
+      "distance_from_belt_plane_m": 0.05844199717258308
+    },
+    {
+      "id": 2669,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013441183803428625
+    },
+    {
+      "id": 2670,
+      "release": 0.36396311339571236,
+      "distance_from_belt_plane_m": 0.06754913843855676
+    },
+    {
+      "id": 2681,
+      "release": 0.28188122369258156,
+      "distance_from_belt_plane_m": 0.0633612869230909
+    },
+    {
+      "id": 2682,
+      "release": 0.4156772102323312,
+      "distance_from_belt_plane_m": 0.07018761276695568
+    },
+    {
+      "id": 2683,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014822382132246958
+    },
+    {
+      "id": 2684,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015029521278209057
+    },
+    {
+      "id": 2685,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022160201320390316
+    },
+    {
+      "id": 2686,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.013441183803428625
+    },
+    {
+      "id": 2687,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.014822382132246958
+    },
+    {
+      "id": 2688,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005776428222785124
+    },
+    {
+      "id": 2689,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0022160201320390316
+    },
+    {
+      "id": 2690,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004908561837074499
+    },
+    {
+      "id": 2691,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015029521278209057
+    },
+    {
+      "id": 2692,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004908561837074499
+    },
+    {
+      "id": 2693,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0007927327585436905
+    },
+    {
+      "id": 2694,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0005776428222785124
+    },
+    {
+      "id": 2695,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.0007927327585436905
+    },
+    {
+      "id": 2696,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.004467291963258624
+    },
+    {
+      "id": 2697,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.001479513883478334
+    },
+    {
+      "id": 2698,
+      "release": 0.3665844108125581,
+      "distance_from_belt_plane_m": 0.08536575620536307
+    },
+    {
+      "id": 2699,
+      "release": 0.08955745801051261,
+      "distance_from_belt_plane_m": 0.057097699796991086
+    },
+    {
+      "id": 2700,
+      "release": 0.21985442787642068,
+      "distance_from_belt_plane_m": 0.0703933089669817
+    },
+    {
+      "id": 2701,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.04977098912457262
+    },
+    {
+      "id": 2702,
+      "release": 0.3678526958911863,
+      "distance_from_belt_plane_m": 0.08549517305012105
+    },
+    {
+      "id": 2703,
+      "release": 0.062077454921254244,
+      "distance_from_belt_plane_m": 0.05429361784910758
+    },
+    {
+      "id": 2713,
+      "release": 0.0020676742995648883,
+      "distance_from_belt_plane_m": 0.05762154399089647
+    },
+    {
+      "id": 2714,
+      "release": 0.0930188792151757,
+      "distance_from_belt_plane_m": 0.07028176673496023
+    },
+    {
+      "id": 2722,
+      "release": 0.2457827749179016,
+      "distance_from_belt_plane_m": 0.07606974352987439
+    },
+    {
+      "id": 2723,
+      "release": 0.1151241210818269,
+      "distance_from_belt_plane_m": 0.05970654296753336
+    },
+    {
+      "id": 2724,
+      "release": 0.029346453411936004,
+      "distance_from_belt_plane_m": 0.05095371973591184
+    },
+    {
+      "id": 2725,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.039323419021309425
+    },
+    {
+      "id": 2726,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.02528709119521355
+    },
+    {
+      "id": 2727,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.016561982542094122
+    },
+    {
+      "id": 2728,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.007210962197914672
+    },
+    {
+      "id": 2729,
+      "release": 0.02,
+      "distance_from_belt_plane_m": 0.015398091844635031
+    },
+    {
+      "id": 2745,
+      "release": 0.0059912787350691575,
+      "distance_from_belt_plane_m": 0.18532232016218803
+    },
+    {
+      "id": 2748,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1673151105343299
+    },
+    {
+      "id": 2749,
+      "release": 0.41679879223834365,
+      "distance_from_belt_plane_m": 0.21057727398184617
+    },
+    {
+      "id": 2750,
+      "release": 0.24899035480897333,
+      "distance_from_belt_plane_m": 0.17832905452226122
+    },
+    {
+      "id": 2751,
+      "release": 0.00986623603565468,
+      "distance_from_belt_plane_m": 0.2308636393373562
+    },
+    {
+      "id": 2752,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.14181576819167135
+    },
+    {
+      "id": 2753,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.19246257887468804
+    },
+    {
+      "id": 2754,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11372495282515427
+    },
+    {
+      "id": 2755,
+      "release": 0.5034716574125896,
+      "distance_from_belt_plane_m": 0.09933384259312139
+    },
+    {
+      "id": 2756,
+      "release": 0.3209310820169292,
+      "distance_from_belt_plane_m": 0.0807072532670336
+    },
+    {
+      "id": 2757,
+      "release": 0.4272521850561107,
+      "distance_from_belt_plane_m": 0.09155634541388885
+    },
+    {
+      "id": 2758,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.12424569449478717
+    },
+    {
+      "id": 2759,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11875784309314058
+    },
+    {
+      "id": 2760,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1453432265084813
+    },
+    {
+      "id": 2761,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.16706330107155393
+    },
+    {
+      "id": 2762,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11359091434570084
+    },
+    {
+      "id": 2763,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.11262247066628367
+    },
+    {
+      "id": 2764,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.15148096104509456
+    },
+    {
+      "id": 2765,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.1715531331359546
+    },
+    {
+      "id": 2766,
+      "release": 0.51,
+      "distance_from_belt_plane_m": 0.19763314429777423
+    },
+    {
+      "id": 2767,
+      "release": 0.30120417245260195,
+      "distance_from_belt_plane_m": 0.21827495891164472
+    },
+    {
+      "id": 2768,
+      "release": 0.004022651966347826,
+      "distance_from_belt_plane_m": 0.23459922893816257
+    },
+    {
+      "id": 2771,
+      "release": 0.003120599128634862,
+      "distance_from_belt_plane_m": 0.01996962214071396
+    }
+  ],
+  "reference_belt_half_width_m": 0.05,
+  "deep_waist_release_gain": 0.02,
+  "rear_depth_fade_m": 0.05,
+  "gain_above_belt": 1.0,
+  "gain_below_belt": 0.5,
+  "release_fade_m": 0.05,
+  "reference_waist_height_m": 0.4653288627748699,
+  "shirt_skin_reference": 46,
+  "standing_pose_max_error_m": 2.254873622441467e-16,
+  "cape_and_all_physics_unchanged": true
+}

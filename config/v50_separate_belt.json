@@ -1,0 +1,27 @@
+{
+  "reference_animation": "weapon_stand_idle at time 0; mesh fitted in animated space and bound back to source",
+  "reference_waist_height_m": 0.4653288627748699,
+  "original_shirt_source_build": 46,
+  "shirt_reference_shape_preserved_without_enlargement": true,
+  "shirt_waist_anchor_vertices": 444,
+  "waist_skin_field": {
+    "pelvis": 0.4,
+    "spine_0": 0.6
+  },
+  "separate_render_file": "models/invoker_rem/belt50/separate_belt.dmx",
+  "accessory_meshes": [
+    "Leather_Belt50",
+    "Gold_Buckle50"
+  ],
+  "leather_surface_vertices": 128,
+  "outer_triangles": 128,
+  "solid_triangles": 512,
+  "boundary_edges_closed": 128,
+  "leather_thickness_m": 0.002,
+  "outer_clearance_m": 0.006,
+  "actual_shirt_ray_hits": 128,
+  "max_leather_radial_shift_m": 0.036113303000183235,
+  "buckle_forward_shift_m": 0.042131487848077256,
+  "buckle_removed_from_original_shoulder_mesh": true,
+  "no_bones_added": true
+}

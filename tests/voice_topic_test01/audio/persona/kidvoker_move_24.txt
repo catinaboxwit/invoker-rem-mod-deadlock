@@ -1,0 +1,20 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD hwɑ 0.000 0.608
+	{
+		104 h 0.000 0.544 1
+		119 w 0.544 0.560 1
+		593 ɑ 0.560 0.608 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

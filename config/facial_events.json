@@ -1,0 +1,192 @@
+{
+  "default": "Idle_Smile",
+  "events": {
+    "ranged": {
+      "action": "FaceEvent_Ranged",
+      "priority": 50,
+      "duration_seconds": 1.5,
+      "fade_in_frames": 2,
+      "fade_out_frames": 8
+    },
+    "cast": {
+      "action": "FaceEvent_Cast",
+      "priority": 70,
+      "duration_seconds": 2.0,
+      "fade_in_frames": 2,
+      "fade_out_frames": 8
+    },
+    "damage": {
+      "action": "FaceEvent_DamageLight",
+      "priority": 100,
+      "duration_seconds": 1.0,
+      "fade_in_frames": 2,
+      "fade_out_frames": 8
+    },
+    "damage_heavy": {
+      "action": "FaceEvent_DamageHeavy",
+      "priority": 110,
+      "duration_seconds": 1.5,
+      "fade_in_frames": 2,
+      "fade_out_frames": 8
+    }
+  },
+  "body_bindings": [
+    {
+      "action": "Invoker_Idle_Claw_Orbs",
+      "profile": "idle",
+      "first_frame": 0.0,
+      "last_frame": 696.0
+    },
+    {
+      "action": "Invoker_Ranged_01",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_02",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_03",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_04",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_05",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_06",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 49.0
+    },
+    {
+      "action": "Invoker_Ranged_07",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 57.0
+    },
+    {
+      "action": "Invoker_Run_01",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 32.0
+    },
+    {
+      "action": "Invoker_Run_02",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 144.0
+    },
+    {
+      "action": "Invoker_Run_03",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 144.0
+    },
+    {
+      "action": "Invoker_Run_04",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 112.0
+    },
+    {
+      "action": "Invoker_Run_05",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 55.0
+    },
+    {
+      "action": "Invoker_Run_06",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 108.0
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/aim_idle",
+      "profile": "idle",
+      "first_frame": 0.0,
+      "last_frame": 47.19922637939453
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/dash_ground",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 40.00080108642578
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/jump_ground",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 70.39920043945312
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/melee_hit",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 30.0
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/melee_quick_1",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 29.000999450683594
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/melee_quick_2",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 23.000999450683594
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/melee_start",
+      "profile": "ranged",
+      "first_frame": 0.0,
+      "last_frame": 13.0
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/ui_hero_select",
+      "profile": "idle",
+      "first_frame": 0.0,
+      "last_frame": 0.0
+    },
+    {
+      "action": "models/heroes_wip/familiar/clips/weapon_run_n",
+      "profile": "move",
+      "first_frame": 0.0,
+      "last_frame": 18.0
+    },
+    {
+      "action": "Rem_Cast_SackToss",
+      "profile": "cast",
+      "first_frame": 0.0,
+      "last_frame": 23.000999450683594
+    },
+    {
+      "action": "Rem_Cast_Stand",
+      "profile": "cast",
+      "first_frame": 0.0,
+      "last_frame": 19.0
+    },
+    {
+      "action": "Rem_Damage_KnockdownSmall",
+      "profile": "damage_heavy",
+      "first_frame": 0.0,
+      "last_frame": 29.000999450683594
+    }
+  ],
+  "runtime_status": "Blender action bindings and preview priorities implemented; Deadlock hooks and flex compilation pending."
+}

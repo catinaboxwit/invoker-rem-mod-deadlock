@@ -1,0 +1,1032 @@
+{
+  "version": "0.1.0-runtime-test.32-persona-posture",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book32",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_book32",
+  "hero_model": "models/heroes_wip/familiar/familiar_wip.vmdl",
+  "hero_dmx": "models/invoker_rem/claw23/body_independent_fingers.dmx",
+  "helper_model": "models/abilities/familiar/familiar_helper_npc.vmdl",
+  "helper_ui": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+  "helper_dmx": "models/invoker_rem/book18/dragon_helper.dmx",
+  "helper_skeleton": "models/invoker_rem/book18/dragon_helper.vnmskel",
+  "helper_graph": "animgraphs/invoker_rem/book18/dragon_helper.vnmgraph",
+  "helper_idle": "models/invoker_rem/book18/dragon_idle.vnmclip",
+  "helper_run": "models/invoker_rem/book18/dragon_run.vnmclip",
+  "helper_idle_dmx": "models/invoker_rem/book18/anims/dragon_idle.dmx",
+  "helper_run_dmx": "models/invoker_rem/book18/anims/dragon_run.dmx",
+  "source_animations": [
+    "forge_spirit_idle",
+    "forge_spirit_run"
+  ],
+  "base": "staging/v31_compiled",
+  "live_game_tested": false,
+  "loose_book_model": "models/heroes_wip/familiar/familiar_pillow.vmdl",
+  "loose_book_dmx": "models/invoker_rem/book22/closed_book_loose.dmx",
+  "native_case_dmx": "models/invoker_rem/book27/skeletal_book.dmx",
+  "hero_source_before": "models/invoker_rem/hand22/body_no_static_orbs.dmx",
+  "clips": [
+    {
+      "name": "ability_crouch_cast",
+      "override": "models/heroes_wip/familiar/clips/ability_crouch_cast.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_crouch_cast.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_crouch_cast.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_crouch_cast.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_crouch_cast.dmx"
+    },
+    {
+      "name": "ability_hit_the_sack",
+      "override": "models/heroes_wip/familiar/clips/ability_hit_the_sack.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_hit_the_sack.dmx"
+    },
+    {
+      "name": "ability_hit_the_sack_charge",
+      "override": "models/heroes_wip/familiar/clips/ability_hit_the_sack_charge.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_charge.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_charge.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_charge.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_hit_the_sack_charge.dmx"
+    },
+    {
+      "name": "ability_hit_the_sack_toss",
+      "override": "models/heroes_wip/familiar/clips/ability_hit_the_sack_toss.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_toss.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_toss.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_hit_the_sack_toss.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_hit_the_sack_toss.dmx"
+    },
+    {
+      "name": "ability_naptime_exit",
+      "override": "models/heroes_wip/familiar/clips/ability_naptime_exit.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_exit.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_exit.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_naptime_exit.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_naptime_exit.dmx"
+    },
+    {
+      "name": "ability_naptime_loop",
+      "override": "models/heroes_wip/familiar/clips/ability_naptime_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_naptime_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_naptime_loop.dmx"
+    },
+    {
+      "name": "ability_naptime_start",
+      "override": "models/heroes_wip/familiar/clips/ability_naptime_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_naptime_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_naptime_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_naptime_start.dmx"
+    },
+    {
+      "name": "ability_run_center",
+      "override": "models/heroes_wip/familiar/clips/ability_run_center.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_center.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_center.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_center.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_center.dmx"
+    },
+    {
+      "name": "ability_run_e",
+      "override": "models/heroes_wip/familiar/clips/ability_run_e.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_e.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_e.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_e.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_e.dmx"
+    },
+    {
+      "name": "ability_run_n",
+      "override": "models/heroes_wip/familiar/clips/ability_run_n.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_n.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_n.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_n.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_n.dmx"
+    },
+    {
+      "name": "ability_run_ne",
+      "override": "models/heroes_wip/familiar/clips/ability_run_ne.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_ne.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_ne.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_ne.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_ne.dmx"
+    },
+    {
+      "name": "ability_run_nw",
+      "override": "models/heroes_wip/familiar/clips/ability_run_nw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_nw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_nw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_nw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_nw.dmx"
+    },
+    {
+      "name": "ability_run_s",
+      "override": "models/heroes_wip/familiar/clips/ability_run_s.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_s.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_s.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_s.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_s.dmx"
+    },
+    {
+      "name": "ability_run_se",
+      "override": "models/heroes_wip/familiar/clips/ability_run_se.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_se.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_se.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_se.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_se.dmx"
+    },
+    {
+      "name": "ability_run_sw",
+      "override": "models/heroes_wip/familiar/clips/ability_run_sw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_sw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_sw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_sw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_sw.dmx"
+    },
+    {
+      "name": "ability_run_w",
+      "override": "models/heroes_wip/familiar/clips/ability_run_w.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_w.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_run_w.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_run_w.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_run_w.dmx"
+    },
+    {
+      "name": "ability_stand_cast",
+      "override": "models/heroes_wip/familiar/clips/ability_stand_cast.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_stand_cast.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_stand_cast.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_stand_cast.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_stand_cast.dmx"
+    },
+    {
+      "name": "ability_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/ability_stand_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_stand_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_stand_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_stand_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_stand_idle.dmx"
+    },
+    {
+      "name": "ability_tag_along_call",
+      "override": "models/heroes_wip/familiar/clips/ability_tag_along_call.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_call.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_call.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_call.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_tag_along_call.dmx"
+    },
+    {
+      "name": "ability_tag_along_start",
+      "override": "models/heroes_wip/familiar/clips/ability_tag_along_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ability_tag_along_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ability_tag_along_start.dmx"
+    },
+    {
+      "name": "cast_end",
+      "override": "models/heroes_wip/familiar/clips/cast_end.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_end.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_end.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\cast_end.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/cast_end.dmx"
+    },
+    {
+      "name": "cast_loop",
+      "override": "models/heroes_wip/familiar/clips/cast_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\cast_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/cast_loop.dmx"
+    },
+    {
+      "name": "cast_start",
+      "override": "models/heroes_wip/familiar/clips/cast_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\cast_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\cast_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/cast_start.dmx"
+    },
+    {
+      "name": "crouch_turn_left",
+      "override": "models/heroes_wip/familiar/clips/crouch_turn_left.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\crouch_turn_left.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\crouch_turn_left.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\crouch_turn_left.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/crouch_turn_left.dmx"
+    },
+    {
+      "name": "crouch_turn_right",
+      "override": "models/heroes_wip/familiar/clips/crouch_turn_right.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\crouch_turn_right.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\crouch_turn_right.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\crouch_turn_right.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/crouch_turn_right.dmx"
+    },
+    {
+      "name": "dash_air_back",
+      "override": "models/heroes_wip/familiar/clips/dash_air_back.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_back.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_back.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\dash_air_back.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/dash_air_back.dmx"
+    },
+    {
+      "name": "dash_air_left",
+      "override": "models/heroes_wip/familiar/clips/dash_air_left.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_left.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_left.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\dash_air_left.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/dash_air_left.dmx"
+    },
+    {
+      "name": "dash_air_right",
+      "override": "models/heroes_wip/familiar/clips/dash_air_right.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_right.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_air_right.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\dash_air_right.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/dash_air_right.dmx"
+    },
+    {
+      "name": "dash_ground",
+      "override": "models/heroes_wip/familiar/clips/dash_ground.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_ground.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\dash_ground.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\dash_ground.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/dash_ground.dmx"
+    },
+    {
+      "name": "ground_dash",
+      "override": "models/heroes_wip/familiar/clips/ground_dash.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ground_dash.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ground_dash.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ground_dash.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ground_dash.dmx"
+    },
+    {
+      "name": "in_air_loop_apex",
+      "override": "models/heroes_wip/familiar/clips/in_air_loop_apex.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\in_air_loop_apex.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\in_air_loop_apex.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\in_air_loop_apex.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/in_air_loop_apex.dmx"
+    },
+    {
+      "name": "item_run_center",
+      "override": "models/heroes_wip/familiar/clips/item_run_center.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_center.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_center.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_center.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_center.dmx"
+    },
+    {
+      "name": "item_run_e",
+      "override": "models/heroes_wip/familiar/clips/item_run_e.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_e.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_e.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_e.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_e.dmx"
+    },
+    {
+      "name": "item_run_n",
+      "override": "models/heroes_wip/familiar/clips/item_run_n.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_n.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_n.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_n.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_n.dmx"
+    },
+    {
+      "name": "item_run_ne",
+      "override": "models/heroes_wip/familiar/clips/item_run_ne.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_ne.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_ne.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_ne.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_ne.dmx"
+    },
+    {
+      "name": "item_run_nw",
+      "override": "models/heroes_wip/familiar/clips/item_run_nw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_nw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_nw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_nw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_nw.dmx"
+    },
+    {
+      "name": "item_run_s",
+      "override": "models/heroes_wip/familiar/clips/item_run_s.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_s.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_s.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_s.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_s.dmx"
+    },
+    {
+      "name": "item_run_se",
+      "override": "models/heroes_wip/familiar/clips/item_run_se.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_se.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_se.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_se.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_se.dmx"
+    },
+    {
+      "name": "item_run_sw",
+      "override": "models/heroes_wip/familiar/clips/item_run_sw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_sw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_sw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_sw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_sw.dmx"
+    },
+    {
+      "name": "item_run_w",
+      "override": "models/heroes_wip/familiar/clips/item_run_w.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_w.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_run_w.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_run_w.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_run_w.dmx"
+    },
+    {
+      "name": "item_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/item_stand_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_stand_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\item_stand_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\item_stand_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/item_stand_idle.dmx"
+    },
+    {
+      "name": "jump_forced",
+      "override": "models/heroes_wip/familiar/clips/jump_forced.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\jump_forced.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\jump_forced.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\jump_forced.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/jump_forced.dmx"
+    },
+    {
+      "name": "jump_ground",
+      "override": "models/heroes_wip/familiar/clips/jump_ground.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\jump_ground.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\jump_ground.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\jump_ground.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/jump_ground.dmx"
+    },
+    {
+      "name": "knockdown_in_air_loop",
+      "override": "models/heroes_wip/familiar/clips/knockdown_in_air_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_in_air_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_in_air_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_in_air_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_in_air_loop.dmx"
+    },
+    {
+      "name": "knockdown_large_getup",
+      "override": "models/heroes_wip/familiar/clips/knockdown_large_getup.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_getup.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_getup.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_large_getup.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_large_getup.dmx"
+    },
+    {
+      "name": "knockdown_large_loop",
+      "override": "models/heroes_wip/familiar/clips/knockdown_large_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_large_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_large_loop.dmx"
+    },
+    {
+      "name": "knockdown_large_start",
+      "override": "models/heroes_wip/familiar/clips/knockdown_large_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_large_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_large_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_large_start.dmx"
+    },
+    {
+      "name": "knockdown_medium_loop",
+      "override": "models/heroes_wip/familiar/clips/knockdown_medium_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_medium_loop.dmx"
+    },
+    {
+      "name": "knockdown_medium_start",
+      "override": "models/heroes_wip/familiar/clips/knockdown_medium_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_medium_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_medium_start.dmx"
+    },
+    {
+      "name": "knockdown_small",
+      "override": "models/heroes_wip/familiar/clips/knockdown_small.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_small.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\knockdown_small.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\knockdown_small.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/knockdown_small.dmx"
+    },
+    {
+      "name": "mantle_128",
+      "override": "models/heroes_wip/familiar/clips/mantle_128.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_128.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_128.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\mantle_128.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/mantle_128.dmx"
+    },
+    {
+      "name": "mantle_32",
+      "override": "models/heroes_wip/familiar/clips/mantle_32.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_32.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_32.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\mantle_32.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/mantle_32.dmx"
+    },
+    {
+      "name": "mantle_64",
+      "override": "models/heroes_wip/familiar/clips/mantle_64.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_64.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_64.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\mantle_64.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/mantle_64.dmx"
+    },
+    {
+      "name": "mantle_96",
+      "override": "models/heroes_wip/familiar/clips/mantle_96.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_96.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\mantle_96.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\mantle_96.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/mantle_96.dmx"
+    },
+    {
+      "name": "melee_dash",
+      "override": "models/heroes_wip/familiar/clips/melee_dash.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_dash.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_dash.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\melee_dash.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/melee_dash.dmx"
+    },
+    {
+      "name": "melee_hit",
+      "override": "models/heroes_wip/familiar/clips/melee_hit.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_hit.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_hit.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\melee_hit.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/melee_hit.dmx"
+    },
+    {
+      "name": "melee_quick_1",
+      "override": "models/heroes_wip/familiar/clips/melee_quick_1.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_quick_1.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_quick_1.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\melee_quick_1.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/melee_quick_1.dmx"
+    },
+    {
+      "name": "melee_quick_2",
+      "override": "models/heroes_wip/familiar/clips/melee_quick_2.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_quick_2.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_quick_2.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\melee_quick_2.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/melee_quick_2.dmx"
+    },
+    {
+      "name": "melee_start",
+      "override": "models/heroes_wip/familiar/clips/melee_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\melee_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\melee_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/melee_start.dmx"
+    },
+    {
+      "name": "ooc_turn_left",
+      "override": "models/heroes_wip/familiar/clips/ooc_turn_left.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ooc_turn_left.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ooc_turn_left.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ooc_turn_left.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ooc_turn_left.dmx"
+    },
+    {
+      "name": "ooc_turn_right",
+      "override": "models/heroes_wip/familiar/clips/ooc_turn_right.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ooc_turn_right.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ooc_turn_right.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ooc_turn_right.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ooc_turn_right.dmx"
+    },
+    {
+      "name": "out_of_combat_shoot_idle",
+      "override": "models/heroes_wip/familiar/clips/out_of_combat_shoot_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\out_of_combat_shoot_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\out_of_combat_shoot_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\out_of_combat_shoot_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/out_of_combat_shoot_idle.dmx"
+    },
+    {
+      "name": "out_of_combat_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/out_of_combat_stand_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\out_of_combat_stand_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\out_of_combat_stand_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\staging\\v31_compiled\\models\\heroes_wip\\familiar\\clips\\out_of_combat_stand_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/out_of_combat_stand_idle.dmx"
+    },
+    {
+      "name": "parry",
+      "override": "models/heroes_wip/familiar/clips/parry.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\parry.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\parry.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\parry.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/parry.dmx"
+    },
+    {
+      "name": "pillow_toss_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/pillow_toss_stand_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\pillow_toss_stand_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\pillow_toss_stand_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\pillow_toss_stand_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/pillow_toss_stand_idle.dmx"
+    },
+    {
+      "name": "reload_idle",
+      "override": "models/heroes_wip/familiar/clips/reload_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\reload_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\reload_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\reload_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/reload_idle.dmx"
+    },
+    {
+      "name": "rope_climb_down",
+      "override": "models/heroes_wip/familiar/clips/rope_climb_down.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_down.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_down.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\rope_climb_down.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/rope_climb_down.dmx"
+    },
+    {
+      "name": "rope_climb_idle",
+      "override": "models/heroes_wip/familiar/clips/rope_climb_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\rope_climb_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/rope_climb_idle.dmx"
+    },
+    {
+      "name": "rope_climb_up",
+      "override": "models/heroes_wip/familiar/clips/rope_climb_up.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_up.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_climb_up.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\rope_climb_up.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/rope_climb_up.dmx"
+    },
+    {
+      "name": "rope_settle",
+      "override": "models/heroes_wip/familiar/clips/rope_settle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_settle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\rope_settle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\rope_settle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/rope_settle.dmx"
+    },
+    {
+      "name": "sleep_idle",
+      "override": "models/heroes_wip/familiar/clips/sleep_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\sleep_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\sleep_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\sleep_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/sleep_idle.dmx"
+    },
+    {
+      "name": "slide_getup",
+      "override": "models/heroes_wip/familiar/clips/slide_getup.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_getup.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_getup.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\slide_getup.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/slide_getup.dmx"
+    },
+    {
+      "name": "slide_loop",
+      "override": "models/heroes_wip/familiar/clips/slide_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\slide_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/slide_loop.dmx"
+    },
+    {
+      "name": "slide_start",
+      "override": "models/heroes_wip/familiar/clips/slide_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\slide_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\slide_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/slide_start.dmx"
+    },
+    {
+      "name": "turn_left",
+      "override": "models/heroes_wip/familiar/clips/turn_left.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\turn_left.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\turn_left.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\turn_left.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/turn_left.dmx"
+    },
+    {
+      "name": "turn_right",
+      "override": "models/heroes_wip/familiar/clips/turn_right.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\turn_right.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\turn_right.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\turn_right.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/turn_right.dmx"
+    },
+    {
+      "name": "ui_hero_select",
+      "override": "models/heroes_wip/familiar/clips/ui_hero_select.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_hero_select.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_hero_select.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ui_hero_select.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ui_hero_select.dmx"
+    },
+    {
+      "name": "ui_postgame",
+      "override": "models/heroes_wip/familiar/clips/ui_postgame.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_postgame.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_postgame.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ui_postgame.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ui_postgame.dmx"
+    },
+    {
+      "name": "ui_shop",
+      "override": "models/heroes_wip/familiar/clips/ui_shop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_shop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\ui_shop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\ui_shop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/ui_shop.dmx"
+    },
+    {
+      "name": "wall_attach_forward",
+      "override": "models/heroes_wip/familiar/clips/wall_attach_forward.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_forward.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_forward.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\wall_attach_forward.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/wall_attach_forward.dmx"
+    },
+    {
+      "name": "wall_attach_left",
+      "override": "models/heroes_wip/familiar/clips/wall_attach_left.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_left.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_left.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\wall_attach_left.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/wall_attach_left.dmx"
+    },
+    {
+      "name": "wall_attach_right",
+      "override": "models/heroes_wip/familiar/clips/wall_attach_right.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_right.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\wall_attach_right.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\wall_attach_right.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/wall_attach_right.dmx"
+    },
+    {
+      "name": "weapon_crouch_idle",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_idle.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_center",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_center.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_center.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_center.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_center.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_center.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_e",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_e.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_e.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_e.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_e.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_e.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_n",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_n.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_n.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_n.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_n.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_n.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_ne",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_ne.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_ne.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_ne.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_ne.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_ne.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_nw",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_nw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_nw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_nw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_nw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_nw.dmx"
+    },
+    {
+      "name": "weapon_crouch_run_w",
+      "override": "models/heroes_wip/familiar/clips/weapon_crouch_run_w.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_w.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_w.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_crouch_run_w.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_crouch_run_w.dmx"
+    },
+    {
+      "name": "weapon_run_center",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_center.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_center.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_center.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_center.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_center.dmx"
+    },
+    {
+      "name": "weapon_run_e",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_e.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_e.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_e.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_e.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_e.dmx"
+    },
+    {
+      "name": "weapon_run_n",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_n.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_n.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_n.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_n.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_n.dmx"
+    },
+    {
+      "name": "weapon_run_ne",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_ne.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_ne.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_ne.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_ne.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_ne.dmx"
+    },
+    {
+      "name": "weapon_run_nw",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_nw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_nw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_nw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_nw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_nw.dmx"
+    },
+    {
+      "name": "weapon_run_s",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_s.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_s.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_s.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_s.dmx"
+    },
+    {
+      "name": "weapon_run_se",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_se.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_se.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_se.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_se.dmx"
+    },
+    {
+      "name": "weapon_run_sw",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_sw.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_sw.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_sw.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_sw.dmx"
+    },
+    {
+      "name": "weapon_run_w",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_w.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_w.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_run_w.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_run_w.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_run_w.dmx"
+    },
+    {
+      "name": "weapon_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/weapon_stand_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_stand_idle.dmx"
+    },
+    {
+      "name": "weapon_stand_idle_long",
+      "override": "models/heroes_wip/familiar/clips/weapon_stand_idle_long.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle_long.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle_long.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\weapon_stand_idle_long.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_stand_idle_long.dmx"
+    },
+    {
+      "name": "weapon_to_occ_idle",
+      "override": "models/heroes_wip/familiar/clips/weapon_to_occ_idle.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_to_occ_idle.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\weapon_to_occ_idle.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\staging\\v31_compiled\\models\\heroes_wip\\familiar\\clips\\weapon_to_occ_idle.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/weapon_to_occ_idle.dmx"
+    },
+    {
+      "name": "zipline_attached_loop",
+      "override": "models/heroes_wip/familiar/clips/zipline_attached_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_attached_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_attached_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\zipline_attached_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/zipline_attached_loop.dmx"
+    },
+    {
+      "name": "zipline_attached_start",
+      "override": "models/heroes_wip/familiar/clips/zipline_attached_start.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_attached_start.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_attached_start.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\zipline_attached_start.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/zipline_attached_start.dmx"
+    },
+    {
+      "name": "zipline_awaiting_tether",
+      "override": "models/heroes_wip/familiar/clips/zipline_awaiting_tether.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_awaiting_tether.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_awaiting_tether.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\zipline_awaiting_tether.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/zipline_awaiting_tether.dmx"
+    },
+    {
+      "name": "zipline_boosted_loop",
+      "override": "models/heroes_wip/familiar/clips/zipline_boosted_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_boosted_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_boosted_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\zipline_boosted_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/zipline_boosted_loop.dmx"
+    },
+    {
+      "name": "zipline_tethered_reeling_loop",
+      "override": "models/heroes_wip/familiar/clips/zipline_tethered_reeling_loop.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_tethered_reeling_loop.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\heroes_wip\\familiar\\clips\\zipline_tethered_reeling_loop.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\native\\models\\heroes_wip\\familiar\\clips\\zipline_tethered_reeling_loop.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/zipline_tethered_reeling_loop.dmx"
+    },
+    {
+      "name": "double_jump",
+      "override": "models/invoker_rem/v10/double_jump.vnmclip",
+      "additive": false,
+      "source_dmx": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\invoker_rem\\v10\\double_jump.dmx",
+      "source_clip": "C:\\dev\\invoker-rem-mod\\assets\\v32_reference\\pose_sources\\models\\invoker_rem\\v10\\double_jump.vnmclip",
+      "original_compiled": "C:\\dev\\invoker-rem-mod\\staging\\v31_compiled\\models\\invoker_rem\\v10\\double_jump.vnmclip_c",
+      "dmx": "models/invoker_rem/posture32/double_jump.dmx"
+    }
+  ],
+  "guide_bone": "tail_8",
+  "guide_target": "tail_7",
+  "opening_delay_seconds": 0.5,
+  "source_book_frames": [
+    57,
+    75
+  ],
+  "opening_duration_seconds": 0.6,
+  "morph_steps": 8,
+  "particle_sources": [
+    "particles/weapon_fx/familiar/familiar_muzzle_flash.vpcf",
+    "particles/invoker_rem/quas_attack/quas_glow.vpcf"
+  ],
+  "audio_targets": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.vsnd_c",
+    "sounds/invoker_rem/projectile31/silent_whiz.vsnd_c"
+  ],
+  "soundevents": [
+    "soundevents/hero/familiar.vsndevts"
+  ],
+  "audio_sources": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.wav",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.wav",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.wav",
+    "sounds/invoker_rem/projectile31/silent_whiz.wav"
+  ],
+  "native_patches": [
+    "scripts/abilities.vdata_c"
+  ]
+}

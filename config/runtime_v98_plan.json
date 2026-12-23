@@ -1,0 +1,130 @@
+{
+  "version": "0.1.0-runtime-test.98-book-position-clearance",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_bookposition98",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_bookposition98",
+  "hero_model": "models/heroes_wip/familiar/familiar_wip.vmdl",
+  "hero_dmx": "models/invoker_rem/personacape60/body.dmx",
+  "helper_model": "models/abilities/familiar/familiar_helper_npc.vmdl",
+  "helper_ui": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+  "helper_dmx": "models/invoker_rem/book18/dragon_helper.dmx",
+  "helper_skeleton": "models/invoker_rem/book18/dragon_helper.vnmskel",
+  "helper_graph": "animgraphs/invoker_rem/book18/dragon_helper.vnmgraph",
+  "helper_idle": "models/invoker_rem/book18/dragon_idle.vnmclip",
+  "helper_run": "models/invoker_rem/book18/dragon_run.vnmclip",
+  "helper_idle_dmx": "models/invoker_rem/book18/anims/dragon_idle.dmx",
+  "helper_run_dmx": "models/invoker_rem/book18/anims/dragon_run.dmx",
+  "source_animations": [
+    "forge_spirit_idle",
+    "forge_spirit_run"
+  ],
+  "base": "staging/v97_compiled",
+  "live_game_tested": false,
+  "loose_book_model": "models/heroes_wip/familiar/familiar_pillow.vmdl",
+  "loose_book_dmx": "models/invoker_rem/book22/closed_book_loose.dmx",
+  "native_case_dmx": "models/invoker_rem/bookgaze52/book_small.dmx",
+  "hero_source_before": "models/invoker_rem/hand22/body_no_static_orbs.dmx",
+  "clips": [],
+  "guide_bone": "tail_8",
+  "guide_target": "tail_7",
+  "opening_delay_seconds": 0.5,
+  "source_book_frames": [
+    57,
+    75
+  ],
+  "opening_duration_seconds": 0.6,
+  "morph_steps": 8,
+  "particle_sources": [
+    "particles/invoker_rem/elemental38/all_glow.vpcf",
+    "particles/invoker_rem/elemental38/all_glow_b.vpcf",
+    "particles/invoker_rem/elemental38/all_shimmer.vpcf",
+    "particles/invoker_rem/elemental38/all_electric.vpcf",
+    "particles/invoker_rem/elemental38/all_trail.vpcf",
+    "particles/invoker_rem/elemental38/all_flakes_c.vpcf",
+    "particles/invoker_rem/elemental38/all_sparks.vpcf",
+    "particles/invoker_rem/elemental38/all_steam.vpcf",
+    "particles/invoker_rem/elemental38/all_embers.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_flakes_impact.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_flash_impact.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_electric_impact.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_embers_impact.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_sparks_b_impact.vpcf",
+    "particles/invoker_rem/elemental38/all_explode_impact.vpcf",
+    "particles/weapon_fx/familiar/familiar_tracer_bullet.vpcf",
+    "particles/weapon_fx/familiar/familiar_tracer_trail.vpcf",
+    "particles/weapon_fx/familiar/familiar_tracer_smoke.vpcf",
+    "particles/weapon_fx/familiar/familiar_tracer_impact.vpcf"
+  ],
+  "audio_targets": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.vsnd_c",
+    "sounds/invoker_rem/projectile31/silent_whiz.vsnd_c"
+  ],
+  "soundevents": [
+    "soundevents/hero/familiar.vsndevts"
+  ],
+  "audio_sources": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.wav",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.wav",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.wav",
+    "sounds/invoker_rem/projectile31/silent_whiz.wav"
+  ],
+  "native_patches": [],
+  "seeds": [
+    "models/heroes_wip/familiar/familiar_wip.vmdl"
+  ],
+  "vessel_status": "Replaced by Octarine courier-shell mesh; shared soul-container resource",
+  "container_model": "models/props_gameplay/soul_container/soul_container.vmdl",
+  "container_material": "models/invoker_rem/octarine35/octarine_core.vmat",
+  "imported_compiled_resources": [],
+  "page_model": "models/invoker_rem/pages39/persona_loose_page.vmdl",
+  "page_mesh": "models/invoker_rem/pages39/page_mesh.dmx",
+  "page_animation": "models/invoker_rem/pages39/anims/page_flutter39.dmx",
+  "page_renderer_template": "particles/invoker_rem/pages39/page_renderer_template.vpcf",
+  "purple_core_material": "models/invoker_rem/pages39/octarine_core_purple.vmat",
+  "feather_particles": [
+    "particles/abilities/familiar/familiar_anim_melee_feathers.vpcf",
+    "particles/abilities/familiar/familiar_anim_tagalong_call_feathers.vpcf",
+    "particles/abilities/familiar/familiar_naptime_explode_feathers.vpcf",
+    "particles/abilities/familiar/familiar_pillow_explode_feathers.vpcf"
+  ],
+  "core_color_particles": [
+    "particles/generic/holding_gold_neutral_model.vpcf",
+    "particles/generic/holding_gold_neutral_embers.vpcf",
+    "particles/generic/holding_gold_neutral_glow.vpcf",
+    "particles/generic/holding_gold_neutral_model_glow.vpcf",
+    "particles/generic/holding_gold_neutral_smoke.vpcf",
+    "particles/generic/holding_gold_neutral_trail_dark.vpcf",
+    "particles/generic/holding_gold_dropped_embers.vpcf",
+    "particles/generic/holding_gold_dropped_beam.vpcf"
+  ],
+  "compile_sources": [
+    "models/heroes_wip/familiar/familiar_wip.vmdl"
+  ],
+  "purple_rgb": [
+    178,
+    88,
+    255
+  ],
+  "jump_graph": "animgraphs/animgraph2/hero/hero_jump_inair.vnmgraph+familiar.vnmgraph",
+  "jump_clip": "models/invoker_rem/v10/double_jump.vnmclip",
+  "payload": "staging/v98_compiled",
+  "authoring_source_plan": "config/runtime_v42_plan.json",
+  "hero_authoring_source": "config/runtime_v44_plan.json",
+  "belt_dmx": "models/invoker_rem/layers51/belt_complete.dmx",
+  "cape_material": "models/invoker_rem/personacape60/persona_cape60.vmat",
+  "compiled_physics_preserve_build": 93,
+  "compiled_front_tie_geometry_patch": false,
+  "belt_leather_material": "models/invoker_rem/outfit91/leather.vmat",
+  "buckle_material": "models/invoker_rem/outfit91/gold.vmat"
+}

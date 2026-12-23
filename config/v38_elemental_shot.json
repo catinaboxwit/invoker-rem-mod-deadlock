@@ -1,0 +1,252 @@
+{
+  "dota_source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all.vpcf",
+  "source_uses_all_three_elements": true,
+  "base_visual_fit": 0.35,
+  "hit_effect_linear_size_ratio": 0.6,
+  "hit_deferred_light_intensity_ratio": 0.6,
+  "travel_emission_window_seconds": 0.5,
+  "travel_max_particle_life_seconds": 0.75,
+  "travel_cleanup_upper_bound_seconds": 1.25,
+  "no_initial_particles_outside_normal_CP_initialization": true,
+  "travel_adapters": {
+    "particles/weapon_fx/familiar/familiar_tracer_bullet.vpcf": [
+      "particles/invoker_rem/elemental38/all_glow.vpcf",
+      "particles/invoker_rem/elemental38/all_glow_b.vpcf",
+      "particles/invoker_rem/elemental38/all_shimmer.vpcf",
+      "particles/invoker_rem/elemental38/all_electric.vpcf"
+    ],
+    "particles/weapon_fx/familiar/familiar_tracer_trail.vpcf": [
+      "particles/invoker_rem/elemental38/all_trail.vpcf",
+      "particles/invoker_rem/elemental38/all_flakes_c.vpcf",
+      "particles/invoker_rem/elemental38/all_sparks.vpcf"
+    ],
+    "particles/weapon_fx/familiar/familiar_tracer_smoke.vpcf": [
+      "particles/invoker_rem/elemental38/all_steam.vpcf",
+      "particles/invoker_rem/elemental38/all_embers.vpcf"
+    ]
+  },
+  "impact_hook": "particles/weapon_fx/familiar/familiar_tracer_impact.vpcf",
+  "impact_root": "particles/invoker_rem/elemental38/all_explode_impact.vpcf",
+  "particle_changes": [
+    {
+      "target": "particles/invoker_rem/elemental38/all_glow.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_glow.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_glow_b.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_glow_b.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_shimmer.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_shimmer.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 8
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_electric.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_electric.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 8
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_trail.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_trail.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 8
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_flakes_c.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_flakes_c.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_sparks.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_sparks.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 16
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_steam.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_steam.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 24
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_embers.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_embers.vpcf",
+      "mode": "travel",
+      "dimension_scale_from_dota": 0.35,
+      "impact_relative_size": null,
+      "finite_emission_seconds": 0.5,
+      "particle_lifetime_cap_seconds": 0.75,
+      "original_max_particles": 48
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_flakes_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode_flakes.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_flash_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode_flash.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 4
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_electric_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode_electric.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 4
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_embers_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode_embers.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_sparks_b_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode_sparks_b.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 32
+    },
+    {
+      "target": "particles/invoker_rem/elemental38/all_explode_impact.vpcf",
+      "source": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_all_explode.vpcf",
+      "mode": "impact",
+      "dimension_scale_from_dota": 0.21,
+      "impact_relative_size": 0.6,
+      "finite_emission_seconds": null,
+      "particle_lifetime_cap_seconds": 1.0,
+      "original_max_particles": 4
+    }
+  ],
+  "texture_imports": {
+    "materials/particle/particle_flares/particle_flare_006_white.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/particle_flare_006_white.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/particle_flares/particle_flare_006_white.vtex"
+    },
+    "materials/particle/particle_flares/aircraft_white_v3.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/aircraft_white_v3.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/particle_flares/aircraft_white_v3.vtex"
+    },
+    "materials/particle/yellowflare2.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/yellowflare2.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/yellowflare2.vtex"
+    },
+    "materials/particle/electrical_arc3/electrical_arc3.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/electrical_arc3/electrical_arc3.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/electrical_arc3/electrical_arc3.vtex"
+    },
+    "materials/particle/beam_generic_7.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/beam_generic_7.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/beam_generic_7.vtex"
+    },
+    "materials/particle/impact/fleks3.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/impact/fleks3.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/impact/fleks3.vtex"
+    },
+    "materials/particle/sparks/sparks.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/sparks/sparks.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/sparks/sparks.vtex"
+    },
+    "materials/particle/smoke/steam/steam.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/smoke/steam/steam.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/smoke/steam/steam.vtex"
+    },
+    "materials/particle/yellowflare.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/yellowflare.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/yellowflare.vtex"
+    },
+    "materials/particle/particle_flares/particle_flare_004.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/particle_flare_004.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/particle_flares/particle_flare_004.vtex"
+    },
+    "materials/particle/fire_particle_10/fire_particle_10_low.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/fire_particle_10/fire_particle_10_low.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/fire_particle_10/fire_particle_10_low.vtex"
+    },
+    "materials/particle/snowflake/snowflakes_01.vtex": {
+      "source_game": "dota",
+      "source": "materials/particle/snowflake/snowflakes_01.vtex",
+      "target": "materials/invoker_rem/elemental38/particle/snowflake/snowflakes_01.vtex"
+    }
+  },
+  "neutral_missing_texture_fallbacks": {
+    "materials/particles/light_flare/light_glow_01.vtex": "materials/particle/particle_flares/aircraft_white_v3.vtex",
+    "materials/particles/light_flare/light_flare_1.vtex": "materials/particle/particle_flares/particle_flare_006_white.vtex"
+  },
+  "native_tracker_left_stock": true,
+  "no_dota_homing_parent_or_launch_flash": true,
+  "no_gameplay_audio_model_or_animation_changes": true,
+  "sustained_fire_native_game_test_pending": true
+}

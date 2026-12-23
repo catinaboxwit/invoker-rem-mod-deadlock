@@ -1,0 +1,132 @@
+{
+  "neck_orientation_weight": 0.86,
+  "neck_maximum_deviation_from_neutral_degrees": 25.2,
+  "neck_neutral_quaternion": [
+    -0.0,
+    0.0,
+    -0.08692806038480355,
+    0.9962145915001125
+  ],
+  "head_fixed_offset_source": [
+    4.091695606299213,
+    -0.0616021,
+    -0.021967573
+  ],
+  "neck_constraints": [
+    {
+      "_class": "AnimConstraintPoint",
+      "name": "persona_neck_translation_damping",
+      "children": [
+        {
+          "_class": "AnimConstraintSlave",
+          "parent_bone": "neck_0",
+          "weight": 1.0,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "_class": "AnimConstraintBoneInput",
+          "parent_bone": "spine_3",
+          "weight": 1.0,
+          "relative_origin": [
+            4.855439186096191,
+            1.9799734218395315e-05,
+            1.1018036275345366e-05
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "_class": "AnimConstraintOrient",
+      "name": "persona_neck_posture_bound42",
+      "children": [
+        {
+          "_class": "AnimConstraintSlave",
+          "parent_bone": "neck_0",
+          "weight": 0.86,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "_class": "AnimConstraintBoneInput",
+          "parent_bone": "spine_3",
+          "weight": 1.0,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            -0.0,
+            -9.973810123306496,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "_class": "AnimConstraintPoint",
+      "name": "persona_head_extension_damping",
+      "children": [
+        {
+          "_class": "AnimConstraintSlave",
+          "parent_bone": "head",
+          "weight": 1.0,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "_class": "AnimConstraintBoneInput",
+          "parent_bone": "neck_0",
+          "weight": 1.0,
+          "relative_origin": [
+            4.091695606299213,
+            -0.0616021,
+            -0.021967573
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "root_direction_CP_pair": [
+    18,
+    19
+  ],
+  "model_facing_ignore_default_up_normal": true,
+  "hand_to_reading_orientation_blend_CP": 15,
+  "orbit_position_and_scale_unchanged": true
+}

@@ -1,0 +1,111 @@
+{
+  "version": "0.1.0-runtime-test.17-quas-projectile",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_quas17",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_quas17",
+  "base": "staging/v16_compiled",
+  "projectile_track": "particles/weapon_fx/familiar/familiar_tracer_track.vpcf",
+  "tracer_visual_adapters": {
+    "particles/weapon_fx/familiar/familiar_tracer_bullet.vpcf": [
+      "particles/invoker_rem/quas_attack/quas_glow.vpcf",
+      "particles/invoker_rem/quas_attack/quas_shimmer.vpcf"
+    ],
+    "particles/weapon_fx/familiar/familiar_tracer_trail.vpcf": [
+      "particles/invoker_rem/quas_attack/quas_trail.vpcf",
+      "particles/invoker_rem/quas_attack/quas_flakes_c.vpcf"
+    ],
+    "particles/weapon_fx/familiar/familiar_tracer_smoke.vpcf": [
+      "particles/invoker_rem/quas_attack/quas_smoke.vpcf",
+      "particles/invoker_rem/quas_attack/quas_steam.vpcf",
+      "particles/invoker_rem/quas_attack/quas_flakes.vpcf"
+    ]
+  },
+  "muzzle": "particles/weapon_fx/familiar/familiar_muzzle_flash.vpcf",
+  "impact": "particles/weapon_fx/familiar/familiar_tracer_impact.vpcf",
+  "custom_particles": [
+    "particles/invoker_rem/quas_attack/quas_explode_embers_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_explode_flakes_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_explode_flash_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_explode_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_explode_sparks_b_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_explode_sparks_impact.vpcf",
+    "particles/invoker_rem/quas_attack/quas_flakes.vpcf",
+    "particles/invoker_rem/quas_attack/quas_flakes_c.vpcf",
+    "particles/invoker_rem/quas_attack/quas_glow.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_bloom_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_embers_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flakes_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flash_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_shimmer.vpcf",
+    "particles/invoker_rem/quas_attack/quas_smoke.vpcf",
+    "particles/invoker_rem/quas_attack/quas_steam.vpcf",
+    "particles/invoker_rem/quas_attack/quas_trail.vpcf"
+  ],
+  "texture_imports": {
+    "materials/particle/beam_generic_7.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/beam_generic_7.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/beam_generic_7.vtex"
+    },
+    "materials/particle/smoke/maya_wispy/wispy_small.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/smoke/maya_wispy/wispy_small.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/smoke/maya_wispy/wispy_small.vtex"
+    },
+    "materials/particle/smoke/steam/steam.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/smoke/steam/steam.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/smoke/steam/steam.vtex"
+    },
+    "materials/particle/particle_flares/aircraft_blue.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/particle_flares/aircraft_blue.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/aircraft_blue.vtex"
+    },
+    "materials/particle/particle_flares/aircraft_blue2.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/particle_flares/aircraft_blue2.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/aircraft_blue2.vtex"
+    },
+    "materials/particle/impact/fleks3.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/impact/fleks3.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/impact/fleks3.vtex"
+    },
+    "materials/particle/snowflake/snowflakes_01.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/snowflake/snowflakes_01.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/snowflake/snowflakes_01.vtex"
+    },
+    "materials/particle/particle_flares/particle_flare_006.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/particle_flares/particle_flare_006.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/particle_flare_006.vtex"
+    },
+    "materials/particle/yellowflare2.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/yellowflare2.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/yellowflare2.vtex"
+    },
+    "materials/particle/particle_flares/particle_flare_004b_mod.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/particle_flares/particle_flare_004b_mod.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/particle_flares/particle_flare_004b_mod.vtex"
+    },
+    "materials/particle/sparks/sparks.vtex": {
+      "target": "materials/invoker_rem/quas_attack/particle/sparks/sparks.vtex",
+      "source_game": "dota",
+      "source": "materials/particle/sparks/sparks.vtex"
+    }
+  },
+  "missing_source_texture_substitutions": {
+    "materials/particles/light_flare/light_glow_01.vtex": "materials/particle/particle_flares/aircraft_blue.vtex",
+    "materials/particles/light_flare/light_flare_1.vtex": "materials/particle/particle_flares/aircraft_blue2.vtex"
+  },
+  "visual_length_scale": 0.35,
+  "motion_parent_preserved_except_children": true,
+  "source_projectile": "particles/units/heroes/hero_invoker_kid/invoker_kid_base_attack_quas.vpcf",
+  "stock_primary_ability": "ability_familiar_primary_weapon_bubblegun",
+  "no_gameplay_data_overrides": true,
+  "animation_changes_from_v16": false,
+  "live_tested": false
+}

@@ -1,0 +1,18 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD ə 0.032 0.464
+	{
+		601 ə 0.032 0.464 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

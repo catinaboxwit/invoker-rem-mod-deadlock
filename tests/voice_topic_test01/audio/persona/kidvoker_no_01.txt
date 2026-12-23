@@ -1,0 +1,19 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD no 0.032 0.496
+	{
+		110 n 0.032 0.128 1
+		111 o 0.128 0.496 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

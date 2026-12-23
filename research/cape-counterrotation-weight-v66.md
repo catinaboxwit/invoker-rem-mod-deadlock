@@ -1,0 +1,15 @@
+# Build 66: counterrotate and increase long-strand mass
+
+November 15, 2026. User requested 15 degrees counterclockwise on the long strands and another 1.7x mass because the earlier increase was not noticeable. This is an additional multiplier on Build 65 mass, approximately 2.72x the pre-Build-63 mass. Damping and gravity remain unchanged for this comparison; mass alone does not guarantee less flapping, and gravitational acceleration is not increased.
+
+The long render components return to their nominal 35-degree fit: Build 65's additional 15-degree transform is removed using the same original Build 63 geometry reference. The short component is reconstructed identically to Build 65, preserving its 25-degree fit, rib repair and narrowed top attachment. Corresponding long proxy points return to the matching cage positions. The eight layer/shoulder/floor boxes, selective masks and short-layer behavior remain. Source checks confirm exact Build 65 short geometry/weights and exact Build 63 long geometry/weights.
+
+Staging preserves the newly compiled cage/offsets and all Build 65 integrators, then sets inverse mass on sixteen moving long proxy points to Build 65 inverse mass divided by 1.7. All other masses and anchors stay unchanged. Actual verified mass ratios range approximately 1.69895–1.70090 because serialized numeric precision limits exact division. The long strips have no rods linking them to other moving regions, and all moving masses within each strip scale uniformly; their normalized constraint weight ratios remain valid.
+
+The change preserves UVs, topology, textures, skeleton binds/order and other model features. 189 finite animation samples and protected non-cape poses are checked. Packaging checks parse all 2,295 resources, resolve dependencies and verify VPK bytes, CRC, ZIP contents and DMM critical paths. Only the hero model changes; 2,294 resources remain byte identical to Build 65.
+
+Native cloth behavior remains untested. The viewer does not simulate mass, damping or collisions. Existing raw folds/creases and the finite guards' limitations remain; the root-relative flat floor does not trace terrain. Test in Deadlock with cloth enabled, checking idle settling, movement, turning, crouch, casting, melee, jumping and floor response. No installation, manager change or publication occurred.
+
+ZIP: `dist/mod-site/Young_Invoker_for_Rem_0.1.0_Build66.zip`. Runtime artifacts: `dist/young_invoker_rem_0.1.0-runtime-test.66-cape-weight.*`. Preview: `assets/rigged/previews/v66_back.png`. Disable older builds before importing.
+
+Rebuild scripts: `author_cape_weight66.py`, `compile_cape_weight66.py`, `stage_cape_weight66.py`, `export_cape_weight66.py`, `audit_cape_weight66.py`, `review_cape_weight66.py` (isolated Blender 5.2 profile), full parse into `reports/v66_full_parse.log`, then `package_cape_weight66.py`. Evidence: `reports/build66/authoring.json`, `reports/v66_{staging,physics,content_audit,visual_review,package_audit}.json`. The source author uses Build 63 as the geometry reference and Build 65 as the payload/physics baseline; staging applies the runtime mass multiplier.

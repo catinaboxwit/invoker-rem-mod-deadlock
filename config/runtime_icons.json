@@ -1,0 +1,62 @@
+[
+  {
+    "source": "SIZEDkid-invoker-keyart.png",
+    "slot": "card",
+    "size": [
+      280,
+      380
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_card_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_card_psd.vtex_c"
+  },
+  {
+    "source": "SIZEDkid-invoker-keyart.png",
+    "slot": "card_critical",
+    "size": [
+      280,
+      380
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_card_critical_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_card_critical_psd.vtex_c"
+  },
+  {
+    "source": "SIZEDkid-invoker-keyart.png",
+    "slot": "card_gloat",
+    "size": [
+      280,
+      380
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_card_gloat_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_card_gloat_psd.vtex_c"
+  },
+  {
+    "source": "SIZEDkid-invoker-keyart.png",
+    "slot": "vertical",
+    "size": [
+      120,
+      200
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_vertical_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_vertical_psd.vtex_c"
+  },
+  {
+    "source": "Acolyte_of_the_Lost_Arts_Invoker_icon.png",
+    "slot": "sm",
+    "size": [
+      128,
+      128
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_sm_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_sm_psd.vtex_c"
+  },
+  {
+    "source": "Acolyte_of_the_Lost_Arts_Invoker_minimap_icon.png",
+    "slot": "mm",
+    "size": [
+      50,
+      50
+    ],
+    "compiled_source": "panorama/images/heroes/familiar_mm_png.vtex_c",
+    "override": "panorama/images/heroes/familiar_mm_psd.vtex_c"
+  }
+]

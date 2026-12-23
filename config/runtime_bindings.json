@@ -1,0 +1,780 @@
+{
+  "gameplay_graph": "animgraphs/invoker_rem/00_hero.vnmgraph",
+  "ui_graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+  "clip_changes": [
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ui_shop.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ui_postgame.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ui_hero_select.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/01_hero_ui.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ui_hero_reveal.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/02_hero_knockdown.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/knockdown_small.vnmclip",
+      "clip": "damage_heavy"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/11_hero_jump_inair.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/jump_ground.vnmclip",
+      "clip": "double_jump"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_n.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_nw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_w.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_e.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_run_ne.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_center.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_n.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_nw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_w.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_e.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_ne.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_center.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_n.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_nw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_w.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_e.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_ne.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_center.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_n.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_nw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_w.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_e.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_run_ne.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_center.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/14_familiar_loco_set_haspath.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "variants": [
+        "run_01",
+        "run_02",
+        "run_03",
+        "run_04",
+        "run_05",
+        "run_06"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/out_of_combat_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_to_occ_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_stand_idle_long.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/item_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/15_familiar_abilityset_idle.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/17_familiar_abilitymask.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_hit_the_sack_toss.vnmclip",
+      "clip": "cast_sack"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/17_familiar_abilitymask.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/ability_stand_cast.vnmclip",
+      "clip": "cast_stand"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/22_hero_motionset_masks.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/weapon_stand_idle.vnmclip",
+      "clip": "idle"
+    },
+    {
+      "graph": "animgraphs/invoker_rem/28_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/28_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/28_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/28_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/28_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/29_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/29_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/29_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/29_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    },
+    {
+      "graph": "animgraphs/invoker_rem/29_hero_shoot.vnmgraph",
+      "old": "models/heroes_wip/familiar/clips/shoot_idle.vnmclip",
+      "variants": [
+        "ranged_01",
+        "ranged_02",
+        "ranged_03",
+        "ranged_04",
+        "ranged_05",
+        "ranged_06",
+        "ranged_07"
+      ]
+    }
+  ],
+  "recovery_mode": true,
+  "global_facial_overlay": false,
+  "hero_orb_layer": false,
+  "orb_follow": null,
+  "melee_graph_modified": false,
+  "facial_behavior": "Per-action float channels retained; contextual global facial state machine suspended during movement diagnosis.",
+  "bounded_layer_masks": [
+    "Dragon_Guides",
+    "Right_Claw"
+  ],
+  "game_tested": false
+}

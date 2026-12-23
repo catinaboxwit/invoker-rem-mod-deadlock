@@ -1,0 +1,1331 @@
+﻿path,text,duration
+sounds/vo/invoker/kidvo_la_ability_alacrity_01.vsnd_c,Wex Wex Exort!,2.4472084045410156
+sounds/vo/invoker/kidvo_la_ability_alacrity_02.vsnd_c,Alacrity!,1.3299167156219482
+sounds/vo/invoker/kidvo_la_ability_alacrity_03.vsnd_c,Zeal of Wexort!,1.8919166326522827
+sounds/vo/invoker/kidvo_la_ability_alacrity_04.vsnd_c,Gaster's Mandate of Impetuous Strife!,3.2206249237060547
+sounds/vo/invoker/kidvo_la_ability_alacrity_05.vsnd_c,Experience true swiftness!,2.514979124069214
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_01.vsnd_c,Chaos meteor!,1.9367707967758179
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_02.vsnd_c,Exort Wex Exort!,2.4314792156219482
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_03.vsnd_c,Voidal Pyroclasm!,2.3782498836517334
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_04.vsnd_c,Tarak's Descent of Fire!,2.479249954223633
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_05.vsnd_c,A celestial inferno!,2.219062566757202
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_06.vsnd_c,Gallaron's Abysal Carnesphere!,2.780083417892456
+sounds/vo/invoker/kidvo_la_ability_chaosmeteor_07.vsnd_c,Behold the meatball!,2.4038333892822266
+sounds/vo/invoker/kidvo_la_ability_coldsnap_01.vsnd_c,Cold snap!,1.5476666688919067
+sounds/vo/invoker/kidvo_la_ability_coldsnap_02.vsnd_c,Quas Trionis!,1.7354375123977661
+sounds/vo/invoker/kidvo_la_ability_coldsnap_02_02.vsnd_c,Quas Trionis!,1.9341042041778564
+sounds/vo/invoker/kidvo_la_ability_coldsnap_03.vsnd_c,Quas Frigoris!,1.889062523841858
+sounds/vo/invoker/kidvo_la_ability_coldsnap_04.vsnd_c,Sadron's Protracted Frisson!,2.775583267211914
+sounds/vo/invoker/kidvo_la_ability_coldsnap_05.vsnd_c,Learn how fragile you are!,2.2736666202545166
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_01.vsnd_c,Deafening blast!,1.715250015258789
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_01_02.vsnd_c,Deafening blast!,1.7455832958221436
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_02.vsnd_c,Quas Wex Exort!,2.1866042613983154
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_02_02.vsnd_c,Quas Wex Exort!,2.6305415630340576
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_03.vsnd_c,Tri-orbant blast!,1.8835833072662354
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_04.vsnd_c,Stupefactive Trio!,2.5724375247955322
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_05.vsnd_c,Buluphont's Aureal Incapacitator!,3.3965001106262207
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_06.vsnd_c,Sonic boom!,1.8975416421890259
+sounds/vo/invoker/kidvo_la_ability_deafeningblast_06_02.vsnd_c,Sonic boom!,1.68010413646698
+sounds/vo/invoker/kidvo_la_ability_emp_01.vsnd_c,EMP!,1.4318333864212036
+sounds/vo/invoker/kidvo_la_ability_emp_02.vsnd_c,Extractive Mana Pulse!,2.3584792613983154
+sounds/vo/invoker/kidvo_la_ability_emp_03.vsnd_c,Wex Trionis!,2.0239999294281006
+sounds/vo/invoker/kidvo_la_ability_emp_04.vsnd_c,Wex magnelectros!,2.4483542442321777
+sounds/vo/invoker/kidvo_la_ability_emp_05.vsnd_c,Shimare's Extractive Pulse!,2.738708257675171
+sounds/vo/invoker/kidvo_la_ability_emp_06.vsnd_c,Endoleon's Malevolent Perturbation!,2.939979076385498
+sounds/vo/invoker/kidvo_la_ability_emp_07.vsnd_c,Traitorous sorcery.,2.1008124351501465
+sounds/vo/invoker/kidvo_la_ability_emp_08.vsnd_c,Wrung out like a desiccated rag.,3.4605207443237305
+sounds/vo/invoker/kidvo_la_ability_emp_09.vsnd_c,Thoroughly extracted.,1.8009999990463257
+sounds/vo/invoker/kidvo_la_ability_emp_10.vsnd_c,Your well has run dry.,2.53487491607666
+sounds/vo/invoker/kidvo_la_ability_forgespirit_01.vsnd_c,Forge spirit!,1.725333333015442
+sounds/vo/invoker/kidvo_la_ability_forgespirit_02.vsnd_c,Exort Quas Exort!,2.403895854949951
+sounds/vo/invoker/kidvo_la_ability_forgespirit_03.vsnd_c,Grief Elementals!,2.0130417346954346
+sounds/vo/invoker/kidvo_la_ability_forgespirit_04.vsnd_c,Culween's Most Cunning Fabrications!,2.9001457691192627
+sounds/vo/invoker/kidvo_la_ability_forgespirit_05.vsnd_c,Ravagers of Armor and Will!,2.3888750076293945
+sounds/vo/invoker/kidvo_la_ability_forgespirit_06_02.vsnd_c,An ally from naught!,2.1267292499542236
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_01.vsnd_c,Ghost walk!,1.3298333883285522
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_02.vsnd_c,Quas Wex Quas!,2.7989583015441895
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_03.vsnd_c,Myrault's Hinder-Gast!,2.427166700363159
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_04.vsnd_c,Geist of Lethargy!,2.1925625801086426
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_05.vsnd_c,I slip from sight.,1.824958324432373
+sounds/vo/invoker/kidvo_la_ability_ghostwalk_06.vsnd_c,The ghost of Carl.,2.123979091644287
+sounds/vo/invoker/kidvo_la_ability_icewall_01.vsnd_c,Ice Wall!,1.7910000085830688
+sounds/vo/invoker/kidvo_la_ability_icewall_02.vsnd_c,Quas Quas Exort!,2.6190624237060547
+sounds/vo/invoker/kidvo_la_ability_icewall_03.vsnd_c,Bitter Rampart!,1.580791711807251
+sounds/vo/invoker/kidvo_la_ability_icewall_04.vsnd_c,Killing Wall of Koryx!,2.0838959217071533
+sounds/vo/invoker/kidvo_la_ability_icewall_05.vsnd_c,The harsh White Waste beckons.,2.636833429336548
+sounds/vo/invoker/kidvo_la_ability_icewall_06.vsnd_c,Frigid fortification!,2.5474166870117188
+sounds/vo/invoker/kidvo_la_ability_icewall_07.vsnd_c,I call upon ice and storm!,3.505979061126709
+sounds/vo/invoker/kidvo_la_ability_invoke_01.vsnd_c,One of my favorites.,2.0170209407806396
+sounds/vo/invoker/kidvo_la_ability_invoke_02.vsnd_c,Spherical sorcery!,2.1485209465026855
+sounds/vo/invoker/kidvo_la_ability_invoke_02_02.vsnd_c,Spherical sorcery!,2.2918124198913574
+sounds/vo/invoker/kidvo_la_ability_invoke_03.vsnd_c,Behold!,1.5207291841506958
+sounds/vo/invoker/kidvo_la_ability_invoke_04.vsnd_c,A rich tradition.,1.817812442779541
+sounds/vo/invoker/kidvo_la_ability_invoke_04_02.vsnd_c,A rich tradition.,1.8134583234786987
+sounds/vo/invoker/kidvo_la_ability_invoke_05.vsnd_c,Drawn from deep within.,2.1480000019073486
+sounds/vo/invoker/kidvo_la_ability_invoke_05_02.vsnd_c,Drawn from deep within.,2.5484583377838135
+sounds/vo/invoker/kidvo_la_ability_invoke_06.vsnd_c,From the great mystery.,2.305854082107544
+sounds/vo/invoker/kidvo_la_ability_invoke_06_02.vsnd_c,From the great mystery.,1.9998749494552612
+sounds/vo/invoker/kidvo_la_ability_invoke_07.vsnd_c,A spell I well remember.,2.4606873989105225
+sounds/vo/invoker/kidvo_la_ability_invoke_07_02.vsnd_c,A spell I well remember.,2.4588332176208496
+sounds/vo/invoker/kidvo_la_ability_invoke_08.vsnd_c,True Arcanery thrives!,2.569666624069214
+sounds/vo/invoker/kidvo_la_ability_invoke_08_02.vsnd_c,True Arcanery thrives!,2.6160624027252197
+sounds/vo/invoker/kidvo_la_ability_invoke_09.vsnd_c,Plucked from the Arcanery.,2.3235208988189697
+sounds/vo/invoker/kidvo_la_ability_invoke_09_02.vsnd_c,Plucked from the Arcanery.,2.7231457233428955
+sounds/vo/invoker/kidvo_la_ability_invoke_10.vsnd_c,My mind is my Arcanery.,2.518770933151245
+sounds/vo/invoker/kidvo_la_ability_invoke_11.vsnd_c,An incantation just remembered.,3.1240415573120117
+sounds/vo/invoker/kidvo_la_ability_invoke_12.vsnd_c,A charming hex.,1.7064374685287476
+sounds/vo/invoker/kidvo_la_ability_invoke_12_02.vsnd_c,A charming hex.,1.7630000114440918
+sounds/vo/invoker/kidvo_la_ability_invoke_13.vsnd_c,Enlightenment stands ready!,2.433145761489868
+sounds/vo/invoker/kidvo_la_ability_invoke_14.vsnd_c,Words of power.,1.6885833740234375
+sounds/vo/invoker/kidvo_la_ability_invoke_14_02.vsnd_c,Words of power.,1.8089375495910645
+sounds/vo/invoker/kidvo_la_ability_invoke_15.vsnd_c,Witness true sorcery!,2.6132917404174805
+sounds/vo/invoker/kidvo_la_ability_invoke_15_02.vsnd_c,Witness true sorcery!,2.2816667556762695
+sounds/vo/invoker/kidvo_la_ability_invoke_16_02.vsnd_c,Augury abounds.,2.099250078201294
+sounds/vo/invoker/kidvo_la_ability_invoke_17.vsnd_c,Arcana known only to me!,2.594270944595337
+sounds/vo/invoker/kidvo_la_ability_invoke_17_02.vsnd_c,Arcana known only to me!,3.2231457233428955
+sounds/vo/invoker/kidvo_la_ability_invoke_18.vsnd_c,Invoke the elements!,2.1308541297912598
+sounds/vo/invoker/kidvo_la_ability_invoke_18_02.vsnd_c,Invoke the elements!,2.0097498893737793
+sounds/vo/invoker/kidvo_la_ability_sunstrike_01.vsnd_c,Sun strike!,1.7522708177566528
+sounds/vo/invoker/kidvo_la_ability_sunstrike_01_02.vsnd_c,Sun strike!,1.5213749408721924
+sounds/vo/invoker/kidvo_la_ability_sunstrike_02.vsnd_c,Exort Trionis!,1.996500015258789
+sounds/vo/invoker/kidvo_la_ability_sunstrike_02_03.vsnd_c,Exort Trionis!,2.102708339691162
+sounds/vo/invoker/kidvo_la_ability_sunstrike_03.vsnd_c,Exort Tri-Solar!,2.278291702270508
+sounds/vo/invoker/kidvo_la_ability_sunstrike_04.vsnd_c,Harlek's Incantation of Incineration!,3.793062448501587
+sounds/vo/invoker/kidvo_la_ability_sunstrike_05.vsnd_c,The skies set you aflame!,2.596708297729492
+sounds/vo/invoker/kidvo_la_ability_tornado_01.vsnd_c,Tornado!,1.627500057220459
+sounds/vo/invoker/kidvo_la_ability_tornado_02.vsnd_c,Wex Quas Wex!,2.2005417346954346
+sounds/vo/invoker/kidvo_la_ability_tornado_03.vsnd_c,Wex cyclonus!,2.0057709217071533
+sounds/vo/invoker/kidvo_la_ability_tornado_04.vsnd_c,Claws of Tornarus!,2.2606041431427
+sounds/vo/invoker/kidvo_la_ability_tornado_05.vsnd_c,My foes aloft.,2.118541717529297
+sounds/vo/invoker/kidvo_la_anger_01.vsnd_c,Ow!,1.2769166231155396
+sounds/vo/invoker/kidvo_la_anger_02.vsnd_c,Grr!,1.3133541345596313
+sounds/vo/invoker/kidvo_la_anger_03.vsnd_c,Hmrr!,1.0938750505447388
+sounds/vo/invoker/kidvo_la_anger_04.vsnd_c,Oh!,1.0287708044052124
+sounds/vo/invoker/kidvo_la_anger_05.vsnd_c,Hrmmm!,1.47014582157135
+sounds/vo/invoker/kidvo_la_anger_06.vsnd_c,Mmh!,1.1182500123977661
+sounds/vo/invoker/kidvo_la_anger_07.vsnd_c,Ahh!,1.1316041946411133
+sounds/vo/invoker/kidvo_la_anger_08.vsnd_c,Ahh!,1.3076250553131104
+sounds/vo/invoker/kidvo_la_anger_09.vsnd_c,Uhh!,1.3673332929611206
+sounds/vo/invoker/kidvo_la_anger_10.vsnd_c,Ahh!,1.3919792175292969
+sounds/vo/invoker/kidvo_la_anger_11.vsnd_c,Uhhh!,1.7036666870117188
+sounds/vo/invoker/kidvo_la_anger_12.vsnd_c,Uh huh!,1.9047291278839111
+sounds/vo/invoker/kidvo_la_anger_13.vsnd_c,Uh huh!,1.784500002861023
+sounds/vo/invoker/kidvo_la_arcane_01.vsnd_c,Arcane power!,1.6161874532699585
+sounds/vo/invoker/kidvo_la_arcane_01_02.vsnd_c,Arcane power!,1.7089791297912598
+sounds/vo/invoker/kidvo_la_arcane_02.vsnd_c,The universe grants my due.,2.320187568664551
+sounds/vo/invoker/kidvo_la_attack_01.vsnd_c,Attack!,1.2706458568572998
+sounds/vo/invoker/kidvo_la_attack_01_02.vsnd_c,Attack!,1.223395824432373
+sounds/vo/invoker/kidvo_la_attack_02.vsnd_c,Nigh unto death!,1.7901666164398193
+sounds/vo/invoker/kidvo_la_attack_03.vsnd_c,Athwart my path.,2.0364582538604736
+sounds/vo/invoker/kidvo_la_attack_04.vsnd_c,Ill luck upon you.,2.1172709465026855
+sounds/vo/invoker/kidvo_la_attack_05.vsnd_c,Fight me!,1.7211666107177734
+sounds/vo/invoker/kidvo_la_attack_05_02.vsnd_c,Fight me!,1.4773750305175781
+sounds/vo/invoker/kidvo_la_attack_06.vsnd_c,You dare fight me?,2.6410417556762695
+sounds/vo/invoker/kidvo_la_attack_07.vsnd_c,Harken unto me.,1.6757291555404663
+sounds/vo/invoker/kidvo_la_attack_08.vsnd_c,Knowledge is power!,2.2009999752044678
+sounds/vo/invoker/kidvo_la_attack_09.vsnd_c,The learned one strikes.,2.3737292289733887
+sounds/vo/invoker/kidvo_la_attack_10.vsnd_c,Who threatens my concentration?,2.796562433242798
+sounds/vo/invoker/kidvo_la_attack_11.vsnd_c,I'll not be interrupted.,2.097229242324829
+sounds/vo/invoker/kidvo_la_attack_12.vsnd_c,An honor to fight me.,2.552375078201294
+sounds/vo/invoker/kidvo_la_attack_13.vsnd_c,Your death approaches.,2.5579373836517334
+sounds/vo/invoker/kidvo_la_attack_14.vsnd_c,Count your moments.,1.9134583473205566
+sounds/vo/invoker/kidvo_la_attack_15.vsnd_c,This ends.,1.7874791622161865
+sounds/vo/invoker/kidvo_la_attack_pain_01_02.vsnd_c,Attack!,1.2479166984558105
+sounds/vo/invoker/kidvo_la_attack_pain_02_02.vsnd_c,Nigh unto death!,1.8525208234786987
+sounds/vo/invoker/kidvo_la_attack_pain_03_02.vsnd_c,Athwart my path.,1.8223541975021362
+sounds/vo/invoker/kidvo_la_attack_pain_04_02.vsnd_c,Ill luck upon you.,1.9276041984558105
+sounds/vo/invoker/kidvo_la_attack_pain_05_02.vsnd_c,Fight me!,1.5182708501815796
+sounds/vo/invoker/kidvo_la_attack_pain_06_02.vsnd_c,You dare fight me?,1.7646249532699585
+sounds/vo/invoker/kidvo_la_attack_pain_07_02.vsnd_c,Harken unto me.,1.8513541221618652
+sounds/vo/invoker/kidvo_la_attack_pain_08_02.vsnd_c,Knowledge is power!,2.1714582443237305
+sounds/vo/invoker/kidvo_la_attack_pain_09_02.vsnd_c,The learned one strikes.,2.1395416259765625
+sounds/vo/invoker/kidvo_la_attack_pain_10_02.vsnd_c,Who threatens my concentration?,2.6437082290649414
+sounds/vo/invoker/kidvo_la_attack_pain_11_02.vsnd_c,I'll not be interrupted.,2.184687614440918
+sounds/vo/invoker/kidvo_la_attack_pain_12_02.vsnd_c,An honor to fight me.,1.8757708072662354
+sounds/vo/invoker/kidvo_la_attack_pain_13_02.vsnd_c,Your death approaches.,2.0798957347869873
+sounds/vo/invoker/kidvo_la_attack_pain_14_02.vsnd_c,Count your moments.,1.7566457986831665
+sounds/vo/invoker/kidvo_la_attack_pain_15_02.vsnd_c,This ends.,1.3715416193008423
+sounds/vo/invoker/kidvo_la_begin_01.vsnd_c,So begins a new age of knowledge!,3.4447708129882812
+sounds/vo/invoker/kidvo_la_begin_02.vsnd_c,I've been waiting a long time for this. Relatively.,3.9168541431427
+sounds/vo/invoker/kidvo_la_begin_03.vsnd_c,This day will be long remembered by those who survive my fury.,4.774083137512207
+sounds/vo/invoker/kidvo_la_blink_01.vsnd_c,Blink dagger!,1.4108749628067017
+sounds/vo/invoker/kidvo_la_blink_02.vsnd_c,Dagger of the mind.,1.8203542232513428
+sounds/vo/invoker/kidvo_la_bottle_01.vsnd_c,I will recall you at a later point.,2.2612082958221436
+sounds/vo/invoker/kidvo_la_bottle_02.vsnd_c,I will think upon this for a time.,2.5806875228881836
+sounds/vo/invoker/kidvo_la_bottle_03.vsnd_c,Be mindful of your purpose.,2.1392500400543213
+sounds/vo/invoker/kidvo_la_bounty_01.vsnd_c,Bounty!,1.1493124961853027
+sounds/vo/invoker/kidvo_la_bounty_01_02.vsnd_c,Bounty!,1.0514166355133057
+sounds/vo/invoker/kidvo_la_bounty_02_02.vsnd_c,As was owed!,1.4949582815170288
+sounds/vo/invoker/kidvo_la_cast_01.vsnd_c,You should be more fully aware of me!,2.7806458473205566
+sounds/vo/invoker/kidvo_la_cast_02.vsnd_c,"Withersoever you go, I follow.",3.6384999752044678
+sounds/vo/invoker/kidvo_la_cast_03.vsnd_c,Prepare your mind for death!,2.755458354949951
+sounds/vo/invoker/kidvo_la_cast_04.vsnd_c,Behold my arsenal!,2.7392709255218506
+sounds/vo/invoker/kidvo_la_cast_04_02.vsnd_c,Behold my arsenal!,2.6189582347869873
+sounds/vo/invoker/kidvo_la_cast_pain_01.vsnd_c,You should be more fully aware of me!,2.580145835876465
+sounds/vo/invoker/kidvo_la_cast_pain_02.vsnd_c,"Withersoever you go, I follow.",3.2773125171661377
+sounds/vo/invoker/kidvo_la_cast_pain_03.vsnd_c,Prepare your mind for death!,2.5489375591278076
+sounds/vo/invoker/kidvo_la_cast_pain_04.vsnd_c,Behold my arsenal!,2.7302916049957275
+sounds/vo/invoker/kidvo_la_crumwiz_01.vsnd_c,Crummy wizard!,1.3614791631698608
+sounds/vo/invoker/kidvo_la_death_01.vsnd_c,No!,2.550687551498413
+sounds/vo/invoker/kidvo_la_death_01_02.vsnd_c,No!,2.2538750171661377
+sounds/vo/invoker/kidvo_la_death_02.vsnd_c,Darkness and ignorance take you all!,3.1503334045410156
+sounds/vo/invoker/kidvo_la_death_03.vsnd_c,My magics die with me.,2.383125066757202
+sounds/vo/invoker/kidvo_la_death_04.vsnd_c,An end to ages of learning.,2.345750093460083
+sounds/vo/invoker/kidvo_la_death_05.vsnd_c,The archives of time are lost with me.,3.0535833835601807
+sounds/vo/invoker/kidvo_la_death_06.vsnd_c,"Outside my mind, nothing is real.",3.0237083435058594
+sounds/vo/invoker/kidvo_la_death_07.vsnd_c,"All that matters, perishes with me.",3.0258123874664307
+sounds/vo/invoker/kidvo_la_death_08.vsnd_c,It was...not enough.,2.9462082386016846
+sounds/vo/invoker/kidvo_la_death_09.vsnd_c,Forget me not!,1.5894792079925537
+sounds/vo/invoker/kidvo_la_death_10.vsnd_c,Wex...Quas...Exorrr...aggghhh...,5.055958271026611
+sounds/vo/invoker/kidvo_la_death_11.vsnd_c,Dead loss.,1.3012499809265137
+sounds/vo/invoker/kidvo_la_death_12_03.vsnd_c,The final tabulation.,2.3998959064483643
+sounds/vo/invoker/kidvo_la_death_13_03.vsnd_c,Put me out of your mind.,1.9170833826065063
+sounds/vo/invoker/kidvo_la_deny_01.vsnd_c,Denied!,1.218083381652832
+sounds/vo/invoker/kidvo_la_deny_01_02.vsnd_c,Denied!,1.332124948501587
+sounds/vo/invoker/kidvo_la_deny_02.vsnd_c,Denied!,1.156833291053772
+sounds/vo/invoker/kidvo_la_deny_02_03.vsnd_c,Denied!,1.215583324432373
+sounds/vo/invoker/kidvo_la_deny_03.vsnd_c,All things fall.,1.8587291240692139
+sounds/vo/invoker/kidvo_la_deny_04.vsnd_c,Short-sighted of you.,1.7467082738876343
+sounds/vo/invoker/kidvo_la_deny_05.vsnd_c,No.,0.9465000033378601
+sounds/vo/invoker/kidvo_la_deny_05_02.vsnd_c,No.,1.017187476158142
+sounds/vo/invoker/kidvo_la_deny_06.vsnd_c,Methinks you wanted that.,1.8382083177566528
+sounds/vo/invoker/kidvo_la_deny_07.vsnd_c,Demised.,1.230645775794983
+sounds/vo/invoker/kidvo_la_deny_08.vsnd_c,Tis nuncupatory!,1.9893125295639038
+sounds/vo/invoker/kidvo_la_deny_09.vsnd_c,It's all the same to me.,1.8772499561309814
+sounds/vo/invoker/kidvo_la_deny_11.vsnd_c,Ha ha ha!,1.2646666765213013
+sounds/vo/invoker/kidvo_la_deny_12.vsnd_c,Ha ha ha ha!,1.683604121208191
+sounds/vo/invoker/kidvo_la_deny_13.vsnd_c,Ha ha ha heh!,1.348395824432373
+sounds/vo/invoker/kidvo_la_deny_14.vsnd_c,Ha ha ha ha haa!,1.7397708892822266
+sounds/vo/invoker/kidvo_la_doubdam_01.vsnd_c,Double damage!,1.4721875190734863
+sounds/vo/invoker/kidvo_la_doubdam_02.vsnd_c,Redoubled concentration.,2.3279166221618652
+sounds/vo/invoker/kidvo_la_failure_01.vsnd_c,This spell works nowise!,2.2853124141693115
+sounds/vo/invoker/kidvo_la_failure_02.vsnd_c,This magic...disappoints.,2.6047708988189697
+sounds/vo/invoker/kidvo_la_failure_03.vsnd_c,My memory fails me.,1.8478541374206543
+sounds/vo/invoker/kidvo_la_failure_04.vsnd_c,Did I miscast?,1.574874997138977
+sounds/vo/invoker/kidvo_la_failure_05.vsnd_c,My concentration--shattered!,2.735395908355713
+sounds/vo/invoker/kidvo_la_failure_06.vsnd_c,Did I mix my magics?,1.926520824432373
+sounds/vo/invoker/kidvo_la_failure_07.vsnd_c,Words fail me...,1.7993541955947876
+sounds/vo/invoker/kidvo_la_failure_08.vsnd_c,"Ruinous, ill-fated spell.",2.89579176902771
+sounds/vo/invoker/kidvo_la_failure_09.vsnd_c,Perturbations!,1.650333285331726
+sounds/vo/invoker/kidvo_la_failure_10.vsnd_c,Lamentable!,1.666729211807251
+sounds/vo/invoker/kidvo_la_failure_11.vsnd_c,Infelicitous!,1.8021667003631592
+sounds/vo/invoker/kidvo_la_failure_12.vsnd_c,The errant cosmos works against me!,3.1647708415985107
+sounds/vo/invoker/kidvo_la_failure_13.vsnd_c,No matter.,1.4986250400543213
+sounds/vo/invoker/kidvo_la_fastres_01.vsnd_c,"Remember me, for I will remember you!",3.634958267211914
+sounds/vo/invoker/kidvo_la_fastres_02.vsnd_c,Death is but a lapse in my concentration...,3.471270799636841
+sounds/vo/invoker/kidvo_la_first_01.vsnd_c,"First blood, as indeed I am first in everything.",5.081250190734863
+sounds/vo/invoker/kidvo_la_first_02.vsnd_c,First blood was never yours to take.,3.114208221435547
+sounds/vo/invoker/kidvo_la_first_03.vsnd_c,"First blood! At last, no headmaster to save you.",5.04087495803833
+sounds/vo/invoker/kidvo_la_happy_01.vsnd_c,Mmm!,1.2127916812896729
+sounds/vo/invoker/kidvo_la_happy_02.vsnd_c,Mmm.,1.300291657447815
+sounds/vo/invoker/kidvo_la_happy_03.vsnd_c,Ha ha. Unhnh!,2.1960415840148926
+sounds/vo/invoker/kidvo_la_happy_04.vsnd_c,Mm.,1.0886458158493042
+sounds/vo/invoker/kidvo_la_happy_05.vsnd_c,Hmm!,1.1184791326522827
+sounds/vo/invoker/kidvo_la_happy_06.vsnd_c,Hm!,0.879479169845581
+sounds/vo/invoker/kidvo_la_happy_07.vsnd_c,Hm Hm!,1.0084583759307861
+sounds/vo/invoker/kidvo_la_haste_01.vsnd_c,Haste!,1.0679999589920044
+sounds/vo/invoker/kidvo_la_haste_02.vsnd_c,"Still, not as swift as the speed of my thoughts.",3.6051459312438965
+sounds/vo/invoker/kidvo_la_illus_01.vsnd_c,Illusion!,1.300208330154419
+sounds/vo/invoker/kidvo_la_illus_02.vsnd_c,I'm betwixt myself.,1.884541630744934
+sounds/vo/invoker/kidvo_la_immort_01.vsnd_c,Immortality!,1.6491458415985107
+sounds/vo/invoker/kidvo_la_immort_02.vsnd_c,For ages more!,1.8219374418258667
+sounds/vo/invoker/kidvo_la_inthebag_01.vsnd_c,It falls to me to inform you that this one is in the bag!,4.244645595550537
+sounds/vo/invoker/kidvo_la_inthebag_02.vsnd_c,I've learned more than enough to ensure that this one is in the bag.,4.4495415687561035
+sounds/vo/invoker/kidvo_la_intro_01.vsnd_c,This is my kind of story.,2.3619167804718018
+sounds/vo/invoker/kidvo_la_intro_01_02.vsnd_c,,2.283541679382324
+sounds/vo/invoker/kidvo_la_intro_02.vsnd_c,Woaaaaaah!,1.9967708587646484
+sounds/vo/invoker/kidvo_la_intro_02_02.vsnd_c,,2.7700417041778564
+sounds/vo/invoker/kidvo_la_intro_02_03.vsnd_c,,3.2524375915527344
+sounds/vo/invoker/kidvo_la_intro_03.vsnd_c,Hmm. Just as I expected.,2.35058331489563
+sounds/vo/invoker/kidvo_la_intro_04.vsnd_c,Yes! It worked!,2.2129790782928467
+sounds/vo/invoker/kidvo_la_intro_04_02.vsnd_c,,1.9486249685287476
+sounds/vo/invoker/kidvo_la_invis_01.vsnd_c,Invisibility!,1.6890000104904175
+sounds/vo/invoker/kidvo_la_invis_02.vsnd_c,What need have I for this?,1.884041666984558
+sounds/vo/invoker/kidvo_la_invis_03.vsnd_c,I have orbs for this.,1.6849374771118164
+sounds/vo/invoker/kidvo_la_item_01.vsnd_c,Boots of Travel!,1.5556249618530273
+sounds/vo/invoker/kidvo_la_item_02.vsnd_c,Veil of Discord!,1.8241666555404663
+sounds/vo/invoker/kidvo_la_item_03.vsnd_c,Scythe of Vyse!,1.684916615486145
+sounds/vo/invoker/kidvo_la_item_04.vsnd_c,Necronomicon!,1.7855833768844604
+sounds/vo/invoker/kidvo_la_item_05.vsnd_c,Heart of Tarrasque!,1.6122708320617676
+sounds/vo/invoker/kidvo_la_item_06.vsnd_c,Shiva's Guard!,1.760312557220459
+sounds/vo/invoker/kidvo_la_item_07.vsnd_c,Black King Bar!,1.9062082767486572
+sounds/vo/invoker/kidvo_la_item_08.vsnd_c,Linken's Sphere!,1.7392292022705078
+sounds/vo/invoker/kidvo_la_item_09.vsnd_c,Another Sphere!,1.7541874647140503
+sounds/vo/invoker/kidvo_la_item_10.vsnd_c,I'll take all the spheres I can get.,2.4086458683013916
+sounds/vo/invoker/kidvo_la_item_11.vsnd_c,Dagon!,0.9553958177566528
+sounds/vo/invoker/kidvo_la_item_12.vsnd_c,Divine Scepter!,1.9445416927337646
+sounds/vo/invoker/kidvo_la_item_13.vsnd_c,Orchid Malevolence!,1.741937518119812
+sounds/vo/invoker/kidvo_la_item_14.vsnd_c,Force Staff!,1.5802916288375854
+sounds/vo/invoker/kidvo_la_item_15.vsnd_c,Satanic.,1.2515000104904175
+sounds/vo/invoker/kidvo_la_item_16.vsnd_c,Bloodthorn!,1.5659375190734863
+sounds/vo/invoker/kidvo_la_item_17.vsnd_c,Octarine Core.,1.6148542165756226
+sounds/vo/invoker/kidvo_la_item_18.vsnd_c,Mjollnir.,1.4249792098999023
+sounds/vo/invoker/kidvo_la_item_19.vsnd_c,Assault Cuirass.,1.8223750591278076
+sounds/vo/invoker/kidvo_la_item_20.vsnd_c,Abyssal Blade.,1.659000039100647
+sounds/vo/invoker/kidvo_la_item_21.vsnd_c,Basher!,1.2378333806991577
+sounds/vo/invoker/kidvo_la_item_22.vsnd_c,Radiance!,1.3032499551773071
+sounds/vo/invoker/kidvo_la_item_23.vsnd_c,Eye of Skadi.,1.6004999876022339
+sounds/vo/invoker/kidvo_la_item_24.vsnd_c,Hurricaine Pike!,1.7380833625793457
+sounds/vo/invoker/kidvo_la_item_25.vsnd_c,Divine Rapier...,1.5845625400543213
+sounds/vo/invoker/kidvo_la_item_26.vsnd_c,Refresher Orb.,1.603541612625122
+sounds/vo/invoker/kidvo_la_item_27.vsnd_c,Butterfly.,1.3366249799728394
+sounds/vo/invoker/kidvo_la_item_28.vsnd_c,Hand of Midas.,1.7231874465942383
+sounds/vo/invoker/kidvo_la_item_29.vsnd_c,Manta Style.,1.7132083177566528
+sounds/vo/invoker/kidvo_la_item_30.vsnd_c,Daedalus.,1.1183542013168335
+sounds/vo/invoker/kidvo_la_item_31.vsnd_c,Desolator.,1.4022083282470703
+sounds/vo/invoker/kidvo_la_item_32.vsnd_c,Diffusal Blade.,1.7400416135787964
+sounds/vo/invoker/kidvo_la_item_33.vsnd_c,Echo Sabre.,1.4490000009536743
+sounds/vo/invoker/kidvo_la_item_34.vsnd_c,Shadow Blade.,1.4310208559036255
+sounds/vo/invoker/kidvo_la_item_35.vsnd_c,Heaven's Halberd.,1.6096041202545166
+sounds/vo/invoker/kidvo_la_item_36.vsnd_c,Monkey King Bar.,1.9361250400543213
+sounds/vo/invoker/kidvo_la_item_37.vsnd_c,Gem of Truesight.,1.6363333463668823
+sounds/vo/invoker/kidvo_la_item_38.vsnd_c,Sange & Yasha.,1.7046666145324707
+sounds/vo/invoker/kidvo_la_item_39.vsnd_c,Kaya,1.0454167127609253
+sounds/vo/invoker/kidvo_la_item_40.vsnd_c,Kaya & Sange,1.7569999694824219
+sounds/vo/invoker/kidvo_la_item_41.vsnd_c,Yasha & Kaya,1.7298542261123657
+sounds/vo/invoker/kidvo_la_item_42.vsnd_c,Rod of Atos,1.6543124914169312
+sounds/vo/invoker/kidvo_la_item_43.vsnd_c,Nullifier.,1.4808958768844604
+sounds/vo/invoker/kidvo_la_item_44.vsnd_c,Aeon Disk.,1.4069374799728394
+sounds/vo/invoker/kidvo_la_item_45.vsnd_c,Spirit Vessel.,1.8327916860580444
+sounds/vo/invoker/kidvo_la_item_46.vsnd_c,Silver Edge.,1.6230833530426025
+sounds/vo/invoker/kidvo_la_item_47.vsnd_c,Meteor Hammer.,1.4635833501815796
+sounds/vo/invoker/kidvo_la_item_48.vsnd_c,Ghost Scepter.,1.7137082815170288
+sounds/vo/invoker/kidvo_la_item_49.vsnd_c,Ethereal Blade.,1.848895788192749
+sounds/vo/invoker/kidvo_la_item_50.vsnd_c,Solar Crest.,1.6425416469573975
+sounds/vo/invoker/kidvo_la_item_51.vsnd_c,Lotus Orb.,1.5693750381469727
+sounds/vo/invoker/kidvo_la_item_52.vsnd_c,Glimmer Cape.,1.479229211807251
+sounds/vo/invoker/kidvo_la_item_53.vsnd_c,Bloodstone.,1.5674999952316284
+sounds/vo/invoker/kidvo_la_item_54.vsnd_c,Aether Lens,1.4318125247955322
+sounds/vo/invoker/kidvo_la_item_55.vsnd_c,Crystalys,1.3403124809265137
+sounds/vo/invoker/kidvo_la_item_56.vsnd_c,Tome of Knowledge,1.8158124685287476
+sounds/vo/invoker/kidvo_la_item_57.vsnd_c,Faerie Fire.,1.6863958835601807
+sounds/vo/invoker/kidvo_la_item_58.vsnd_c,Faerie Fire. Excellent.,2.389770746231079
+sounds/vo/invoker/kidvo_la_item_59.vsnd_c,Arcane necessities.,2.046395778656006
+sounds/vo/invoker/kidvo_la_item_60.vsnd_c,I'll go wherever I want!,2.1116459369659424
+sounds/vo/invoker/kidvo_la_item_61.vsnd_c,There is much to like about this.,2.2727084159851074
+sounds/vo/invoker/kidvo_la_item_62.vsnd_c,They couldn't stop me before.,2.097083330154419
+sounds/vo/invoker/kidvo_la_item_63.vsnd_c,Let us see what I can do.,2.4655001163482666
+sounds/vo/invoker/kidvo_la_item_64.vsnd_c,This one's my favorite!,1.9579792022705078
+sounds/vo/invoker/kidvo_la_item_65.vsnd_c,Powers of polymorph!,2.161562442779541
+sounds/vo/invoker/kidvo_la_kill_01.vsnd_c,Did I hear a squeak?,2.079124927520752
+sounds/vo/invoker/kidvo_la_kill_02.vsnd_c,I must have stepped on something.,2.669520854949951
+sounds/vo/invoker/kidvo_la_kill_03.vsnd_c,"Whatever that was, twas scarcely worth my notice.",3.8663125038146973
+sounds/vo/invoker/kidvo_la_kill_04.vsnd_c,"Whosoever stands against me, stands briefly.",4.51200008392334
+sounds/vo/invoker/kidvo_la_kill_05.vsnd_c,Fools die...as you well know.,3.620541572570801
+sounds/vo/invoker/kidvo_la_kill_06.vsnd_c,Give it not a second thought.,2.272791624069214
+sounds/vo/invoker/kidvo_la_kill_07.vsnd_c,Mark these words: they're the last you'll hear.,4.1226043701171875
+sounds/vo/invoker/kidvo_la_kill_08.vsnd_c,Your ignorance ensured your demise.,3.090562582015991
+sounds/vo/invoker/kidvo_la_kill_09.vsnd_c,"You'd have done better to clothe yourself in knowledge, for all the good your scraps of armor did you.",6.058812618255615
+sounds/vo/invoker/kidvo_la_kill_10.vsnd_c,You die as you lived: insipid and ignorant.,4.232458114624023
+sounds/vo/invoker/kidvo_la_kill_11_02.vsnd_c,"You were no match for my powers. But then, who is?",4.739020824432373
+sounds/vo/invoker/kidvo_la_kill_12.vsnd_c,"Like a match already dim and damp, your mind snuffs out.",4.2386250495910645
+sounds/vo/invoker/kidvo_la_kill_13.vsnd_c,I outlive another.,1.9588749408721924
+sounds/vo/invoker/kidvo_la_kill_14.vsnd_c,Your insignificance astounds.,2.458458423614502
+sounds/vo/invoker/kidvo_la_kill_15.vsnd_c,None shall mind your absence.,2.14760422706604
+sounds/vo/invoker/kidvo_la_kill_16.vsnd_c,Ha ha ha ha haa!,2.018312454223633
+sounds/vo/invoker/kidvo_la_kill_17.vsnd_c,Ha ha ha ha haa!,1.5008125305175781
+sounds/vo/invoker/kidvo_la_kill_18.vsnd_c,Ha ha ha ha haa!,2.0436666011810303
+sounds/vo/invoker/kidvo_la_kill_19.vsnd_c,Ha ha ha ha haa!,2.0233333110809326
+sounds/vo/invoker/kidvo_la_kill_19_02.vsnd_c,Ha ha ha!,1.6838749647140503
+sounds/vo/invoker/kidvo_la_lasthit_01.vsnd_c,Insipid.,1.198312520980835
+sounds/vo/invoker/kidvo_la_lasthit_02.vsnd_c,I've forgotten you already.,2.239708423614502
+sounds/vo/invoker/kidvo_la_lasthit_03.vsnd_c,Peculiar.,1.3485208749771118
+sounds/vo/invoker/kidvo_la_lasthit_04.vsnd_c,Gold for little toil.,1.8581666946411133
+sounds/vo/invoker/kidvo_la_lasthit_05.vsnd_c,Such abnegation.,2.2487709522247314
+sounds/vo/invoker/kidvo_la_lasthit_06_02.vsnd_c,Profitable engagement.,2.025083303451538
+sounds/vo/invoker/kidvo_la_lasthit_07.vsnd_c,Well gotten gains.,1.9640624523162842
+sounds/vo/invoker/kidvo_la_lasthit_08.vsnd_c,A small annihilation.,1.9117499589920044
+sounds/vo/invoker/kidvo_la_lasthit_09.vsnd_c,As I will.,1.4254374504089355
+sounds/vo/invoker/kidvo_la_lasthit_10.vsnd_c,So mote it be.,1.7514375448226929
+sounds/vo/invoker/kidvo_la_lasthit_pain_01.vsnd_c,Insipid.,1.4006667137145996
+sounds/vo/invoker/kidvo_la_lasthit_pain_02.vsnd_c,I've forgotten you already.,2.125999927520752
+sounds/vo/invoker/kidvo_la_lasthit_pain_03.vsnd_c,Peculiar.,1.5369374752044678
+sounds/vo/invoker/kidvo_la_lasthit_pain_04.vsnd_c,Gold for little toil.,2.103895902633667
+sounds/vo/invoker/kidvo_la_lasthit_pain_05.vsnd_c,Such abnegation.,2.035895824432373
+sounds/vo/invoker/kidvo_la_lasthit_pain_06.vsnd_c,Profitable engagement.,2.03989577293396
+sounds/vo/invoker/kidvo_la_lasthit_pain_07.vsnd_c,Well gotten gains.,1.7281666994094849
+sounds/vo/invoker/kidvo_la_lasthit_pain_08.vsnd_c,A small annihilation.,1.9108542203903198
+sounds/vo/invoker/kidvo_la_lasthit_pain_09.vsnd_c,As I will.,1.3830000162124634
+sounds/vo/invoker/kidvo_la_lasthit_pain_10.vsnd_c,So mote it be.,1.7609583139419556
+sounds/vo/invoker/kidvo_la_laugh_01.vsnd_c,Ha ha ha ha ha ha!,2.715104103088379
+sounds/vo/invoker/kidvo_la_laugh_02.vsnd_c,Ha ha ha ha!,1.9267292022705078
+sounds/vo/invoker/kidvo_la_laugh_03.vsnd_c,Ha ha ha ha ha huh huh huh huh huh.,3.322999954223633
+sounds/vo/invoker/kidvo_la_laugh_04.vsnd_c,Ah ha ha ha ha ha ha hm hm hm hm.,3.909374952316284
+sounds/vo/invoker/kidvo_la_laugh_05.vsnd_c,Hmmm hmm hmm hmm hm ha ha ha ha ha ha!,3.730062484741211
+sounds/vo/invoker/kidvo_la_laugh_06.vsnd_c,Hm hm hmm hmm hmm hmm hmm hmmm.,3.317479133605957
+sounds/vo/invoker/kidvo_la_laugh_07.vsnd_c,Ho ho ho! Ha ha ho ho ho!,2.994208335876465
+sounds/vo/invoker/kidvo_la_laugh_08.vsnd_c,Mwa ha ha ha ha!,2.64424991607666
+sounds/vo/invoker/kidvo_la_laugh_09.vsnd_c,Ah ha ha ha ha ha ha ha ha haaa!,3.200437545776367
+sounds/vo/invoker/kidvo_la_laugh_10.vsnd_c,Ha ha ha!,1.481541633605957
+sounds/vo/invoker/kidvo_la_laugh_11.vsnd_c,Ho ho! Ha ha!,2.2951250076293945
+sounds/vo/invoker/kidvo_la_laugh_12.vsnd_c,Ha!,1.242270827293396
+sounds/vo/invoker/kidvo_la_laugh_13.vsnd_c,Ho ho ho ha!,1.6724375486373901
+sounds/vo/invoker/kidvo_la_laugh_14.vsnd_c,Ah ha ha ha ha!,1.959458351135254
+sounds/vo/invoker/kidvo_la_level_01.vsnd_c,"Oh, they'll rue the day they crossed me!",3.1785624027252197
+sounds/vo/invoker/kidvo_la_level_02.vsnd_c,With unerring proficiency!,2.5378124713897705
+sounds/vo/invoker/kidvo_la_level_03.vsnd_c,The profundities are mine to ransack!,2.457270860671997
+sounds/vo/invoker/kidvo_la_level_04.vsnd_c,My totality eclipses the cosm.,2.9148333072662354
+sounds/vo/invoker/kidvo_la_level_05.vsnd_c,I am a beacon of knowledge blazing out across a black sea of ignorance.,5.459770679473877
+sounds/vo/invoker/kidvo_la_level_06.vsnd_c,Cause for my enemies to dwell on me exclusively!,3.192291736602783
+sounds/vo/invoker/kidvo_la_level_07.vsnd_c,Vital attainment!,1.9041874408721924
+sounds/vo/invoker/kidvo_la_level_08.vsnd_c,Enlightenment is mine!,2.0835208892822266
+sounds/vo/invoker/kidvo_la_level_09.vsnd_c,The bliss of comprehension!,2.504520893096924
+sounds/vo/invoker/kidvo_la_level_10.vsnd_c,Ha ha ha ha haa!,2.219562530517578
+sounds/vo/invoker/kidvo_la_level_11.vsnd_c,Ha ha!,1.528333306312561
+sounds/vo/invoker/kidvo_la_level_12.vsnd_c,Hm hm hm hmm hmmm.,1.3899791240692139
+sounds/vo/invoker/kidvo_la_level_13.vsnd_c,Ha ha ha!,1.2928333282470703
+sounds/vo/invoker/kidvo_la_level_13_02.vsnd_c,Ha ha ha ha ha!,1.624250054359436
+sounds/vo/invoker/kidvo_la_level_14.vsnd_c,Mwa ha ha ha ha ha ha!,3.6853957176208496
+sounds/vo/invoker/kidvo_la_lose_01.vsnd_c,No!,1.1666250228881836
+sounds/vo/invoker/kidvo_la_lose_01_02.vsnd_c,No!,1.1958750486373901
+sounds/vo/invoker/kidvo_la_lose_01_03.vsnd_c,No!,1.27524995803833
+sounds/vo/invoker/kidvo_la_lose_01_04.vsnd_c,No!,1.309249997138977
+sounds/vo/invoker/kidvo_la_lose_01_05.vsnd_c,No!,1.5942708253860474
+sounds/vo/invoker/kidvo_la_lose_01_06.vsnd_c,No!,1.693833351135254
+sounds/vo/invoker/kidvo_la_lose_02_06.vsnd_c,Defeated!,1.7348542213439941
+sounds/vo/invoker/kidvo_la_lose_02_07.vsnd_c,Defeated!,1.6204166412353516
+sounds/vo/invoker/kidvo_la_lose_03_02.vsnd_c,My mind...unravels!,2.392979145050049
+sounds/vo/invoker/kidvo_la_move_01.vsnd_c,Yes!,1.4991666078567505
+sounds/vo/invoker/kidvo_la_move_01_02.vsnd_c,Yes!,1.3011457920074463
+sounds/vo/invoker/kidvo_la_move_02.vsnd_c,Avowedly!,1.387041687965393
+sounds/vo/invoker/kidvo_la_move_03.vsnd_c,I proceed.,1.8313958644866943
+sounds/vo/invoker/kidvo_la_move_04_02.vsnd_c,Away hence.,1.9342291355133057
+sounds/vo/invoker/kidvo_la_move_05.vsnd_c,Forthwith.,1.3931041955947876
+sounds/vo/invoker/kidvo_la_move_06.vsnd_c,Thither I go.,1.7166249752044678
+sounds/vo/invoker/kidvo_la_move_07.vsnd_c,Well away.,1.4801042079925537
+sounds/vo/invoker/kidvo_la_move_08.vsnd_c,Concentration!,1.8170833587646484
+sounds/vo/invoker/kidvo_la_move_09.vsnd_c,Unto battle.,1.6840624809265137
+sounds/vo/invoker/kidvo_la_move_10.vsnd_c,So it is said.,1.7970207929611206
+sounds/vo/invoker/kidvo_la_move_11.vsnd_c,Thus and so.,2.0865209102630615
+sounds/vo/invoker/kidvo_la_move_12.vsnd_c,Of course.,1.5666874647140503
+sounds/vo/invoker/kidvo_la_move_13.vsnd_c,Orbs light my path.,2.781604051589966
+sounds/vo/invoker/kidvo_la_move_14.vsnd_c,As needs be.,1.8105833530426025
+sounds/vo/invoker/kidvo_la_move_15.vsnd_c,I'll keep it in mind.,1.884291648864746
+sounds/vo/invoker/kidvo_la_move_16.vsnd_c,I am committed.,1.9429792165756226
+sounds/vo/invoker/kidvo_la_move_17.vsnd_c,Mindfully.,1.7822916507720947
+sounds/vo/invoker/kidvo_la_move_18.vsnd_c,I'm well aware of it.,1.7269999980926514
+sounds/vo/invoker/kidvo_la_move_19_02.vsnd_c,Fine.,1.237458348274231
+sounds/vo/invoker/kidvo_la_move_20.vsnd_c,Over yon?,1.9063124656677246
+sounds/vo/invoker/kidvo_la_move_21.vsnd_c,With speed.,1.5908750295639038
+sounds/vo/invoker/kidvo_la_move_22.vsnd_c,Tis' tedious.,1.5323125123977661
+sounds/vo/invoker/kidvo_la_move_23.vsnd_c,This bores me.,1.9333750009536743
+sounds/vo/invoker/kidvo_la_move_24.vsnd_c,Such tedium.,1.9053125381469727
+sounds/vo/invoker/kidvo_la_move_25.vsnd_c,"Short legs, you know?",2.0255625247955322
+sounds/vo/invoker/kidvo_la_move_pain_01.vsnd_c,Yes!,1.249666690826416
+sounds/vo/invoker/kidvo_la_move_pain_02.vsnd_c,Avowedly!,1.5173958539962769
+sounds/vo/invoker/kidvo_la_move_pain_03.vsnd_c,I proceed.,1.5159167051315308
+sounds/vo/invoker/kidvo_la_move_pain_04.vsnd_c,Away hence.,1.4264999628067017
+sounds/vo/invoker/kidvo_la_move_pain_05.vsnd_c,Forthwith.,1.2577500343322754
+sounds/vo/invoker/kidvo_la_move_pain_06.vsnd_c,Thither I go.,1.644687533378601
+sounds/vo/invoker/kidvo_la_move_pain_07.vsnd_c,Well away.,1.246187448501587
+sounds/vo/invoker/kidvo_la_move_pain_08.vsnd_c,Concentration!,1.5644375085830688
+sounds/vo/invoker/kidvo_la_move_pain_09.vsnd_c,Unto battle.,1.5330833196640015
+sounds/vo/invoker/kidvo_la_move_pain_10.vsnd_c,So it is said.,1.6056874990463257
+sounds/vo/invoker/kidvo_la_move_pain_11.vsnd_c,Thus and so.,1.8005000352859497
+sounds/vo/invoker/kidvo_la_move_pain_12.vsnd_c,Of course.,1.2479791641235352
+sounds/vo/invoker/kidvo_la_move_pain_13.vsnd_c,Orbs light my path.,2.3626041412353516
+sounds/vo/invoker/kidvo_la_move_pain_14.vsnd_c,As needs be.,1.5123125314712524
+sounds/vo/invoker/kidvo_la_move_pain_15.vsnd_c,I'll keep it in mind.,1.5295624732971191
+sounds/vo/invoker/kidvo_la_move_pain_16.vsnd_c,I am committed.,1.6481666564941406
+sounds/vo/invoker/kidvo_la_move_pain_17.vsnd_c,Mindfully.,1.5321458578109741
+sounds/vo/invoker/kidvo_la_move_pain_19.vsnd_c,Fine.,1.029520869255066
+sounds/vo/invoker/kidvo_la_move_pain_20.vsnd_c,Over yon?,1.533229112625122
+sounds/vo/invoker/kidvo_la_move_pain_21.vsnd_c,With speed.,1.4288125038146973
+sounds/vo/invoker/kidvo_la_move_pain_22.vsnd_c,Tis' tedious.,1.4644583463668823
+sounds/vo/invoker/kidvo_la_move_pain_23.vsnd_c,This bores me.,1.5657917261123657
+sounds/vo/invoker/kidvo_la_move_pain_24.vsnd_c,Such tedium.,1.5670207738876343
+sounds/vo/invoker/kidvo_la_nomana_01.vsnd_c,Out of mana.,1.248854160308838
+sounds/vo/invoker/kidvo_la_nomana_02.vsnd_c,Out of mana.,1.4295833110809326
+sounds/vo/invoker/kidvo_la_nomana_03.vsnd_c,Out of mana.,1.47516667842865
+sounds/vo/invoker/kidvo_la_nomana_04.vsnd_c,No mana.,1.2263541221618652
+sounds/vo/invoker/kidvo_la_nomana_05.vsnd_c,No mana.,1.2782708406448364
+sounds/vo/invoker/kidvo_la_nomana_06.vsnd_c,No mana.,1.363437533378601
+sounds/vo/invoker/kidvo_la_nomana_07.vsnd_c,Not enough mana.,1.453624963760376
+sounds/vo/invoker/kidvo_la_nomana_08.vsnd_c,Not enough mana.,1.464916706085205
+sounds/vo/invoker/kidvo_la_nomana_09.vsnd_c,Not enough mana.,1.725250005722046
+sounds/vo/invoker/kidvo_la_notyet_01.vsnd_c,Not yet.,1.0930416584014893
+sounds/vo/invoker/kidvo_la_notyet_02.vsnd_c,Not yet.,1.4292500019073486
+sounds/vo/invoker/kidvo_la_notyet_03.vsnd_c,Not yet.,1.3852916955947876
+sounds/vo/invoker/kidvo_la_notyet_04.vsnd_c,I'm not ready.,1.1926250457763672
+sounds/vo/invoker/kidvo_la_notyet_05.vsnd_c,I'm not ready.,1.2396249771118164
+sounds/vo/invoker/kidvo_la_notyet_06.vsnd_c,I'm not ready.,1.4785208702087402
+sounds/vo/invoker/kidvo_la_notyet_07.vsnd_c,It's not time yet.,1.3396458625793457
+sounds/vo/invoker/kidvo_la_notyet_08.vsnd_c,It's not time yet.,1.5519791841506958
+sounds/vo/invoker/kidvo_la_notyet_09.vsnd_c,It's not time yet.,1.807354211807251
+sounds/vo/invoker/kidvo_la_pain_01.vsnd_c,Oh!,0.9766250252723694
+sounds/vo/invoker/kidvo_la_pain_02.vsnd_c,Oh!,0.9996458292007446
+sounds/vo/invoker/kidvo_la_pain_03.vsnd_c,Ah!,1.047041654586792
+sounds/vo/invoker/kidvo_la_pain_04.vsnd_c,Eh!,0.8921874761581421
+sounds/vo/invoker/kidvo_la_pain_05.vsnd_c,Oh!,1.0086458921432495
+sounds/vo/invoker/kidvo_la_pain_06.vsnd_c,Ow!,1.0943125486373901
+sounds/vo/invoker/kidvo_la_pain_07.vsnd_c,Oh!,0.9836666584014893
+sounds/vo/invoker/kidvo_la_pain_08.vsnd_c,Ah!,0.9599166512489319
+sounds/vo/invoker/kidvo_la_pain_09.vsnd_c,Ah!,0.9086041450500488
+sounds/vo/invoker/kidvo_la_pain_10.vsnd_c,Ah!,0.9088541865348816
+sounds/vo/invoker/kidvo_la_pain_11.vsnd_c,Oh!,0.9561041593551636
+sounds/vo/invoker/kidvo_la_pain_12.vsnd_c,Ow!,0.929354190826416
+sounds/vo/invoker/kidvo_la_purch_01.vsnd_c,I will commit this to memory.,2.187958240509033
+sounds/vo/invoker/kidvo_la_purch_02.vsnd_c,"With mind alone, I have made this a reality.",3.858916759490967
+sounds/vo/invoker/kidvo_la_purch_03.vsnd_c,"Months I have waited, and saved, for this.",3.3807709217071533
+sounds/vo/invoker/kidvo_la_rare_01.vsnd_c,"All can be known, and known by me.",3.9644792079925537
+sounds/vo/invoker/kidvo_la_rare_02.vsnd_c,The universe has long awaited my arrival.,3.8764166831970215
+sounds/vo/invoker/kidvo_la_rare_03.vsnd_c,The headmaster thought to keep me away. Let the ruins of the academy teach his fate to others.,6.770583152770996
+sounds/vo/invoker/kidvo_la_rare_04.vsnd_c,I was not content to wait aeons. Dangerous magics bring me here... to now.,6.407604217529297
+sounds/vo/invoker/kidvo_la_rare_05.vsnd_c,"Behold before you, the illustrious, imperious, ingenious arch-mage... CARL.",9.2700834274292
+sounds/vo/invoker/kidvo_la_regen_01.vsnd_c,Regeneration!,1.5707917213439941
+sounds/vo/invoker/kidvo_la_regen_02.vsnd_c,"Vitality, like my knowledge, a well that never empties.",4.718812465667725
+sounds/vo/invoker/kidvo_la_respawn_01.vsnd_c,I return with nary a mark upon me.,2.925854206085205
+sounds/vo/invoker/kidvo_la_respawn_02.vsnd_c,I remember now what I was about.,2.457583427429199
+sounds/vo/invoker/kidvo_la_respawn_03.vsnd_c,"I shall be mindful, make no mistake.",3.3476667404174805
+sounds/vo/invoker/kidvo_la_respawn_04.vsnd_c,Recalled from the yonside of death.,2.5752291679382324
+sounds/vo/invoker/kidvo_la_respawn_05.vsnd_c,The universe was not the same without me.,3.0122292041778564
+sounds/vo/invoker/kidvo_la_respawn_06.vsnd_c,"With my return, the cosmos is restored.",3.4453125
+sounds/vo/invoker/kidvo_la_respawn_07.vsnd_c,All knowledge is parallel.,2.2758750915527344
+sounds/vo/invoker/kidvo_la_respawn_08.vsnd_c,"A line without beginning, a line without end.",4.730354309082031
+sounds/vo/invoker/kidvo_la_respawn_09.vsnd_c,"From the source of self-knowledge, the well of creation, I return.",5.429666519165039
+sounds/vo/invoker/kidvo_la_respawn_10.vsnd_c,Knowing me...knowing you.,3.1666042804718018
+sounds/vo/invoker/kidvo_la_rival_01.vsnd_c,Melt into nothing.,1.818833351135254
+sounds/vo/invoker/kidvo_la_rival_02.vsnd_c,I did you a favor.,1.8717082738876343
+sounds/vo/invoker/kidvo_la_rival_03.vsnd_c,I don't require flight to drop fire from the sky.,3.9078750610351562
+sounds/vo/invoker/kidvo_la_rival_04.vsnd_c,Liquid spirits dull your mind.,2.4984374046325684
+sounds/vo/invoker/kidvo_la_rival_05.vsnd_c,Religion is not allowed at the academy. Now I know why.,4.35812520980835
+sounds/vo/invoker/kidvo_la_rival_06.vsnd_c,Does this count as killing a dragon?,2.852208375930786
+sounds/vo/invoker/kidvo_la_rival_07.vsnd_c,"If earth mattered, it would be an orb.",2.9628958702087402
+sounds/vo/invoker/kidvo_la_rival_08.vsnd_c,Exort burns brighter than ember!,2.638624906539917
+sounds/vo/invoker/kidvo_la_rival_09.vsnd_c,So ends your encounter with a true artist.,3.5497915744781494
+sounds/vo/invoker/kidvo_la_rival_10.vsnd_c,Assisted suicide.,2.099250078201294
+sounds/vo/invoker/kidvo_la_rival_11.vsnd_c,Legendary exort. But where's the rest?,3.507333278656006
+sounds/vo/invoker/kidvo_la_rival_12.vsnd_c,I thought he was a unicorn.,2.0998332500457764
+sounds/vo/invoker/kidvo_la_rival_13.vsnd_c,An entire clan destroyed. Pity.,3.216437578201294
+sounds/vo/invoker/kidvo_la_rival_14.vsnd_c,The legend of Wu Kong now features MY name.,3.4957916736602783
+sounds/vo/invoker/kidvo_la_rival_15.vsnd_c,I was told you were the one to test me. Hmph. I'm through with tests.,5.014646053314209
+sounds/vo/invoker/kidvo_la_rival_16.vsnd_c,The mundane is nothing to the arcane.,2.78808331489563
+sounds/vo/invoker/kidvo_la_rival_17.vsnd_c,It is I who controls the coming of the storm!,3.529604196548462
+sounds/vo/invoker/kidvo_la_rival_18.vsnd_c,"We only just met, and I hate you.",2.8686459064483643
+sounds/vo/invoker/kidvo_la_rival_19.vsnd_c,Are there secrets in your death rattle?,2.553874969482422
+sounds/vo/invoker/kidvo_la_rival_20.vsnd_c,Take note. That is how one subjugates.,3.5275416374206543
+sounds/vo/invoker/kidvo_la_rival_21.vsnd_c,"Your domain is not for the likes of me, and never will be.",4.5574164390563965
+sounds/vo/invoker/kidvo_la_rival_22.vsnd_c,Demonology? Not smart enough for real magic?,3.668375015258789
+sounds/vo/invoker/kidvo_la_rival_23.vsnd_c,My apologies. I realize now that was just a poem... I mistook it for an incantation!,6.625687599182129
+sounds/vo/invoker/kidvo_la_rival_24.vsnd_c,If only you'd indulged my sweet tooth...,2.6499791145324707
+sounds/vo/invoker/kidvo_la_rival_25.vsnd_c,Interesting... Your knowledge may be of use after your demise.,4.330062389373779
+sounds/vo/invoker/kidvo_la_scepter_01.vsnd_c,"Ah, scepter!",1.7093541622161865
+sounds/vo/invoker/kidvo_la_scepter_02.vsnd_c,Ancient scepter.,1.7716457843780518
+sounds/vo/invoker/kidvo_la_shiwiz_01.vsnd_c,Inferior wizard!,1.8174583911895752
+sounds/vo/invoker/kidvo_la_spawn_01.vsnd_c,Carl!,1.3447083234786987
+sounds/vo/invoker/kidvo_la_spawn_02.vsnd_c,Invoker!,1.6830832958221436
+sounds/vo/invoker/kidvo_la_spawn_03.vsnd_c,Glorious invocation!,2.2073333263397217
+sounds/vo/invoker/kidvo_la_spawn_04.vsnd_c,What joy it is beholding me!,2.6621458530426025
+sounds/vo/invoker/kidvo_la_spawn_05.vsnd_c,Thus I invoke myself!,2.21875
+sounds/vo/invoker/kidvo_la_spawn_06.vsnd_c,Let's see what all this fuss is about...,2.395270824432373
+sounds/vo/invoker/kidvo_la_spawn_07.vsnd_c,The time has come...for Me!,3.238354206085205
+sounds/vo/invoker/kidvo_la_spawn_08.vsnd_c,You fear not because I'm young? Your fear should be greater.,4.209583282470703
+sounds/vo/invoker/kidvo_la_spawn_09.vsnd_c,"I'm told that I'm a pretty big deal in this time. Trust me, nothing's changed.",5.375520706176758
+sounds/vo/invoker/kidvo_la_spawn_10_02.vsnd_c,"Quas, Wex, Exort, Unstoppable!",3.753291606903076
+sounds/vo/invoker/kidvo_la_spawn_11.vsnd_c,Ice and storm and fire!,2.7439374923706055
+sounds/vo/invoker/kidvo_la_thanks_01.vsnd_c,Thanks.,1.2311874628067017
+sounds/vo/invoker/kidvo_la_thanks_02.vsnd_c,Why thank you!,1.6507500410079956
+sounds/vo/invoker/kidvo_la_thanks_03.vsnd_c,Grace to you.,1.4987916946411133
+sounds/vo/invoker/kidvo_la_thanks_04.vsnd_c,I feel...gratitude? ,2.309312582015991
+sounds/vo/invoker/kidvo_la_underattack_01.vsnd_c,I'm under attack!,1.614270806312561
+sounds/vo/invoker/kidvo_la_underattack_02.vsnd_c,Can't you see I'm under attack?!,2.1470000743865967
+sounds/vo/invoker/kidvo_la_win_01.vsnd_c,Yes!,1.1510833501815796
+sounds/vo/invoker/kidvo_la_win_01_02.vsnd_c,Yes!,1.0568333864212036
+sounds/vo/invoker/kidvo_la_win_01_04.vsnd_c,Yes!,2.2607290744781494
+sounds/vo/invoker/kidvo_la_win_02.vsnd_c,Victory!,1.8753957748413086
+sounds/vo/invoker/kidvo_la_win_02_04.vsnd_c,Victory!,1.5225625038146973
+sounds/vo/invoker/kidvo_la_win_03.vsnd_c,I have rendered it thus with my will alone!,3.0067501068115234
+sounds/vo/invoker/kidvo_la_win_03_02.vsnd_c,I have rendered it thus with my will alone!,3.7831249237060547
+sounds/vo/invoker/kidvoker_ability_alacrity_01.vsnd_c,Wex Wex Exort!,2.0757291316986084
+sounds/vo/invoker/kidvoker_ability_alacrity_02.vsnd_c,Alacrity!,1.418708324432373
+sounds/vo/invoker/kidvoker_ability_alacrity_03.vsnd_c,Zeal of Wexort!,1.6335208415985107
+sounds/vo/invoker/kidvoker_ability_alacrity_04.vsnd_c,Gaster's Mandate of Impetuous Strife!,2.9866042137145996
+sounds/vo/invoker/kidvoker_ability_alacrity_05.vsnd_c,Rip 'em up!,1.1157499551773071
+sounds/vo/invoker/kidvoker_ability_alacrity_06_02.vsnd_c,Arcane aura of accelerated assault!,3.311020851135254
+sounds/vo/invoker/kidvoker_ability_alacrity_07.vsnd_c,"Faster, faster!",1.9253333806991577
+sounds/vo/invoker/kidvoker_ability_alacrity_08.vsnd_c,Emerge with surge!,1.7685832977294922
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_01.vsnd_c,Chaos meteor!,3.09291672706604
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_01_02.vsnd_c,Chaos meteor!,1.8909791707992554
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_02.vsnd_c,Exort Wex Exort!,2.646916627883911
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_03.vsnd_c,Voidal Pyroclasm!,1.9995416402816772
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_04.vsnd_c,Tarak's Descent of Fire!,3.2135417461395264
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_05.vsnd_c,A celestial inferno!,2.5663957595825195
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_06.vsnd_c,Gallaron's Abysal Carnesphere!,2.96456241607666
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_07.vsnd_c,Behold the meatball!,2.559187412261963
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_08_02.vsnd_c,All you can eat!,1.25739586353302
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_08_05.vsnd_c,All you can eat!,1.33733332157135
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_09_02.vsnd_c,"Skies, fall!",1.6732916831970215
+sounds/vo/invoker/kidvoker_ability_chaosmeteor_10.vsnd_c,Demise from the skies!,2.232229232788086
+sounds/vo/invoker/kidvoker_ability_coldsnap_01.vsnd_c,Cold snap!,1.2490416765213013
+sounds/vo/invoker/kidvoker_ability_coldsnap_02.vsnd_c,Quas Trionis!,1.7906666994094849
+sounds/vo/invoker/kidvoker_ability_coldsnap_03.vsnd_c,Quas Frigoris!,1.9415416717529297
+sounds/vo/invoker/kidvoker_ability_coldsnap_04.vsnd_c,Sadron's Protracted Frisson!,2.462270736694336
+sounds/vo/invoker/kidvoker_ability_coldsnap_05.vsnd_c,Sader...Sadra...Cold snap!,4.795187473297119
+sounds/vo/invoker/kidvoker_ability_coldsnap_06_02.vsnd_c,Super duper cold stuff!,2.0213541984558105
+sounds/vo/invoker/kidvoker_ability_coldsnap_07_04.vsnd_c,Chilly chip shots!,2.3327291011810303
+sounds/vo/invoker/kidvoker_ability_coldsnap_08.vsnd_c,Frozen fingers of fun!,2.821791648864746
+sounds/vo/invoker/kidvoker_ability_deafeningblast_01.vsnd_c,Deafening blast!,1.5327500104904175
+sounds/vo/invoker/kidvoker_ability_deafeningblast_02.vsnd_c,Quas Wex Exort!,2.6789791584014893
+sounds/vo/invoker/kidvoker_ability_deafeningblast_03.vsnd_c,Tri-orbant blast!,2.1435625553131104
+sounds/vo/invoker/kidvoker_ability_deafeningblast_04.vsnd_c,Stupefactive Trio!,2.1431667804718018
+sounds/vo/invoker/kidvoker_ability_deafeningblast_05.vsnd_c,Buluphont's Aureal Incapacitator!,3.8330209255218506
+sounds/vo/invoker/kidvoker_ability_deafeningblast_06.vsnd_c,Sonic boom!,1.6201666593551636
+sounds/vo/invoker/kidvoker_ability_deafeningblast_07_04.vsnd_c,Everything at once!,1.7781041860580444
+sounds/vo/invoker/kidvoker_ability_deafeningblast_08.vsnd_c,I said no!,1.5402499437332153
+sounds/vo/invoker/kidvoker_ability_deafeningblast_09.vsnd_c,Wave of boom!,2.4478957653045654
+sounds/vo/invoker/kidvoker_ability_deafeningblast_10.vsnd_c,Ice and storm and fire!,2.676395893096924
+sounds/vo/invoker/kidvoker_ability_deafeningblast_10_02.vsnd_c,Ice and storm and fire!,4.409895896911621
+sounds/vo/invoker/kidvoker_ability_deafeningblast_11.vsnd_c,By my powers combined!,2.344270944595337
+sounds/vo/invoker/kidvoker_ability_emp_01.vsnd_c,EMP!,1.43708336353302
+sounds/vo/invoker/kidvoker_ability_emp_02.vsnd_c,Extractive Mana Pulse!,2.2630207538604736
+sounds/vo/invoker/kidvoker_ability_emp_03.vsnd_c,Wex Trionis!,1.8019791841506958
+sounds/vo/invoker/kidvoker_ability_emp_04.vsnd_c,Wex magnelectros!,2.1790833473205566
+sounds/vo/invoker/kidvoker_ability_emp_05.vsnd_c,Shimare's Extractive Pulse!,2.4552083015441895
+sounds/vo/invoker/kidvoker_ability_emp_06.vsnd_c,Endoleon's Malevolent Perturbation!,3.6511874198913574
+sounds/vo/invoker/kidvoker_ability_emp_06_02.vsnd_c,Endoleon's...Malevolent...Perturbation!,4.498146057128906
+sounds/vo/invoker/kidvoker_ability_emp_06_04.vsnd_c,Endoleon's Malavulent Perturbation!,3.304333448410034
+sounds/vo/invoker/kidvoker_ability_emp_07.vsnd_c,Traitorous sorcery.,1.9090625047683716
+sounds/vo/invoker/kidvoker_ability_emp_08.vsnd_c,"Aww, your magic not enough to save you?",3.412395715713501
+sounds/vo/invoker/kidvoker_ability_emp_09.vsnd_c,Try casting now!,1.980625033378601
+sounds/vo/invoker/kidvoker_ability_emp_10.vsnd_c,How you gonna fight me with no mana?,2.1523749828338623
+sounds/vo/invoker/kidvoker_ability_forgespirit_01.vsnd_c,Forge spirit!,1.6361042261123657
+sounds/vo/invoker/kidvoker_ability_forgespirit_02.vsnd_c,Exort Quas Exort!,2.6066458225250244
+sounds/vo/invoker/kidvoker_ability_forgespirit_03.vsnd_c,Grief Elementals!,1.8219791650772095
+sounds/vo/invoker/kidvoker_ability_forgespirit_04.vsnd_c,Culween's Most Cunning Fabrications!,2.866562604904175
+sounds/vo/invoker/kidvoker_ability_forgespirit_05.vsnd_c,I make friends wherever I go!,2.071791648864746
+sounds/vo/invoker/kidvoker_ability_forgespirit_06.vsnd_c,He's my best friend.,1.6975208520889282
+sounds/vo/invoker/kidvoker_ability_forgespirit_07.vsnd_c,Crispy creatures of constant chaos!,2.659395933151245
+sounds/vo/invoker/kidvoker_ability_forgespirit_08.vsnd_c,Charred champions of carnage!,2.132291555404663
+sounds/vo/invoker/kidvoker_ability_forgespirit_09.vsnd_c,Burning battle buddy!,1.4925416707992554
+sounds/vo/invoker/kidvoker_ability_ghostwalk_01.vsnd_c,Ghost walk!,1.204354166984558
+sounds/vo/invoker/kidvoker_ability_ghostwalk_02.vsnd_c,Quas Wex Quas!,1.757562518119812
+sounds/vo/invoker/kidvoker_ability_ghostwalk_03.vsnd_c,Myrault's Hinder-Gast!,1.9904999732971191
+sounds/vo/invoker/kidvoker_ability_ghostwalk_04.vsnd_c,Geist of Lethargy!,1.8614166975021362
+sounds/vo/invoker/kidvoker_ability_ghostwalk_05.vsnd_c,Ha ha! Suckers!,1.8802499771118164
+sounds/vo/invoker/kidvoker_ability_ghostwalk_06_04.vsnd_c,Ha ha ha! Sneaky beaky!,2.637291669845581
+sounds/vo/invoker/kidvoker_ability_ghostwalk_06_06.vsnd_c,Sneaky beaky!,1.7346041202545166
+sounds/vo/invoker/kidvoker_ability_ghostwalk_07_03.vsnd_c,The ghost of Carl!,1.8542708158493042
+sounds/vo/invoker/kidvoker_ability_ghostwalk_08.vsnd_c,How do I see where I'm going?,1.7376458644866943
+sounds/vo/invoker/kidvoker_ability_icewall_01.vsnd_c,Ice Wall!,1.1284583806991577
+sounds/vo/invoker/kidvoker_ability_icewall_02.vsnd_c,Quas Quas Exort!,2.7856874465942383
+sounds/vo/invoker/kidvoker_ability_icewall_03.vsnd_c,It's a wall! Of ice!,2.330416679382324
+sounds/vo/invoker/kidvoker_ability_icewall_04.vsnd_c,Killing Wall of Koryx!,2.115000009536743
+sounds/vo/invoker/kidvoker_ability_icewall_05.vsnd_c,Don't slip!,1.1490000486373901
+sounds/vo/invoker/kidvoker_ability_icewall_06.vsnd_c,Bracing barricade!,1.6557707786560059
+sounds/vo/invoker/kidvoker_ability_icewall_06_02.vsnd_c,Bracing barricade!,2.0847084522247314
+sounds/vo/invoker/kidvoker_ability_icewall_07_02.vsnd_c,Frigid fortification!,2.293854236602783
+sounds/vo/invoker/kidvoker_ability_icewall_08.vsnd_c,I call upon ice and storm!,3.606874942779541
+sounds/vo/invoker/kidvoker_ability_invoke_01.vsnd_c,Check this out.,1.2411458492279053
+sounds/vo/invoker/kidvoker_ability_invoke_02.vsnd_c,A little of this... A bit of that....,2.6955416202545166
+sounds/vo/invoker/kidvoker_ability_invoke_03.vsnd_c,Behold!,1.201645851135254
+sounds/vo/invoker/kidvoker_ability_invoke_03_02.vsnd_c,Behold!,1.3531666994094849
+sounds/vo/invoker/kidvoker_ability_invoke_04.vsnd_c,Learned this one all on my own!,1.9398125410079956
+sounds/vo/invoker/kidvoker_ability_invoke_05.vsnd_c,Dug deep for that one.,1.7319791316986084
+sounds/vo/invoker/kidvoker_ability_invoke_06.vsnd_c,Wanna see a magic trick?,1.4776250123977661
+sounds/vo/invoker/kidvoker_ability_invoke_07.vsnd_c,Can't forget this one!,1.5491458177566528
+sounds/vo/invoker/kidvoker_ability_invoke_08.vsnd_c,What could go wrong?,1.2171666622161865
+sounds/vo/invoker/kidvoker_ability_invoke_09.vsnd_c,"Oh, I like this one.",2.144604206085205
+sounds/vo/invoker/kidvoker_ability_invoke_10.vsnd_c,They said this one's a classic.,1.717604160308838
+sounds/vo/invoker/kidvoker_ability_invoke_11.vsnd_c,Let's see you do this!,1.6062707901000977
+sounds/vo/invoker/kidvoker_ability_invoke_12.vsnd_c,Found this in a real old book.,1.9300416707992554
+sounds/vo/invoker/kidvoker_ability_invoke_13.vsnd_c,Spin 'em up!,1.1986666917800903
+sounds/vo/invoker/kidvoker_ability_invoke_14.vsnd_c,Orbital!,0.942020833492279
+sounds/vo/invoker/kidvoker_ability_invoke_15.vsnd_c,I'd say even I don't undestand. But that'd be lying.,3.481250047683716
+sounds/vo/invoker/kidvoker_ability_invoke_16.vsnd_c,I didn't think that would work!,1.7443541288375854
+sounds/vo/invoker/kidvoker_ability_invoke_17.vsnd_c,It worked!,1.1204792261123657
+sounds/vo/invoker/kidvoker_ability_invoke_18.vsnd_c,Invoke the elements!,2.284583330154419
+sounds/vo/invoker/kidvoker_ability_invoke_18_02.vsnd_c,Invoke the elements!,2.4256041049957275
+sounds/vo/invoker/kidvoker_ability_sunstrike_01.vsnd_c,Sun strike!,1.5235832929611206
+sounds/vo/invoker/kidvoker_ability_sunstrike_02.vsnd_c,Exort Trionis!,1.9040207862854004
+sounds/vo/invoker/kidvoker_ability_sunstrike_03.vsnd_c,Exort Tri-Solar!,2.0733749866485596
+sounds/vo/invoker/kidvoker_ability_sunstrike_04.vsnd_c,Harlek's Incantation of Incineration!,3.86035418510437
+sounds/vo/invoker/kidvoker_ability_sunstrike_05.vsnd_c,How'd I know? Haha!,1.8348333835601807
+sounds/vo/invoker/kidvoker_ability_sunstrike_06.vsnd_c,The heavens rain fire!,2.302541732788086
+sounds/vo/invoker/kidvoker_ability_sunstrike_07.vsnd_c,Trick shot!,1.3193957805633545
+sounds/vo/invoker/kidvoker_ability_sunstrike_07_02.vsnd_c,Trick shot!,1.0796666145324707
+sounds/vo/invoker/kidvoker_ability_sunstrike_08_02.vsnd_c,Let it rain! ...Fire! Rain fire!,3.7610833644866943
+sounds/vo/invoker/kidvoker_ability_sunstrike_09.vsnd_c,Nowhere is safe!,1.721333384513855
+sounds/vo/invoker/kidvoker_ability_tornado_01.vsnd_c,Tornado!,1.471583366394043
+sounds/vo/invoker/kidvoker_ability_tornado_02.vsnd_c,Wex Quas Wex!,2.298562526702881
+sounds/vo/invoker/kidvoker_ability_tornado_03.vsnd_c,Wex cyclonus!,2.539083242416382
+sounds/vo/invoker/kidvoker_ability_tornado_04.vsnd_c,Claws of Tornarus!,1.8963749408721924
+sounds/vo/invoker/kidvoker_ability_tornado_05.vsnd_c,Stick 'em up!,1.2309374809265137
+sounds/vo/invoker/kidvoker_ability_tornado_06.vsnd_c,Silo of spin!,1.68931245803833
+sounds/vo/invoker/kidvoker_ability_tornado_07.vsnd_c,Whirly bird express!,2.1953959465026855
+sounds/vo/invoker/kidvoker_ability_tornado_08.vsnd_c,Arcane vomitorium!,2.5736875534057617
+sounds/vo/invoker/kidvoker_ally_01.vsnd_c,Cool fog!,1.2174999713897705
+sounds/vo/invoker/kidvoker_ally_02.vsnd_c,You've got a pet ogre?!,1.7885832786560059
+sounds/vo/invoker/kidvoker_ally_03.vsnd_c,You've got a pet keen?!,1.7295000553131104
+sounds/vo/invoker/kidvoker_ally_04.vsnd_c,"No more Quas for you, mister!",2.388479232788086
+sounds/vo/invoker/kidvoker_ally_05.vsnd_c,"I know you said not to talk to you, but... How do you do that teleportation thing without magic?",4.741125106811523
+sounds/vo/invoker/kidvoker_ally_06.vsnd_c,What's this guy's problem?,1.6855000257492065
+sounds/vo/invoker/kidvoker_ally_07.vsnd_c,"All that stuff you say...you mean like bad magic, right?",4.370312690734863
+sounds/vo/invoker/kidvoker_ally_08.vsnd_c,Can we send this guy to the other team?,2.022645950317383
+sounds/vo/invoker/kidvoker_ally_09.vsnd_c,"Woah, were you always red?",2.4046874046325684
+sounds/vo/invoker/kidvoker_ally_10.vsnd_c,And the headmaster says I need to talk better...,2.5117292404174805
+sounds/vo/invoker/kidvoker_ally_11.vsnd_c,"S-s-s-so... How are you, mister purple scary guy?",5.005937576293945
+sounds/vo/invoker/kidvoker_ally_12_02.vsnd_c,Stranger danger...,1.850083351135254
+sounds/vo/invoker/kidvoker_ally_13.vsnd_c,How do you know what the hawk sees? Scrying?,2.685979127883911
+sounds/vo/invoker/kidvoker_ally_14.vsnd_c,Ol' Hobb says I'm made of quick breads by now. No blood here!,3.9438540935516357
+sounds/vo/invoker/kidvoker_ally_15.vsnd_c,Can I put a bounty on...anyone?,2.5040833950042725
+sounds/vo/invoker/kidvoker_ally_16.vsnd_c,"Sorry, sir. Your libations dull the mind. And I'm eleven. What's wrong with you?",6.476312637329102
+sounds/vo/invoker/kidvoker_ally_17.vsnd_c,Do they not have grammar school where you come from?,2.502854108810425
+sounds/vo/invoker/kidvoker_ally_18.vsnd_c,"Wait, you mean THE black arachnia?!",3.511645793914795
+sounds/vo/invoker/kidvoker_ally_19.vsnd_c,Wanna race?,1.1417499780654907
+sounds/vo/invoker/kidvoker_ally_20.vsnd_c,"My teachers kind of stress order, but I kind of like what you're saying.",3.7636666297912598
+sounds/vo/invoker/kidvoker_ally_21.vsnd_c,Do you have any Mo'rokai? I always wanted one of those...,3.3704583644866943
+sounds/vo/invoker/kidvoker_ally_22.vsnd_c,Your bones...are on fire!,2.616874933242798
+sounds/vo/invoker/kidvoker_ally_23.vsnd_c,Doesn't it get stuffy in there?,1.7417917251586914
+sounds/vo/invoker/kidvoker_ally_24.vsnd_c,I can make an ice wall!,1.7341458797454834
+sounds/vo/invoker/kidvoker_ally_25.vsnd_c,Is your brain that same shape?,2.1002707481384277
+sounds/vo/invoker/kidvoker_ally_26.vsnd_c,You're like the coolest person I've ever met. ,2.599916696548462
+sounds/vo/invoker/kidvoker_ally_27.vsnd_c,"Cheer up, lady. We'll figure something out.",2.68331241607666
+sounds/vo/invoker/kidvoker_ally_28.vsnd_c,What does your friend eat?,1.5002917051315308
+sounds/vo/invoker/kidvoker_ally_29.vsnd_c,I'm Doom. I never have annny fun.,3.5534167289733887
+sounds/vo/invoker/kidvoker_ally_30.vsnd_c,So like why aren't you a dragon ALL the time?,3.263937473297119
+sounds/vo/invoker/kidvoker_ally_31.vsnd_c,I used to be shy like you. But the headmaster says I really came into my own.,4.879478931427002
+sounds/vo/invoker/kidvoker_ally_32.vsnd_c,"All I'm saying is you don't see any earth-magic orb, do you?...",3.273270845413208
+sounds/vo/invoker/kidvoker_ally_33.vsnd_c,You're like walking exort!,1.9718749523162842
+sounds/vo/invoker/kidvoker_ally_34.vsnd_c,You're funny.,1.2845624685287476
+sounds/vo/invoker/kidvoker_ally_35.vsnd_c,How many fingers am I holding up?,1.8734999895095825
+sounds/vo/invoker/kidvoker_ally_36.vsnd_c,Do you know anything about time travel?,2.1252083778381348
+sounds/vo/invoker/kidvoker_ally_37.vsnd_c,Is your paint...screaming?,2.453916549682617
+sounds/vo/invoker/kidvoker_ally_38_02.vsnd_c,"Wait, didn't I see you hanging out with Brewmaster a little while ago?",4.112374782562256
+sounds/vo/invoker/kidvoker_ally_39.vsnd_c,You're like the orb of all orbs!,2.3310000896453857
+sounds/vo/invoker/kidvoker_ally_40.vsnd_c,You're like the dragon version of Quas and Exort!,2.923562526702881
+sounds/vo/invoker/kidvoker_ally_41.vsnd_c,Shhh. I think he's sleeping.,2.9141666889190674
+sounds/vo/invoker/kidvoker_ally_42.vsnd_c,"Sing me a shanty! Please, please!",3.3644790649414062
+sounds/vo/invoker/kidvoker_ally_43.vsnd_c,Fire it up? Ok!,2.1787707805633545
+sounds/vo/invoker/kidvoker_ally_44.vsnd_c,You look funny. But you're not funny at all!,3.544395923614502
+sounds/vo/invoker/kidvoker_ally_45.vsnd_c,"Ooh, can I pet him?",1.831854224205017
+sounds/vo/invoker/kidvoker_ally_46.vsnd_c,Does he bite?,1.1005417108535767
+sounds/vo/invoker/kidvoker_ally_47.vsnd_c,What happens if you both want to do legs?,2.2757084369659424
+sounds/vo/invoker/kidvoker_ally_48.vsnd_c,Is this time travel thing going to work out for me?,2.6676459312438965
+sounds/vo/invoker/kidvoker_ally_49.vsnd_c,"Hey, where you going? Can I come?",2.836229085922241
+sounds/vo/invoker/kidvoker_ally_50.vsnd_c,"Wow, that looks sharp...",2.333770751953125
+sounds/vo/invoker/kidvoker_ally_51.vsnd_c,You're no fun to play with at all...,2.064187526702881
+sounds/vo/invoker/kidvoker_ally_52.vsnd_c,Does someone...make you dress like that? Looks cold.,4.3586039543151855
+sounds/vo/invoker/kidvoker_ally_53.vsnd_c,"Are you going swimming, miss?",1.7639583349227905
+sounds/vo/invoker/kidvoker_ally_54.vsnd_c,Wanna see how long we can stay invisible?,2.390166759490967
+sounds/vo/invoker/kidvoker_ally_55.vsnd_c,Hey...wanna do magic?,2.0449376106262207
+sounds/vo/invoker/kidvoker_ally_56.vsnd_c,"Hey, I saw you doing magic. I do magic too!",4.031479358673096
+sounds/vo/invoker/kidvoker_ally_57.vsnd_c,Are you a headmaster?,1.483145833015442
+sounds/vo/invoker/kidvoker_ally_58.vsnd_c,You mean someone can take your magic away? That's awful...,4.648624897003174
+sounds/vo/invoker/kidvoker_ally_59.vsnd_c,How are you breathing?!,1.6806042194366455
+sounds/vo/invoker/kidvoker_ally_60.vsnd_c,"I don't think I'm supposed to talk to you, sir.",2.603854179382324
+sounds/vo/invoker/kidvoker_ally_61.vsnd_c,Is that a real spitfire? I read all about those! Can I...touch it?,6.076478958129883
+sounds/vo/invoker/kidvoker_ally_62.vsnd_c,"I'm sorry, ma'am. I don't understand.",2.548729181289673
+sounds/vo/invoker/kidvoker_ally_63.vsnd_c,You have a nose ring?! Cool!,2.906729221343994
+sounds/vo/invoker/kidvoker_ally_64.vsnd_c,You're like walking wex! Or I guess talking wex!,4.245395660400391
+sounds/vo/invoker/kidvoker_ally_65.vsnd_c,Can I press the button?! Pleeeaaaase?,3.1757500171661377
+sounds/vo/invoker/kidvoker_ally_66.vsnd_c,I think I know your great great great great great great great great great great...,4.23689603805542
+sounds/vo/invoker/kidvoker_ally_68.vsnd_c,What can you tell me about time travel? Specifically... undoing it.,4.449333190917969
+sounds/vo/invoker/kidvoker_ally_69.vsnd_c,Smells amazing!,1.4972083568572998
+sounds/vo/invoker/kidvoker_ally_70.vsnd_c,"Here, boy!",1.0964583158493042
+sounds/vo/invoker/kidvoker_anger_01.vsnd_c,Ahh!,1.1066458225250244
+sounds/vo/invoker/kidvoker_anger_02.vsnd_c,Mph haa!,1.42368745803833
+sounds/vo/invoker/kidvoker_anger_04.vsnd_c,Mmmh!,0.8863124847412109
+sounds/vo/invoker/kidvoker_anger_05.vsnd_c,Oooooh!,1.4888957738876343
+sounds/vo/invoker/kidvoker_anger_06.vsnd_c,Mmmm!,1.045312523841858
+sounds/vo/invoker/kidvoker_anger_07.vsnd_c,Urraaah!,1.5362499952316284
+sounds/vo/invoker/kidvoker_anger_08.vsnd_c,Hmm!,1.1537916660308838
+sounds/vo/invoker/kidvoker_anger_08_02.vsnd_c,Hmm!,0.9963750243186951
+sounds/vo/invoker/kidvoker_anger_10.vsnd_c,Hrraah!,1.2492916584014893
+sounds/vo/invoker/kidvoker_anger_11.vsnd_c,Haa uhooh!,1.8013750314712524
+sounds/vo/invoker/kidvoker_anger_12.vsnd_c,Hnn Hnhrrr!,1.9683958292007446
+sounds/vo/invoker/kidvoker_arcane_01.vsnd_c,Arcane power!,1.7190208435058594
+sounds/vo/invoker/kidvoker_arcane_02.vsnd_c,They never told me...it was like this!,2.127291679382324
+sounds/vo/invoker/kidvoker_arcane_03.vsnd_c,I'm the greatest wizard who ever lived!,3.164854049682617
+sounds/vo/invoker/kidvoker_attack_01.vsnd_c,Attack!,1.0078542232513428
+sounds/vo/invoker/kidvoker_attack_02.vsnd_c,Watch this.,1.1844583749771118
+sounds/vo/invoker/kidvoker_attack_03.vsnd_c,"So simple, it's not even magic.",2.5643749237060547
+sounds/vo/invoker/kidvoker_attack_04.vsnd_c,You're not gonna like this!,1.6604583263397217
+sounds/vo/invoker/kidvoker_attack_05.vsnd_c,Fight me!,1.2407292127609253
+sounds/vo/invoker/kidvoker_attack_05_02.vsnd_c,Fight me!,1.163979172706604
+sounds/vo/invoker/kidvoker_attack_06.vsnd_c,Think you can take me?,1.2815624475479126
+sounds/vo/invoker/kidvoker_attack_07.vsnd_c,Come and get it!,1.121104121208191
+sounds/vo/invoker/kidvoker_attack_08.vsnd_c,Growing pains!,1.2802708148956299
+sounds/vo/invoker/kidvoker_attack_09.vsnd_c,Brain power!,1.3730833530426025
+sounds/vo/invoker/kidvoker_attack_10.vsnd_c,Battle cantrip.,1.3528333902359009
+sounds/vo/invoker/kidvoker_attack_11.vsnd_c,"You get a scar, an' you get a scar...",2.459458351135254
+sounds/vo/invoker/kidvoker_attack_12.vsnd_c,You're next!,1.1276458501815796
+sounds/vo/invoker/kidvoker_attack_13.vsnd_c,Get ready!,1.439479112625122
+sounds/vo/invoker/kidvoker_attack_14.vsnd_c,I told you not to bother me!,1.8025624752044678
+sounds/vo/invoker/kidvoker_attack_15_02.vsnd_c,This what you want?!,1.4474375247955322
+sounds/vo/invoker/kidvoker_attack_16.vsnd_c,I'm game.,0.8155624866485596
+sounds/vo/invoker/kidvoker_attack_17.vsnd_c,Now!,0.8761458396911621
+sounds/vo/invoker/kidvoker_attack_18.vsnd_c,You got nothin!,1.2658958435058594
+sounds/vo/invoker/kidvoker_attack_19.vsnd_c,You better run!,1.3685624599456787
+sounds/vo/invoker/kidvoker_attack_pain_01.vsnd_c,Attack!,1.1957708597183228
+sounds/vo/invoker/kidvoker_attack_pain_02.vsnd_c,Watch this.,1.055187463760376
+sounds/vo/invoker/kidvoker_attack_pain_03.vsnd_c,"So simple, it's not even magic.",3.2146666049957275
+sounds/vo/invoker/kidvoker_attack_pain_04.vsnd_c,You're not gonna like this!,1.515291690826416
+sounds/vo/invoker/kidvoker_attack_pain_05.vsnd_c,Fight me!,1.1337292194366455
+sounds/vo/invoker/kidvoker_attack_pain_06.vsnd_c,Think you can take me?,1.6098958253860474
+sounds/vo/invoker/kidvoker_attack_pain_07.vsnd_c,Come and get it!,1.2034167051315308
+sounds/vo/invoker/kidvoker_attack_pain_08.vsnd_c,Growing pains!,1.7624167203903198
+sounds/vo/invoker/kidvoker_attack_pain_09.vsnd_c,Brain power!,1.4767916202545166
+sounds/vo/invoker/kidvoker_attack_pain_10.vsnd_c,Battle cantrip.,1.415791630744934
+sounds/vo/invoker/kidvoker_attack_pain_11.vsnd_c,"You get a scar, an' you get a scar...",3.131333351135254
+sounds/vo/invoker/kidvoker_attack_pain_12.vsnd_c,You're next!,1.2831250429153442
+sounds/vo/invoker/kidvoker_begin_01.vsnd_c,"Should I go easy on them? Like, what's their level?",3.5270209312438965
+sounds/vo/invoker/kidvoker_begin_02.vsnd_c,"Don't worry, my hands are shaking because of the power...",2.9542500972747803
+sounds/vo/invoker/kidvoker_begin_03.vsnd_c,I've been waiting a long time for this. Relatively.,3.6629374027252197
+sounds/vo/invoker/kidvoker_begin_04.vsnd_c,This is a big day in a young wizard's life. Let's get going!,4.247854232788086
+sounds/vo/invoker/kidvoker_begin_05.vsnd_c,The enemy awaits! To battle! Haha! Always wanted to say that.,5.671270847320557
+sounds/vo/invoker/kidvoker_blink_01_02.vsnd_c,Blink dagger!,1.0554167032241821
+sounds/vo/invoker/kidvoker_blink_02.vsnd_c,Looks sharp.,1.1272916793823242
+sounds/vo/invoker/kidvoker_blink_03.vsnd_c,But it's not sharp at all!,1.7151249647140503
+sounds/vo/invoker/kidvoker_blink_04.vsnd_c,Hmm...it cuts space!,2.759145736694336
+sounds/vo/invoker/kidvoker_bottle_01.vsnd_c,Power in a bottle.,1.348895788192749
+sounds/vo/invoker/kidvoker_bottle_02.vsnd_c,A little something for my battle bottle.,1.967104196548462
+sounds/vo/invoker/kidvoker_bottle_03.vsnd_c,I don't really have to plan. It all just kind of comes to me!,3.4824583530426025
+sounds/vo/invoker/kidvoker_bounty_01.vsnd_c,Bounty!,0.9286666512489319
+sounds/vo/invoker/kidvoker_bounty_02.vsnd_c,I love these things!,1.7321666479110718
+sounds/vo/invoker/kidvoker_bounty_03.vsnd_c,Normal gold is boring...but this?!,2.342750072479248
+sounds/vo/invoker/kidvoker_bounty_04.vsnd_c,I want it now!,1.4620000123977661
+sounds/vo/invoker/kidvoker_cast_01.vsnd_c,This one's gonna be awesome.,1.57952082157135
+sounds/vo/invoker/kidvoker_cast_02.vsnd_c,You watching?,0.8493333458900452
+sounds/vo/invoker/kidvoker_cast_03.vsnd_c,I am the instrument!,1.9101250171661377
+sounds/vo/invoker/kidvoker_cast_04.vsnd_c,Behold my arsenal!,2.2557291984558105
+sounds/vo/invoker/kidvoker_cast_pain_01.vsnd_c,This one's gonna be awesome.,1.6666666269302368
+sounds/vo/invoker/kidvoker_cast_pain_02.vsnd_c,This one's gonna be awesome.,1.78947913646698
+sounds/vo/invoker/kidvoker_cast_pain_03.vsnd_c,You watching?,1.0123958587646484
+sounds/vo/invoker/kidvoker_cast_pain_04.vsnd_c,Ugh. You watching?,1.4002708196640015
+sounds/vo/invoker/kidvoker_crumwiz_01.vsnd_c,Crummy wizard!,1.3967499732971191
+sounds/vo/invoker/kidvoker_death_01.vsnd_c,No!,0.9287916421890259
+sounds/vo/invoker/kidvoker_death_02.vsnd_c,That's not fair!,1.3522083759307861
+sounds/vo/invoker/kidvoker_death_03.vsnd_c,But...my magic is stronger!,2.576437473297119
+sounds/vo/invoker/kidvoker_death_04.vsnd_c,"Gods, why you so mad?",2.461104154586792
+sounds/vo/invoker/kidvoker_death_05.vsnd_c,This isn't over... You'll see!,2.496145725250244
+sounds/vo/invoker/kidvoker_death_06.vsnd_c,This wasn't supposed to happen!,2.1015207767486572
+sounds/vo/invoker/kidvoker_death_07.vsnd_c,I didn't wanna grow old anyway...,2.079124927520752
+sounds/vo/invoker/kidvoker_death_08.vsnd_c,I...guess I didn't have it.,2.425520896911621
+sounds/vo/invoker/kidvoker_death_09.vsnd_c,Quas...Quas...We--aahhh...,4.200958251953125
+sounds/vo/invoker/kidvoker_death_10.vsnd_c,Wex...Quas...Exorrr...aggghhh...,4.7567291259765625
+sounds/vo/invoker/kidvoker_death_11.vsnd_c,I...read about death. Sounds stupid.,3.978541612625122
+sounds/vo/invoker/kidvoker_death_12.vsnd_c,You...killed a kid?!,2.2959582805633545
+sounds/vo/invoker/kidvoker_death_13.vsnd_c,This is going to mess up the timeline...,2.2858126163482666
+sounds/vo/invoker/kidvoker_death_14.vsnd_c,I don't feel so good.,1.8070207834243774
+sounds/vo/invoker/kidvoker_death_15.vsnd_c,I...don't want to go...,2.4484167098999023
+sounds/vo/invoker/kidvoker_death_16.vsnd_c,No no no no no no!,2.027104139328003
+sounds/vo/invoker/kidvoker_deny_01.vsnd_c,Denied.,0.9554374814033508
+sounds/vo/invoker/kidvoker_deny_02.vsnd_c,Denied!,0.8880624771118164
+sounds/vo/invoker/kidvoker_deny_03.vsnd_c,No way!,1.2796250581741333
+sounds/vo/invoker/kidvoker_deny_04.vsnd_c,Na uh!,1.2613333463668823
+sounds/vo/invoker/kidvoker_deny_05.vsnd_c,You're dreaming!,1.3524166345596313
+sounds/vo/invoker/kidvoker_deny_06.vsnd_c,"No, no-no-no-no!",2.3342082500457764
+sounds/vo/invoker/kidvoker_deny_07.vsnd_c,"Sorry, friend!",1.5678750276565552
+sounds/vo/invoker/kidvoker_deny_08.vsnd_c,"I need this one, too!",1.753895878791809
+sounds/vo/invoker/kidvoker_deny_09.vsnd_c,You know how it is.,1.3872708082199097
+sounds/vo/invoker/kidvoker_deny_10.vsnd_c,The look on your face!,2.0107500553131104
+sounds/vo/invoker/kidvoker_deny_11.vsnd_c,I'll let you get the next one maybe.,2.1187291145324707
+sounds/vo/invoker/kidvoker_deny_pain_01.vsnd_c,Denied.,1.0681250095367432
+sounds/vo/invoker/kidvoker_deny_pain_02.vsnd_c,Denied!,1.1352916955947876
+sounds/vo/invoker/kidvoker_deny_pain_03.vsnd_c,No way!,1.101729154586792
+sounds/vo/invoker/kidvoker_deny_pain_04.vsnd_c,Na uh!,1.2861875295639038
+sounds/vo/invoker/kidvoker_deny_pain_05.vsnd_c,You're dreaming!,1.410083293914795
+sounds/vo/invoker/kidvoker_deny_pain_07.vsnd_c,"Sorry, friend!",1.5124167203903198
+sounds/vo/invoker/kidvoker_deny_pain_08.vsnd_c,"I need this one, too!",1.6477082967758179
+sounds/vo/invoker/kidvoker_deny_pain_09.vsnd_c,You know how it is.,1.3225624561309814
+sounds/vo/invoker/kidvoker_deny_pain_10.vsnd_c,The look on your face!,1.8260208368301392
+sounds/vo/invoker/kidvoker_deny_pain_11.vsnd_c,I'll let you get the next one maybe.,2.9527082443237305
+sounds/vo/invoker/kidvoker_doubdam_01.vsnd_c,Double damage!,1.4260833263397217
+sounds/vo/invoker/kidvoker_doubdam_02.vsnd_c,It's like free Exort!,2.071000099182129
+sounds/vo/invoker/kidvoker_failure_01.vsnd_c,"Uhh, that's not supposed to happen.",2.226062536239624
+sounds/vo/invoker/kidvoker_failure_02.vsnd_c,"Hmm, is that right?",2.2981250286102295
+sounds/vo/invoker/kidvoker_failure_03.vsnd_c,Hang on a sec...,1.2102082967758179
+sounds/vo/invoker/kidvoker_failure_04.vsnd_c,Did I get that wrong?,1.5457500219345093
+sounds/vo/invoker/kidvoker_failure_05.vsnd_c,"Ugh, just shut up for a second!",2.333916664123535
+sounds/vo/invoker/kidvoker_failure_06.vsnd_c,That...seems wrong.,2.3375415802001953
+sounds/vo/invoker/kidvoker_failure_07.vsnd_c,Where are my notes?,1.2229167222976685
+sounds/vo/invoker/kidvoker_failure_08.vsnd_c,"Right? Oh, wrong...",2.7951667308807373
+sounds/vo/invoker/kidvoker_failure_09.vsnd_c,That sucks.,1.2589166164398193
+sounds/vo/invoker/kidvoker_failure_10.vsnd_c,"I mean, it was supposed to work.",2.358875036239624
+sounds/vo/invoker/kidvoker_failure_11.vsnd_c,That's not my fault.,1.3302291631698608
+sounds/vo/invoker/kidvoker_failure_12.vsnd_c,Is someone here messing with me?,1.9929791688919067
+sounds/vo/invoker/kidvoker_failure_13.vsnd_c,Urrgh!,1.2119582891464233
+sounds/vo/invoker/kidvoker_fastres_01.vsnd_c,Hang on a sec...,1.239687442779541
+sounds/vo/invoker/kidvoker_fastres_02.vsnd_c,"Wait, I have something for this...",2.640937566757202
+sounds/vo/invoker/kidvoker_first_01.vsnd_c,First blood! Just like I planned it.,3.3382084369659424
+sounds/vo/invoker/kidvoker_first_02.vsnd_c,First blood! Told you I could do it.,2.862729072570801
+sounds/vo/invoker/kidvoker_first_03_02.vsnd_c,First blood! Ew...,2.7266249656677246
+sounds/vo/invoker/kidvoker_first_04.vsnd_c,First blood! It's that easy?,3.108562469482422
+sounds/vo/invoker/kidvoker_first_05.vsnd_c,"First blood! Ok, that's kind of messed up...",4.28277063369751
+sounds/vo/invoker/kidvoker_first_06.vsnd_c,First blood! ...Is -- Is it always like that?,4.396458148956299
+sounds/vo/invoker/kidvoker_glhf_01_02.vsnd_c,"Good luck and have fun, everybody!",2.287395715713501
+sounds/vo/invoker/kidvoker_glhf_02.vsnd_c,Good luck! You're gonna need it...,2.111729145050049
+sounds/vo/invoker/kidvoker_happy_01.vsnd_c,Ha ha! Ha ha huh huh. Yes!,4.084729194641113
+sounds/vo/invoker/kidvoker_happy_02.vsnd_c,Hu ha ah ha!,2.332083225250244
+sounds/vo/invoker/kidvoker_happy_03.vsnd_c,Ha haa! Ha ha ha ahaha!,5.358166694641113
+sounds/vo/invoker/kidvoker_happy_04.vsnd_c,Hmm! Hm hm hm hm!,2.392770767211914
+sounds/vo/invoker/kidvoker_happy_05.vsnd_c,Oooh...ahah...oooh!,3.7716875076293945
+sounds/vo/invoker/kidvoker_haste_01.vsnd_c,Haste!,0.922166645526886
+sounds/vo/invoker/kidvoker_haste_02.vsnd_c,Is that a little Wex in there?,1.657812476158142
+sounds/vo/invoker/kidvoker_illus_01.vsnd_c,Illusion!,1.1064374446868896
+sounds/vo/invoker/kidvoker_illus_02.vsnd_c,This is the coolest thing I ever saw.,3.3018124103546143
+sounds/vo/invoker/kidvoker_immort_01.vsnd_c,Immortality!,1.5713125467300415
+sounds/vo/invoker/kidvoker_immort_01_02.vsnd_c,Immortality!,2.41489577293396
+sounds/vo/invoker/kidvoker_immort_02.vsnd_c,I was already kind of sketchy on the whole death thing... So ok?,4.231312274932861
+sounds/vo/invoker/kidvoker_inthebag_01.vsnd_c,This one is in the bag!,1.8019791841506958
+sounds/vo/invoker/kidvoker_inthebag_02.vsnd_c,"Probably a little risky first battle and all, but I got a feeling this one is in the bag.",5.682687282562256
+sounds/vo/invoker/kidvoker_inthebag_03.vsnd_c,"Do you wanna see my magic bag? It's got so much stuff in it. You wouldn't even believe me. Seriously. I have to show you. Like, even you're in the bag. And you don't even know it yet.",12.373812675476074
+sounds/vo/invoker/kidvoker_intro_01.vsnd_c,"Oof! Hey, it worked!",2.109666585922241
+sounds/vo/invoker/kidvoker_intro_02.vsnd_c,"Glorious invocation! Well, kind of.",3.8953542709350586
+sounds/vo/invoker/kidvoker_intro_03_04.vsnd_c,Yeah! I think I got the hang of it.,2.817979097366333
+sounds/vo/invoker/kidvoker_intro_04.vsnd_c,Play time's over!,1.584291696548462
+sounds/vo/invoker/kidvoker_intro_05.vsnd_c,Wooaaaaah!,2.5662708282470703
+sounds/vo/invoker/kidvoker_intro_06.vsnd_c,"Quas, Wex, Exort, game on!",3.3335416316986084
+sounds/vo/invoker/kidvoker_intro_07.vsnd_c,"Ok, I'm ready already!",1.8308333158493042
+sounds/vo/invoker/kidvoker_intro_08.vsnd_c,You were expecting someone older?,1.769458293914795
+sounds/vo/invoker/kidvoker_intro_09_02.vsnd_c,I already got all the book smarts. Now it's time for battle!,4.59541654586792
+sounds/vo/invoker/kidvoker_intro_10.vsnd_c,This is my kind of story!,2.1019999980926514
+sounds/vo/invoker/kidvoker_intro_11.vsnd_c,Talk about getting sucked into a good book!,2.3920209407806396
+sounds/vo/invoker/kidvoker_intro_12.vsnd_c,Got here just in time!,1.4456042051315308
+sounds/vo/invoker/kidvoker_intro_13.vsnd_c,OK. Now that THAT'S sorted...,2.510166645050049
+sounds/vo/invoker/kidvoker_intro_14.vsnd_c,"Quas, wex, exort, pillow fort!",3.161395788192749
+sounds/vo/invoker/kidvoker_intro_15.vsnd_c,"I got quas, I got wex, I got exort!",3.931833267211914
+sounds/vo/invoker/kidvoker_intro_16.vsnd_c,Orbs up n' mind sharp!,1.8651875257492065
+sounds/vo/invoker/kidvoker_intro_17.vsnd_c,I am the master of the orbs! Or I will be...,4.096229076385498
+sounds/vo/invoker/kidvoker_intro_18.vsnd_c,Outta my time just in time!,2.3173749446868896
+sounds/vo/invoker/kidvoker_intro_19.vsnd_c,I'll just say the magic words...,1.840583324432373
+sounds/vo/invoker/kidvoker_intro_20.vsnd_c,You can fit so many orbs in this thing!,2.407583236694336
+sounds/vo/invoker/kidvoker_invis_01.vsnd_c,Invisibility!,1.8115208148956299
+sounds/vo/invoker/kidvoker_invis_02.vsnd_c,"I can already do this, but cool!",2.523624897003174
+sounds/vo/invoker/kidvoker_invis_03.vsnd_c,Hm. Saves mana!,2.3125
+sounds/vo/invoker/kidvoker_item_01.vsnd_c,Boots of Travel!,1.331937551498413
+sounds/vo/invoker/kidvoker_item_02.vsnd_c,Veil of Discord!,1.6782708168029785
+sounds/vo/invoker/kidvoker_item_03.vsnd_c,Scythe of Vyse!,1.6701250076293945
+sounds/vo/invoker/kidvoker_item_04.vsnd_c,Necronomicon!,1.8356457948684692
+sounds/vo/invoker/kidvoker_item_05.vsnd_c,Heart of Tarrasque!,1.6297082901000977
+sounds/vo/invoker/kidvoker_item_06.vsnd_c,Shiva's Guard!,1.4965416193008423
+sounds/vo/invoker/kidvoker_item_07.vsnd_c,Black King Bar!,1.7071458101272583
+sounds/vo/invoker/kidvoker_item_08.vsnd_c,Linken's Sphere!,1.7095832824707031
+sounds/vo/invoker/kidvoker_item_09.vsnd_c,I'll take all the spheres I can get.,1.9083750247955322
+sounds/vo/invoker/kidvoker_item_10.vsnd_c,Dagon!,1.042312502861023
+sounds/vo/invoker/kidvoker_item_11.vsnd_c,Divine Scepter!,1.7190624475479126
+sounds/vo/invoker/kidvoker_item_12.vsnd_c,Orchid Malevolence!,1.695812463760376
+sounds/vo/invoker/kidvoker_item_13.vsnd_c,Force Staff!,1.2874583005905151
+sounds/vo/invoker/kidvoker_item_14.vsnd_c,Satanic.,1.3681458234786987
+sounds/vo/invoker/kidvoker_item_15.vsnd_c,Bloodthorn!,1.4052916765213013
+sounds/vo/invoker/kidvoker_item_16.vsnd_c,Octarine Core.,1.7307292222976685
+sounds/vo/invoker/kidvoker_item_17.vsnd_c,Mjollnir.,1.2313333749771118
+sounds/vo/invoker/kidvoker_item_18.vsnd_c,Assault Cuirass.,1.769687533378601
+sounds/vo/invoker/kidvoker_item_19.vsnd_c,Abyssal Blade.,1.4771041870117188
+sounds/vo/invoker/kidvoker_item_20.vsnd_c,Basher!,0.854687511920929
+sounds/vo/invoker/kidvoker_item_21.vsnd_c,Radiance!,1.1592082977294922
+sounds/vo/invoker/kidvoker_item_22.vsnd_c,Eye of Skadi.,1.4698749780654907
+sounds/vo/invoker/kidvoker_item_23.vsnd_c,Hurricaine Pike!,1.4128124713897705
+sounds/vo/invoker/kidvoker_item_24.vsnd_c,Divine Rapier...,1.617770791053772
+sounds/vo/invoker/kidvoker_item_25.vsnd_c,Refresher Orb.,1.5529375076293945
+sounds/vo/invoker/kidvoker_item_26.vsnd_c,Butterfly.,1.1861666440963745
+sounds/vo/invoker/kidvoker_item_27.vsnd_c,Hand of Midas.,1.4169166088104248
+sounds/vo/invoker/kidvoker_item_28_02.vsnd_c,Manta Style.,1.374500036239624
+sounds/vo/invoker/kidvoker_item_29.vsnd_c,Daedalus.,0.9583125114440918
+sounds/vo/invoker/kidvoker_item_30.vsnd_c,Desolator.,1.0926666259765625
+sounds/vo/invoker/kidvoker_item_31.vsnd_c,Diffusal Blade.,1.3891249895095825
+sounds/vo/invoker/kidvoker_item_32.vsnd_c,Echo Sabre.,1.3673750162124634
+sounds/vo/invoker/kidvoker_item_33.vsnd_c,Shadow Blade.,1.1333333253860474
+sounds/vo/invoker/kidvoker_item_34.vsnd_c,Heaven's Halberd.,1.4397499561309814
+sounds/vo/invoker/kidvoker_item_35.vsnd_c,Monkey King Bar.,1.7915416955947876
+sounds/vo/invoker/kidvoker_item_36.vsnd_c,Gem of Truesight.,1.2399791479110718
+sounds/vo/invoker/kidvoker_item_37.vsnd_c,Sange & Yasha.,1.5300832986831665
+sounds/vo/invoker/kidvoker_item_38.vsnd_c,Kaya,0.8721874952316284
+sounds/vo/invoker/kidvoker_item_39.vsnd_c,Kaya & Sange,1.947812557220459
+sounds/vo/invoker/kidvoker_item_40.vsnd_c,Yasha & Kaya,1.9170416593551636
+sounds/vo/invoker/kidvoker_item_41.vsnd_c,Rod of Atos,1.5645833015441895
+sounds/vo/invoker/kidvoker_item_42.vsnd_c,Nullifier.,1.3577500581741333
+sounds/vo/invoker/kidvoker_item_43.vsnd_c,Aeon Disk.,1.2516875267028809
+sounds/vo/invoker/kidvoker_item_44.vsnd_c,Spirit Vessel.,1.153416633605957
+sounds/vo/invoker/kidvoker_item_45.vsnd_c,Silver Edge.,1.386479139328003
+sounds/vo/invoker/kidvoker_item_46.vsnd_c,Meteor Hammer.,1.450041651725769
+sounds/vo/invoker/kidvoker_item_47.vsnd_c,Ghost Scepter.,1.4419167041778564
+sounds/vo/invoker/kidvoker_item_48.vsnd_c,Ethereal Blade.,1.9598125219345093
+sounds/vo/invoker/kidvoker_item_49.vsnd_c,Solar Crest.,1.4997082948684692
+sounds/vo/invoker/kidvoker_item_50.vsnd_c,Lotus Orb.,1.4350833892822266
+sounds/vo/invoker/kidvoker_item_51.vsnd_c,Glimmer Cape.,1.041562557220459
+sounds/vo/invoker/kidvoker_item_52.vsnd_c,Bloodstone.,1.519708275794983
+sounds/vo/invoker/kidvoker_item_53.vsnd_c,Aether Lens,1.5328333377838135
+sounds/vo/invoker/kidvoker_item_54.vsnd_c,Crystalys,1.09416663646698
+sounds/vo/invoker/kidvoker_item_55.vsnd_c,Tome of Knowledge,1.6200624704360962
+sounds/vo/invoker/kidvoker_item_56.vsnd_c,Faerie Fire.,1.5689375400543213
+sounds/vo/invoker/kidvoker_item_57.vsnd_c,Faerie Fire. Cool!,2.5000834465026855
+sounds/vo/invoker/kidvoker_item_58.vsnd_c,Can't forget this!,1.301604151725769
+sounds/vo/invoker/kidvoker_item_59.vsnd_c,Right. The basics!,1.8471250534057617
+sounds/vo/invoker/kidvoker_item_60.vsnd_c,I'm gonna beat 'em all to the punch!,1.9778333902359009
+sounds/vo/invoker/kidvoker_item_61.vsnd_c,I can go wherever I want!,2.477562427520752
+sounds/vo/invoker/kidvoker_item_62.vsnd_c,There's so much to like about this.,2.2743542194366455
+sounds/vo/invoker/kidvoker_item_63.vsnd_c,Who's gonna stop me now?,1.906416654586792
+sounds/vo/invoker/kidvoker_item_63_02.vsnd_c,Who's gonna stop me now?,1.8643958568572998
+sounds/vo/invoker/kidvoker_item_65.vsnd_c,Let's see what we can do.,2.0770626068115234
+sounds/vo/invoker/kidvoker_item_66.vsnd_c,This one's my favorite!,2.148416757583618
+sounds/vo/invoker/kidvoker_item_67.vsnd_c,Powers of polymorph!,1.8296666145324707
+sounds/vo/invoker/kidvoker_kill_01.vsnd_c,I could get used to that.,1.7760624885559082
+sounds/vo/invoker/kidvoker_kill_02.vsnd_c,You're nothing to worry about.,2.0306665897369385
+sounds/vo/invoker/kidvoker_kill_03.vsnd_c,"Good enough for me. Well, I mean, YOU aren't. But THIS is.",4.997541904449463
+sounds/vo/invoker/kidvoker_kill_04.vsnd_c,See?! Can't even tell I don't know what I'm doing...,2.9410624504089355
+sounds/vo/invoker/kidvoker_kill_05.vsnd_c,Fools die...like you just found out.,3.3488333225250244
+sounds/vo/invoker/kidvoker_kill_06.vsnd_c,Don't think twice. It's alright!,2.4427499771118164
+sounds/vo/invoker/kidvoker_kill_07.vsnd_c,Games are for children. I play for keeps.,3.0404374599456787
+sounds/vo/invoker/kidvoker_kill_08.vsnd_c,That's what I thought!,1.3940207958221436
+sounds/vo/invoker/kidvoker_kill_09.vsnd_c,Better you than me!,1.5024166107177734
+sounds/vo/invoker/kidvoker_kill_10.vsnd_c,"I've read about arcane signature, but that was some arcane style!",4.191249847412109
+sounds/vo/invoker/kidvoker_kill_11.vsnd_c,Got 'em! Haha!,2.229374885559082
+sounds/vo/invoker/kidvoker_kill_12.vsnd_c,Crazy!,1.258145809173584
+sounds/vo/invoker/kidvoker_kill_13.vsnd_c,Oh wow!,1.4141666889190674
+sounds/vo/invoker/kidvoker_kill_14.vsnd_c,I didn't come here to kill you... But you're in the way!,3.254166603088379
+sounds/vo/invoker/kidvoker_kill_15.vsnd_c,Better hope your Ancient likes you!,2.2429165840148926
+sounds/vo/invoker/kidvoker_kill_16.vsnd_c,"Honestly, I feel a little let down by that. Maybe disrespected?",4.479187488555908
+sounds/vo/invoker/kidvoker_kill_17.vsnd_c,I came here to learn!,1.5382083654403687
+sounds/vo/invoker/kidvoker_kill_18.vsnd_c,Your friends are gonna be so mad!,2.6387290954589844
+sounds/vo/invoker/kidvoker_kill_19.vsnd_c,Don't let it bother you. I'm gifted!,2.6533334255218506
+sounds/vo/invoker/kidvoker_kill_20.vsnd_c,Get wrecked!,1.2484166622161865
+sounds/vo/invoker/kidvoker_kill_20_02.vsnd_c,Get wrecked!,1.4208749532699585
+sounds/vo/invoker/kidvoker_kill_21.vsnd_c,"Ooh, sorry!",2.238541603088379
+sounds/vo/invoker/kidvoker_kill_22.vsnd_c,"Oh, man. That doesn't look good.",2.6759374141693115
+sounds/vo/invoker/kidvoker_kill_23.vsnd_c,"Haha, haven't you heard of me?",2.6530001163482666
+sounds/vo/invoker/kidvoker_kill_24.vsnd_c,You all know what I grow up to be. Why are you even trying?,3.3386459350585938
+sounds/vo/invoker/kidvoker_kill_25_02.vsnd_c,Called it!,0.9357708096504211
+sounds/vo/invoker/kidvoker_lasthit_01.vsnd_c,Nice!,1.1972291469573975
+sounds/vo/invoker/kidvoker_lasthit_02.vsnd_c,I like it.,1.2235000133514404
+sounds/vo/invoker/kidvoker_lasthit_03.vsnd_c,I'm a natural.,1.3643958568572998
+sounds/vo/invoker/kidvoker_lasthit_04.vsnd_c,Pew pew!,1.093500018119812
+sounds/vo/invoker/kidvoker_lasthit_05.vsnd_c,Zap!,0.8394166827201843
+sounds/vo/invoker/kidvoker_lasthit_06.vsnd_c,Who's counting?,1.0453333854675293
+sounds/vo/invoker/kidvoker_lasthit_07.vsnd_c,How much is that worth?,1.5428541898727417
+sounds/vo/invoker/kidvoker_lasthit_08.vsnd_c,I'll add it to my trust.,1.4177082777023315
+sounds/vo/invoker/kidvoker_lasthit_09.vsnd_c,Oops. That could have been cleaner...,2.018145799636841
+sounds/vo/invoker/kidvoker_lasthit_10.vsnd_c,Is it enough to buy a banana?,1.8447707891464233
+sounds/vo/invoker/kidvoker_lasthit_pain_01.vsnd_c,Nice!,0.8724374771118164
+sounds/vo/invoker/kidvoker_lasthit_pain_02.vsnd_c,I like it.,1.008958339691162
+sounds/vo/invoker/kidvoker_lasthit_pain_03.vsnd_c,I'm a natural.,1.4711666107177734
+sounds/vo/invoker/kidvoker_lasthit_pain_04.vsnd_c,Pew pew!,1.3393750190734863
+sounds/vo/invoker/kidvoker_lasthit_pain_05.vsnd_c,Zap!,0.953000009059906
+sounds/vo/invoker/kidvoker_lasthit_pain_06.vsnd_c,Who's counting?,1.1714792251586914
+sounds/vo/invoker/kidvoker_lasthit_pain_07.vsnd_c,How much is that worth?,1.4874374866485596
+sounds/vo/invoker/kidvoker_lasthit_pain_08.vsnd_c,I'll add it to my trust.,1.7516041994094849
+sounds/vo/invoker/kidvoker_lasthit_pain_09.vsnd_c,Oops. That could have been cleaner...,2.884145736694336
+sounds/vo/invoker/kidvoker_lasthit_pain_10.vsnd_c,Is it enough to buy a banana?,2.0297915935516357
+sounds/vo/invoker/kidvoker_laugh_02.vsnd_c,Ha ah ha!,1.7780417203903198
+sounds/vo/invoker/kidvoker_laugh_03.vsnd_c,Ah ha ha! Ha ha ha ah haha!,5.336312294006348
+sounds/vo/invoker/kidvoker_laugh_04.vsnd_c,Ha ah haha haha!,6.2479166984558105
+sounds/vo/invoker/kidvoker_laugh_05.vsnd_c,Aha ha ha ha ha ha ha ha ha ha ha aha ha ha!,9.953478813171387
+sounds/vo/invoker/kidvoker_laugh_06.vsnd_c,Aha ha ha ha ha ha ha ha ha ha ha aha ha ha!,8.90668773651123
+sounds/vo/invoker/kidvoker_laugh_08.vsnd_c,Ah ha ha ha ha! Oh my god!,4.27762508392334
+sounds/vo/invoker/kidvoker_laugh_12.vsnd_c,Ah ha ha ha ha! Oh my god!,3.482229232788086
+sounds/vo/invoker/kidvoker_laugh_13.vsnd_c,Ha ah ah aha! Lookit that!,3.481562614440918
+sounds/vo/invoker/kidvoker_laugh_14.vsnd_c,Aha ha ha ha! What were you thinking?,4.5223541259765625
+sounds/vo/invoker/kidvoker_laugh_15.vsnd_c,Ah huh hah! That's so dumb!,3.3046875
+sounds/vo/invoker/kidvoker_laugh_16.vsnd_c,Huh hah you're crazy!,3.513291597366333
+sounds/vo/invoker/kidvoker_laugh_17.vsnd_c,Huh huh huh huh hah uh huh haha huha.,5.321416854858398
+sounds/vo/invoker/kidvoker_laugh_18.vsnd_c,Huh huh huh huh hah uh huh haha huha.,4.913458347320557
+sounds/vo/invoker/kidvoker_level_01.vsnd_c,Just a kid?! Ha.,2.228416681289673
+sounds/vo/invoker/kidvoker_level_02.vsnd_c,"Yeah, I catch on quick.",2.2978334426879883
+sounds/vo/invoker/kidvoker_level_03.vsnd_c,Look out world.,1.4476457834243774
+sounds/vo/invoker/kidvoker_level_04.vsnd_c,This plane isn't even ready for what I've got planned.,2.8686459064483643
+sounds/vo/invoker/kidvoker_level_05.vsnd_c,Did you guys feel that?,1.7124791145324707
+sounds/vo/invoker/kidvoker_level_06_02.vsnd_c,Ooh! I figured it out!,1.3745625019073486
+sounds/vo/invoker/kidvoker_level_07.vsnd_c,"More, please!",1.1452083587646484
+sounds/vo/invoker/kidvoker_level_08.vsnd_c,My powers are already beyond your pathetic limits!,3.1540417671203613
+sounds/vo/invoker/kidvoker_level_09.vsnd_c,A kid could get used to this.,2.1757917404174805
+sounds/vo/invoker/kidvoker_level_10.vsnd_c,The real me couldn't do it better!,2.0121874809265137
+sounds/vo/invoker/kidvoker_level_11.vsnd_c,Never felt better!,1.3271249532699585
+sounds/vo/invoker/kidvoker_level_12.vsnd_c,I'll be grown up in no time!,2.1405832767486572
+sounds/vo/invoker/kidvoker_level_13.vsnd_c,What was that?!,1.5220832824707031
+sounds/vo/invoker/kidvoker_level_14.vsnd_c,New mastery awaits!,1.8999375104904175
+sounds/vo/invoker/kidvoker_lose_01.vsnd_c,No!,0.9442708492279053
+sounds/vo/invoker/kidvoker_lose_01_02.vsnd_c,No!,2.6643126010894775
+sounds/vo/invoker/kidvoker_lose_01_03.vsnd_c,No!,1.9167708158493042
+sounds/vo/invoker/kidvoker_lose_02_02.vsnd_c,We...lost?!,1.6886041164398193
+sounds/vo/invoker/kidvoker_lose_03.vsnd_c,"I get to try again, right?",2.1728124618530273
+sounds/vo/invoker/kidvoker_move_01.vsnd_c,Yes!,0.9702500104904175
+sounds/vo/invoker/kidvoker_move_02.vsnd_c,Yeah!,1.2623541355133057
+sounds/vo/invoker/kidvoker_move_03.vsnd_c,Yep!,0.8921250104904175
+sounds/vo/invoker/kidvoker_move_04.vsnd_c,Uh huh!,1.0387916564941406
+sounds/vo/invoker/kidvoker_move_05.vsnd_c,No problem.,1.3514374494552612
+sounds/vo/invoker/kidvoker_move_06.vsnd_c,Wex?,0.8647708296775818
+sounds/vo/invoker/kidvoker_move_07.vsnd_c,This is the way!,1.7495416402816772
+sounds/vo/invoker/kidvoker_move_08.vsnd_c,"What, now?",2.141770839691162
+sounds/vo/invoker/kidvoker_move_09.vsnd_c,Riiiight....,1.840916633605957
+sounds/vo/invoker/kidvoker_move_10.vsnd_c,That's what I thought.,1.4481666088104248
+sounds/vo/invoker/kidvoker_move_11.vsnd_c,"Short legs, you know?",1.6878541707992554
+sounds/vo/invoker/kidvoker_move_12.vsnd_c,Coming!,0.8084375262260437
+sounds/vo/invoker/kidvoker_move_13.vsnd_c,Sure.,0.957604169845581
+sounds/vo/invoker/kidvoker_move_13_02.vsnd_c,Sure.,0.8167708516120911
+sounds/vo/invoker/kidvoker_move_14.vsnd_c,Orbs up!,1.0510417222976685
+sounds/vo/invoker/kidvoker_move_15.vsnd_c,You got it!,1.0567500591278076
+sounds/vo/invoker/kidvoker_move_16.vsnd_c,I'm on my way!,1.0450208187103271
+sounds/vo/invoker/kidvoker_move_17.vsnd_c,Movin.,0.8723124861717224
+sounds/vo/invoker/kidvoker_move_18.vsnd_c,Just what I thought.,1.2119791507720947
+sounds/vo/invoker/kidvoker_move_19.vsnd_c,Race ya!,1.1174792051315308
+sounds/vo/invoker/kidvoker_move_20.vsnd_c,Last one there likes tainted wex!,2.045041561126709
+sounds/vo/invoker/kidvoker_move_21.vsnd_c,Certainly.,1.0492291450500488
+sounds/vo/invoker/kidvoker_move_22.vsnd_c,If there's nothing else to do...,2.596874952316284
+sounds/vo/invoker/kidvoker_move_23.vsnd_c,And then what?,0.9806874990463257
+sounds/vo/invoker/kidvoker_move_24.vsnd_c,Why?,0.8011249899864197
+sounds/vo/invoker/kidvoker_move_25_06.vsnd_c,Hmm hmm hmm!,1.1467291116714478
+sounds/vo/invoker/kidvoker_move_25_08.vsnd_c,Hmm hmm hmm hmm hmm.,1.9180208444595337
+sounds/vo/invoker/kidvoker_move_pain_01.vsnd_c,Yes!,0.8779791593551636
+sounds/vo/invoker/kidvoker_move_pain_02.vsnd_c,Yeah!,0.8143958449363708
+sounds/vo/invoker/kidvoker_move_pain_03.vsnd_c,Yep!,0.7285000085830688
+sounds/vo/invoker/kidvoker_move_pain_04.vsnd_c,Uh huh!,0.9269999861717224
+sounds/vo/invoker/kidvoker_move_pain_05.vsnd_c,No problem.,1.3667500019073486
+sounds/vo/invoker/kidvoker_move_pain_06.vsnd_c,Wex?,0.7747708559036255
+sounds/vo/invoker/kidvoker_move_pain_08.vsnd_c,"What, now?",2.0652709007263184
+sounds/vo/invoker/kidvoker_move_pain_09.vsnd_c,Riiiight....,1.3257083892822266
+sounds/vo/invoker/kidvoker_move_pain_10.vsnd_c,That's what I thought.,1.6408958435058594
+sounds/vo/invoker/kidvoker_move_pain_11.vsnd_c,"Short legs, you know?",2.4100000858306885
+sounds/vo/invoker/kidvoker_move_pain_12.vsnd_c,Coming!,1.0604166984558105
+sounds/vo/invoker/kidvoker_move_pain_13.vsnd_c,Sure.,0.9584583044052124
+sounds/vo/invoker/kidvoker_move_pain_14.vsnd_c,Orbs up!,0.9887916445732117
+sounds/vo/invoker/kidvoker_move_pain_15.vsnd_c,You got it!,1.0148124694824219
+sounds/vo/invoker/kidvoker_move_pain_16.vsnd_c,I'm on my way!,1.225333333015442
+sounds/vo/invoker/kidvoker_move_pain_17.vsnd_c,Movin.,0.9044583439826965
+sounds/vo/invoker/kidvoker_move_pain_18.vsnd_c,Just what I thought.,1.3969374895095825
+sounds/vo/invoker/kidvoker_move_pain_19.vsnd_c,Race ya!,1.4588124752044678
+sounds/vo/invoker/kidvoker_move_pain_20.vsnd_c,Last one there likes tainted wex!,2.190833330154419
+sounds/vo/invoker/kidvoker_move_pain_21.vsnd_c,Certainly.,1.2418957948684692
+sounds/vo/invoker/kidvoker_move_pain_22.vsnd_c,If there's nothing else to do...,2.031229257583618
+sounds/vo/invoker/kidvoker_move_pain_23.vsnd_c,And then what?,1.3167916536331177
+sounds/vo/invoker/kidvoker_move_pain_24.vsnd_c,Why?,1.1530624628067017
+sounds/vo/invoker/kidvoker_no_01.vsnd_c,No.,0.9931250214576721
+sounds/vo/invoker/kidvoker_no_02.vsnd_c,No!,0.9804999828338623
+sounds/vo/invoker/kidvoker_no_03.vsnd_c,Noooooo!,1.1519583463668823
+sounds/vo/invoker/kidvoker_nomana_01.vsnd_c,Out of mana...,1.1986042261123657
+sounds/vo/invoker/kidvoker_nomana_02.vsnd_c,Out of mana.,1.254062533378601
+sounds/vo/invoker/kidvoker_nomana_03.vsnd_c,Out of mana!,1.3505624532699585
+sounds/vo/invoker/kidvoker_nomana_04.vsnd_c,No mana...,1.1473749876022339
+sounds/vo/invoker/kidvoker_nomana_05.vsnd_c,No mana.,1.127833366394043
+sounds/vo/invoker/kidvoker_nomana_06.vsnd_c,No mana!,1.1252917051315308
+sounds/vo/invoker/kidvoker_nomana_07.vsnd_c,Not enough mana...,1.3816875219345093
+sounds/vo/invoker/kidvoker_nomana_08.vsnd_c,Not enough mana.,1.6207916736602783
+sounds/vo/invoker/kidvoker_nomana_09.vsnd_c,Not enough mana!,1.5222500562667847
+sounds/vo/invoker/kidvoker_notyet_01.vsnd_c,Not yet...,1.0259166955947876
+sounds/vo/invoker/kidvoker_notyet_02.vsnd_c,Not yet.,1.2329167127609253
+sounds/vo/invoker/kidvoker_notyet_03.vsnd_c,Not yet!,1.2008541822433472
+sounds/vo/invoker/kidvoker_notyet_04.vsnd_c,Not ready...,0.9571041464805603
+sounds/vo/invoker/kidvoker_notyet_05.vsnd_c,Not ready.,1.2772083282470703
+sounds/vo/invoker/kidvoker_notyet_06.vsnd_c,Not ready!,1.301770806312561
+sounds/vo/invoker/kidvoker_notyet_07.vsnd_c,"No, not yet...",1.759791612625122
+sounds/vo/invoker/kidvoker_notyet_08.vsnd_c,No. Not yet.,2.0676040649414062
+sounds/vo/invoker/kidvoker_notyet_09.vsnd_c,No! Not yet!,1.6878124475479126
+sounds/vo/invoker/kidvoker_notyet_10.vsnd_c,Leave it alone...,1.3407917022705078
+sounds/vo/invoker/kidvoker_notyet_11.vsnd_c,Leave it alone.,1.3729166984558105
+sounds/vo/invoker/kidvoker_notyet_12.vsnd_c,Leave it alone!,1.529604196548462
+sounds/vo/invoker/kidvoker_pain_01.vsnd_c,Ow!,1.098229169845581
+sounds/vo/invoker/kidvoker_pain_02.vsnd_c,Ow!,1.2117916345596313
+sounds/vo/invoker/kidvoker_pain_03.vsnd_c,Ah!,0.760729193687439
+sounds/vo/invoker/kidvoker_pain_04.vsnd_c,Ooh!,0.8617500066757202
+sounds/vo/invoker/kidvoker_pain_05.vsnd_c,Ah!,0.7570416927337646
+sounds/vo/invoker/kidvoker_pain_06.vsnd_c,Ow!,0.7809791564941406
+sounds/vo/invoker/kidvoker_pain_07.vsnd_c,Ah!,0.742104172706604
+sounds/vo/invoker/kidvoker_pain_08.vsnd_c,Ow!,0.8618333339691162
+sounds/vo/invoker/kidvoker_pain_09.vsnd_c,Ah!,0.7163958549499512
+sounds/vo/invoker/kidvoker_pain_10.vsnd_c,Ow!,0.7436249852180481
+sounds/vo/invoker/kidvoker_pain_11.vsnd_c,Ah!,0.8032708168029785
+sounds/vo/invoker/kidvoker_pain_12.vsnd_c,Ah!,0.8081458210945129
+sounds/vo/invoker/kidvoker_purch_01.vsnd_c,"One, please!",0.9559999704360962
+sounds/vo/invoker/kidvoker_purch_02.vsnd_c,Earned this the hard way.,1.640458345413208
+sounds/vo/invoker/kidvoker_purch_03.vsnd_c,"I get to keep this, right?",1.5675833225250244
+sounds/vo/invoker/kidvoker_rare_01_02.vsnd_c,Yeah...I'm not the Invoker you expected. Sorry about that. ,4.451354026794434
+sounds/vo/invoker/kidvoker_rare_02.vsnd_c,I didn't mean to switch places...just to get here too. But sometimes magic goes....wonky.,6.215645790100098
+sounds/vo/invoker/kidvoker_rare_03.vsnd_c,"I mean, the spell itself was really easy. I found it in the headmaster's personal archives.",5.6149373054504395
+sounds/vo/invoker/kidvoker_rare_04_03.vsnd_c,I guess there's more to it than I thought. Maybe I shoulda read the whole thing before starting...,5.273791790008545
+sounds/vo/invoker/kidvoker_rare_05_03.vsnd_c,But what could older me possibly know that I don't?,3.1955833435058594
+sounds/vo/invoker/kidvoker_rare_06_02.vsnd_c,"I'm a little new to all this battle stuff, but I know magic.",3.9444375038146973
+sounds/vo/invoker/kidvoker_rare_07_02.vsnd_c,This is gonna be awesome!,2.9774374961853027
+sounds/vo/invoker/kidvoker_regen_01.vsnd_c,Regeneration!,1.7210416793823242
+sounds/vo/invoker/kidvoker_regen_02.vsnd_c,"Oooh, all the Quas you could ask for!",3.0125417709350586
+sounds/vo/invoker/kidvoker_respawn_01.vsnd_c,The books didn't say anything about THAT.,2.059833288192749
+sounds/vo/invoker/kidvoker_respawn_02.vsnd_c,I've...seen the other side!,2.2538957595825195
+sounds/vo/invoker/kidvoker_respawn_03.vsnd_c,"Aw, just five more minutes...",2.6973540782928467
+sounds/vo/invoker/kidvoker_respawn_04.vsnd_c,Lemme check my notes...,1.4740833044052124
+sounds/vo/invoker/kidvoker_respawn_05.vsnd_c,Good. Got a lot left to do.,2.3609375953674316
+sounds/vo/invoker/kidvoker_respawn_06.vsnd_c,"Wait, that can happen?",2.299333333969116
+sounds/vo/invoker/kidvoker_respawn_07.vsnd_c,"Ok, ok. I see how it is.",2.106062412261963
+sounds/vo/invoker/kidvoker_respawn_08.vsnd_c,They think to test me?,1.8192708492279053
+sounds/vo/invoker/kidvoker_respawn_09.vsnd_c,I just saw the most amazing thing in my entire life!,3.206916570663452
+sounds/vo/invoker/kidvoker_respawn_10.vsnd_c,I meant to do that. Just testing it out...,2.4982500076293945
+sounds/vo/invoker/kidvoker_respawn_11.vsnd_c,What the heck was that?!,1.9506875276565552
+sounds/vo/invoker/kidvoker_rival_01.vsnd_c,Too spooky for me!,1.6857082843780518
+sounds/vo/invoker/kidvoker_rival_02.vsnd_c,You smell funny!,1.4605417251586914
+sounds/vo/invoker/kidvoker_rival_03.vsnd_c,"Melt away, snow man!",2.1277499198913574
+sounds/vo/invoker/kidvoker_rival_04.vsnd_c,Leave me alone!,1.4430208206176758
+sounds/vo/invoker/kidvoker_rival_05.vsnd_c,I think I did you a favor...,2.1683125495910645
+sounds/vo/invoker/kidvoker_rival_06.vsnd_c,These guys are everywhere!,2.0758957862854004
+sounds/vo/invoker/kidvoker_rival_07.vsnd_c,You talk like a baby!,1.691312551498413
+sounds/vo/invoker/kidvoker_rival_08.vsnd_c,Get away from me!,1.5062708854675293
+sounds/vo/invoker/kidvoker_rival_09.vsnd_c,I don't need a bat to drop fire from the sky!,3.0311875343322754
+sounds/vo/invoker/kidvoker_rival_10.vsnd_c,Leave those animals alone!,1.8040624856948853
+sounds/vo/invoker/kidvoker_rival_100_02.vsnd_c,No no no no no!,2.0155625343322754
+sounds/vo/invoker/kidvoker_rival_101.vsnd_c,I'm not THAT hungry. Anyone wanna share?,3.1446874141693115
+sounds/vo/invoker/kidvoker_rival_102.vsnd_c,"Live in fear, die afraid...",2.5369374752044678
+sounds/vo/invoker/kidvoker_rival_103.vsnd_c,"Hey, why'd the little robots stop working?",3.5697290897369385
+sounds/vo/invoker/kidvoker_rival_104.vsnd_c,Quas Wex and Exort ALL beat rock.,3.6621251106262207
+sounds/vo/invoker/kidvoker_rival_105.vsnd_c,That tree tried to grab me!,2.0235416889190674
+sounds/vo/invoker/kidvoker_rival_106.vsnd_c,One less jerk in the world...,1.793291687965393
+sounds/vo/invoker/kidvoker_rival_107.vsnd_c,"Sorry, fuzzy. Not today.",2.311020851135254
+sounds/vo/invoker/kidvoker_rival_108.vsnd_c,I'm not really into authority figures...,2.2937917709350586
+sounds/vo/invoker/kidvoker_rival_109.vsnd_c,What a stupid name!,1.526520848274231
+sounds/vo/invoker/kidvoker_rival_11.vsnd_c,Gah! Is it dead?,2.4562292098999023
+sounds/vo/invoker/kidvoker_rival_110.vsnd_c,You've been a very bad bear!,1.8818750381469727
+sounds/vo/invoker/kidvoker_rival_111.vsnd_c,I just killed a ghost! Are there ghost ghosts?!,3.4784584045410156
+sounds/vo/invoker/kidvoker_rival_112.vsnd_c,What's the difference between venom and poison again?,3.1472291946411133
+sounds/vo/invoker/kidvoker_rival_113.vsnd_c,Was he...swimming?,2.0138957500457764
+sounds/vo/invoker/kidvoker_rival_114.vsnd_c,"You're gonna have to wait a LONG time, friend.",2.9389584064483643
+sounds/vo/invoker/kidvoker_rival_115.vsnd_c,Demonology? Not smart enough for real magic?,4.070979118347168
+sounds/vo/invoker/kidvoker_rival_116.vsnd_c,Ick!,0.8998125195503235
+sounds/vo/invoker/kidvoker_rival_117.vsnd_c,Breezed through that one!,1.6335208415985107
+sounds/vo/invoker/kidvoker_rival_118.vsnd_c,Sorry! I realize now that was just a poem... I thought it was an incantation!,5.190062522888184
+sounds/vo/invoker/kidvoker_rival_119.vsnd_c,I'm not sick!,1.2765833139419556
+sounds/vo/invoker/kidvoker_rival_12.vsnd_c,All you care about is money!,1.8703750371932983
+sounds/vo/invoker/kidvoker_rival_120.vsnd_c,You were giving off real bad guy vibes.,2.557645797729492
+sounds/vo/invoker/kidvoker_rival_121.vsnd_c,That was Zeus?! What happened to him?,2.974729061126709
+sounds/vo/invoker/kidvoker_rival_122.vsnd_c,Hand over the baked goods and no one gets hurt!,2.628645896911621
+sounds/vo/invoker/kidvoker_rival_123.vsnd_c,You had me until you didn't!,1.6721667051315308
+sounds/vo/invoker/kidvoker_rival_124.vsnd_c,Were you someone special or something?,1.913895845413208
+sounds/vo/invoker/kidvoker_rival_125.vsnd_c,"Oh, man! That was scary.",2.7382707595825195
+sounds/vo/invoker/kidvoker_rival_126.vsnd_c,Right on time to die!,2.114187479019165
+sounds/vo/invoker/kidvoker_rival_13.vsnd_c,Drinking's bad for your health!,1.9439582824707031
+sounds/vo/invoker/kidvoker_rival_14.vsnd_c,I cured your cold!,1.5281875133514404
+sounds/vo/invoker/kidvoker_rival_15.vsnd_c,"Oh man, that was gross!",2.491541624069214
+sounds/vo/invoker/kidvoker_rival_16.vsnd_c,Invoker smash!,2.289562463760376
+sounds/vo/invoker/kidvoker_rival_17.vsnd_c,"I don't suppose we could talk about this, mister centaur sir?",3.3758957386016846
+sounds/vo/invoker/kidvoker_rival_18.vsnd_c,Broke the leg and put him down!,2.2547500133514404
+sounds/vo/invoker/kidvoker_rival_19.vsnd_c,You're a bad knight!,1.300624966621399
+sounds/vo/invoker/kidvoker_rival_20.vsnd_c,They don't allow religion at the academy. Now I know why!,4.755146026611328
+sounds/vo/invoker/kidvoker_rival_21.vsnd_c,How do you even tell if this guy's dead?,2.0040416717529297
+sounds/vo/invoker/kidvoker_rival_22.vsnd_c,This armor is so cool! Too bad I ruined it...,3.9416041374206543
+sounds/vo/invoker/kidvoker_rival_23.vsnd_c,"Uhh...Sorry, lady!",1.8635833263397217
+sounds/vo/invoker/kidvoker_rival_24.vsnd_c,"Hahah, you're purple.",1.9811874628067017
+sounds/vo/invoker/kidvoker_rival_25_02.vsnd_c,Figures! The first free-roaming fae I get to meet up close and she's already dead...,5.648333549499512
+sounds/vo/invoker/kidvoker_rival_26.vsnd_c,Snore!,1.3610416650772095
+sounds/vo/invoker/kidvoker_rival_27.vsnd_c,"Hey, where'd all the cool ghosts go?",2.628479242324829
+sounds/vo/invoker/kidvoker_rival_28.vsnd_c,"Nice storm, sparky!",1.7522916793823242
+sounds/vo/invoker/kidvoker_rival_29.vsnd_c,Doom? More like dumb!,2.198145866394043
+sounds/vo/invoker/kidvoker_rival_30.vsnd_c,Does this count as killing a dragon?,2.1312708854675293
+sounds/vo/invoker/kidvoker_rival_31.vsnd_c,You sure are pretty...awful.,2.5247292518615723
+sounds/vo/invoker/kidvoker_rival_32.vsnd_c,"If earth mattered, it'd be an orb!",2.4291250705718994
+sounds/vo/invoker/kidvoker_rival_33.vsnd_c,"I can shake it up too, you know!",1.937666654586792
+sounds/vo/invoker/kidvoker_rival_34.vsnd_c,He looked sad anyway.,1.5819166898727417
+sounds/vo/invoker/kidvoker_rival_35.vsnd_c,Exort beats ember!,2.405750036239624
+sounds/vo/invoker/kidvoker_rival_36.vsnd_c,Never saw one of those before! Too bad she's dead...,3.8200833797454834
+sounds/vo/invoker/kidvoker_rival_37.vsnd_c,Heavy!,1.2497916221618652
+sounds/vo/invoker/kidvoker_rival_38.vsnd_c,He looked at me funny!,1.493916630744934
+sounds/vo/invoker/kidvoker_rival_39.vsnd_c,That's not art. THIS is art.,2.9150209426879883
+sounds/vo/invoker/kidvoker_rival_40.vsnd_c,"Boom boom, sky man!",1.9574999809265137
+sounds/vo/invoker/kidvoker_rival_41.vsnd_c,Don't blame me! He was totally suicidal!,2.9878957271575928
+sounds/vo/invoker/kidvoker_rival_42.vsnd_c,"Bleep bloop to you, too, buddy!",1.9310624599456787
+sounds/vo/invoker/kidvoker_rival_43.vsnd_c,"Sorry, the dissonance was messing with my mind.",3.199333429336548
+sounds/vo/invoker/kidvoker_rival_44.vsnd_c,"Aw, shoot. I ruined the sword...",2.6869583129882812
+sounds/vo/invoker/kidvoker_rival_45.vsnd_c,Was that guy even awake?,1.559000015258789
+sounds/vo/invoker/kidvoker_rival_46.vsnd_c,"Y'arr! Walk the plank, matey! Ha ha!",3.826437473297119
+sounds/vo/invoker/kidvoker_rival_47.vsnd_c,I told you! I don't want to swordfight!,2.6298749446868896
+sounds/vo/invoker/kidvoker_rival_48.vsnd_c,Your dancing days are over!,2.170854091644287
+sounds/vo/invoker/kidvoker_rival_49.vsnd_c,I'm not supposed to talk to undead skull guys!,2.8452916145324707
+sounds/vo/invoker/kidvoker_rival_50.vsnd_c,What the heck was that?!,1.5688542127609253
+sounds/vo/invoker/kidvoker_rival_51.vsnd_c,You can only harness exort? Hah!,3.0574791431427
+sounds/vo/invoker/kidvoker_rival_52.vsnd_c,What a jerk!,1.1543749570846558
+sounds/vo/invoker/kidvoker_rival_53.vsnd_c,I don't get to keep the bear?!,1.7022500038146973
+sounds/vo/invoker/kidvoker_rival_54.vsnd_c,I'm allergic to cat riders!,1.8819791078567505
+sounds/vo/invoker/kidvoker_rival_55.vsnd_c,Aaa-ooooo!,2.694145917892456
+sounds/vo/invoker/kidvoker_rival_56.vsnd_c,Hey! These aren't unicorn tears!,2.767770767211914
+sounds/vo/invoker/kidvoker_rival_57.vsnd_c,That lady had snakes for hair!,2.346729278564453
+sounds/vo/invoker/kidvoker_rival_58.vsnd_c,Did I just kill a whole family? Oops...,3.2720625400543213
+sounds/vo/invoker/kidvoker_rival_59.vsnd_c,"I was gonna let the cat live, but he looked at me funny.",3.189145803451538
+sounds/vo/invoker/kidvoker_rival_60.vsnd_c,"Oh, wow. I killed Wu Kong! I read that was impossible!",4.769750118255615
+sounds/vo/invoker/kidvoker_rival_61.vsnd_c,Evaporated!,2.1647915840148926
+sounds/vo/invoker/kidvoker_rival_62.vsnd_c,Can't stop me with a song!,2.3061459064483643
+sounds/vo/invoker/kidvoker_rival_63.vsnd_c,Shut up and play the hits!,1.8359792232513428
+sounds/vo/invoker/kidvoker_rival_64.vsnd_c,I love planting trees!,2.3684165477752686
+sounds/vo/invoker/kidvoker_rival_65.vsnd_c,"Ew, what should we do with the body?",2.9857916831970215
+sounds/vo/invoker/kidvoker_rival_66.vsnd_c,"Ok, bad news? That wasn't a bedtime story. Good news? He's dead!",5.537520885467529
+sounds/vo/invoker/kidvoker_rival_67.vsnd_c,Splat!,1.0044167041778564
+sounds/vo/invoker/kidvoker_rival_68.vsnd_c,Hm... Separation attempt unsuccessful.,3.0418334007263184
+sounds/vo/invoker/kidvoker_rival_69.vsnd_c,Is that the proof you were talking about?,2.206479072570801
+sounds/vo/invoker/kidvoker_rival_70.vsnd_c,"Hey, before you die, do you know if I make it home, or am I stuck here?",4.508770942687988
+sounds/vo/invoker/kidvoker_rival_71.vsnd_c,What do I even say to that?,1.856708288192749
+sounds/vo/invoker/kidvoker_rival_72.vsnd_c,Heh! You're funny.,1.9403125047683716
+sounds/vo/invoker/kidvoker_rival_73.vsnd_c,I'm not allowed to play with knives!,1.9796249866485596
+sounds/vo/invoker/kidvoker_rival_74.vsnd_c,Sorry to crash the party...,1.8926875591278076
+sounds/vo/invoker/kidvoker_rival_76.vsnd_c,That's the end of your sparkle motion!,2.296083450317383
+sounds/vo/invoker/kidvoker_rival_77.vsnd_c,Did you see the size of that hook?!,2.1400625705718994
+sounds/vo/invoker/kidvoker_rival_78.vsnd_c,"Geez, what a baby!",2.044187545776367
+sounds/vo/invoker/kidvoker_rival_79.vsnd_c,That's for making me uncomfortable!,3.939812421798706
+sounds/vo/invoker/kidvoker_rival_80.vsnd_c,You're boring even for an adult!,2.1109375953674316
+sounds/vo/invoker/kidvoker_rival_81.vsnd_c,You screwed up. Deal with it.,1.99177086353302
+sounds/vo/invoker/kidvoker_rival_82.vsnd_c,They said you were the one to beat around here. Hmph.,3.8958749771118164
+sounds/vo/invoker/kidvoker_rival_83.vsnd_c,Not enough grit!,1.488854169845581
+sounds/vo/invoker/kidvoker_rival_84.vsnd_c,Where do these things even come from?!,2.015270948410034
+sounds/vo/invoker/kidvoker_rival_85.vsnd_c,Don't blow your top!,1.5160207748413086
+sounds/vo/invoker/kidvoker_rival_86.vsnd_c,Nice carnival tricks!,1.802958369255066
+sounds/vo/invoker/kidvoker_rival_87.vsnd_c,I'll talk if I wanna!,1.7934999465942383
+sounds/vo/invoker/kidvoker_rival_88.vsnd_c,You can't tell me what to do.,1.9315625429153442
+sounds/vo/invoker/kidvoker_rival_89.vsnd_c,He looks pretty sad even for a dead guy!,2.4899375438690186
+sounds/vo/invoker/kidvoker_rival_90.vsnd_c,"Oh man, fish chunks everywhere!",3.334583282470703
+sounds/vo/invoker/kidvoker_rival_91.vsnd_c,Do I get a reward?,1.538895845413208
+sounds/vo/invoker/kidvoker_rival_92.vsnd_c,"Clever tricks, old man. But the mundane is nothing to the arcane.",4.271749973297119
+sounds/vo/invoker/kidvoker_rival_93.vsnd_c,Nice boom stick.,1.5112500190734863
+sounds/vo/invoker/kidvoker_rival_94.vsnd_c,"Hi, lady! Bye, lady!",1.895687460899353
+sounds/vo/invoker/kidvoker_rival_95.vsnd_c,"Live fast, die fast!",2.010270833969116
+sounds/vo/invoker/kidvoker_rival_96.vsnd_c,I control the coming of the storm!,2.2748959064483643
+sounds/vo/invoker/kidvoker_rival_97.vsnd_c,"Nice sword, Mr. Muscles!",1.9912291765213013
+sounds/vo/invoker/kidvoker_rival_98.vsnd_c,"We only just met, and I hate you.",2.2453958988189697
+sounds/vo/invoker/kidvoker_rival_99.vsnd_c,I was hoping for a secret...but that was just a death rattle.,3.565812587738037
+sounds/vo/invoker/kidvoker_scepter_01.vsnd_c,"Oh, scepter!",1.348979115486145
+sounds/vo/invoker/kidvoker_scepter_02.vsnd_c,Finally!,1.520270824432373
+sounds/vo/invoker/kidvoker_scepter_03.vsnd_c,"Oh, boy!",1.4045416116714478
+sounds/vo/invoker/kidvoker_scepter_04.vsnd_c,Now I'm gonna be unstoppable!,3.9205832481384277
+sounds/vo/invoker/kidvoker_scepter_05.vsnd_c,Magic deeds done quick!,2.4412500858306885
+sounds/vo/invoker/kidvoker_scepter_06.vsnd_c,Even more power!,1.7611875534057617
+sounds/vo/invoker/kidvoker_scream_06.vsnd_c,Ahhh!,1.5229166746139526
+sounds/vo/invoker/kidvoker_shiwiz_01.vsnd_c,Spibby wizard? That is NOT what you said. That sounds made up!,4.037729263305664
+sounds/vo/invoker/kidvoker_spawn_01.vsnd_c,So this is what all the fuss is about...,3.66420841217041
+sounds/vo/invoker/kidvoker_spawn_02.vsnd_c,Looks like it's time for... Me!,2.8700833320617676
+sounds/vo/invoker/kidvoker_spawn_03.vsnd_c,Killer invocation.,1.4239791631698608
+sounds/vo/invoker/kidvoker_spawn_03_02.vsnd_c,Killer invocation.,2.4836459159851074
+sounds/vo/invoker/kidvoker_spawn_04.vsnd_c,Glorious invocation!,2.5713541507720947
+sounds/vo/invoker/kidvoker_spawn_05.vsnd_c,You're not afraid just because I'm young? You should be more afraid.,5.113791465759277
+sounds/vo/invoker/kidvoker_spawn_06.vsnd_c,"I hear I'm a pretty big deal in this time. Trust me, nothing's changed.",4.856416702270508
+sounds/vo/invoker/kidvoker_spawn_07.vsnd_c,"Wait, no one else can invoke here? What kind of future is this?",4.907416820526123
+sounds/vo/invoker/kidvoker_spawn_08.vsnd_c,Yep...'bout what I expected.,3.678999900817871
+sounds/vo/invoker/kidvoker_spawn_09_02.vsnd_c,Time to style.,1.1707500219345093
+sounds/vo/invoker/kidvoker_spawn_10.vsnd_c,"Quas, Wex, Exort, Unstoppable!",3.6205625534057617
+sounds/vo/invoker/kidvoker_spawn_10_02.vsnd_c,"Quas, Wex, Exort, Unstoppable!",4.834875106811523
+sounds/vo/invoker/kidvoker_spawn_11.vsnd_c,Ice and storm and fire!,1.9756250381469727
+sounds/vo/invoker/kidvoker_spawn_11_02.vsnd_c,Ice and storm and fire!,3.052375078201294
+sounds/vo/invoker/kidvoker_spawn_12.vsnd_c,"Listen, I don't know any of these people. I do know how I got here, but you have to promise not to tell.",6.613333225250244
+sounds/vo/invoker/kidvoker_spawn_13.vsnd_c,"No, it's cool. You can call me Carl.",2.5857291221618652
+sounds/vo/invoker/kidvoker_spawn_14.vsnd_c,Carl!,1.0778332948684692
+sounds/vo/invoker/kidvoker_spawn_15_02.vsnd_c,Invoker!,1.5803542137145996
+sounds/vo/invoker/kidvoker_taunt_01.vsnd_c,Na-na na-na naa-naaa!,2.11356258392334
+sounds/vo/invoker/kidvoker_taunt_02.vsnd_c,Ha! So how does it feel?,2.059875011444092
+sounds/vo/invoker/kidvoker_taunt_03.vsnd_c,I'm just a kid. What's your excuse?,2.906374931335449
+sounds/vo/invoker/kidvoker_taunt_04.vsnd_c,Bet you can't do this!,1.6066875457763672
+sounds/vo/invoker/kidvoker_thanks_01.vsnd_c,Thanks.,0.8477500081062317
+sounds/vo/invoker/kidvoker_thanks_02.vsnd_c,Why thank you!,1.0459791421890259
+sounds/vo/invoker/kidvoker_thanks_03.vsnd_c,I didn't expect you to be so...cool.,2.774458408355713
+sounds/vo/invoker/kidvoker_underattack_01.vsnd_c,I'm under attack.,1.2792083024978638
+sounds/vo/invoker/kidvoker_underattack_02.vsnd_c,Why are they attacking me?!,1.6649374961853027
+sounds/vo/invoker/kidvoker_underattack_03.vsnd_c,Ow! What'd I do?!,2.0780832767486572
+sounds/vo/invoker/kidvoker_wheel_all_01.vsnd_c,Morons! I'm surrounded by morons!,2.6601250171661377
+sounds/vo/invoker/kidvoker_wheel_all_02.vsnd_c,And he came in like woah! And I was like ahh! But then he went rawr! And I swear I almost died!,7.780541896820068
+sounds/vo/invoker/kidvoker_wheel_all_03.vsnd_c,"Well, that's one way to do it!",2.3803749084472656
+sounds/vo/invoker/kidvoker_wheel_all_04.vsnd_c,Wanna see something really cool?,2.155250072479248
+sounds/vo/invoker/kidvoker_wheel_all_05.vsnd_c,Bet you never seen this before!,1.891208291053772
+sounds/vo/invoker/kidvoker_wheel_all_06.vsnd_c,"Look, before we get started... How embarrassed do you wanna be?",4.187396049499512
+sounds/vo/invoker/kidvoker_wheel_all_07.vsnd_c,Don't worry. I won't let it go to my head.,2.2294375896453857
+sounds/vo/invoker/kidvoker_wheel_all_08.vsnd_c,Everyone...kinda hates me. Do I turn into a real jerk or something?,4.784041881561279
+sounds/vo/invoker/kidvoker_wheel_all_09.vsnd_c,"Yeah, I'm kind of a big deal back at the academy...",3.2016665935516357
+sounds/vo/invoker/kidvoker_wheel_all_10.vsnd_c,This could be the start of a beautiful friendship.,3.041083335876465
+sounds/vo/invoker/kidvoker_wheel_all_11.vsnd_c,If my calculations are correct...,2.493833303451538
+sounds/vo/invoker/kidvoker_wheel_no_01.vsnd_c,Even I know it doesn't work like that. And I've got a curfew!,3.779249906539917
+sounds/vo/invoker/kidvoker_wheel_yes_01.vsnd_c,What am I looking at?,1.1697708368301392
+sounds/vo/invoker/kidvoker_win_01.vsnd_c,Yes!,1.217104196548462
+sounds/vo/invoker/kidvoker_win_01_02.vsnd_c,Yes!,2.639770746231079
+sounds/vo/invoker/kidvoker_win_01_03.vsnd_c,Yes!,2.446333408355713
+sounds/vo/invoker/kidvoker_win_02_04.vsnd_c,Ha yeaaah! That's a win!,2.722249984741211
+sounds/vo/invoker/kidvoker_win_03.vsnd_c,"I mean, that was pretty much all me, right?",3.1584999561309814
+sounds/vo/invoker/kidvoker_yes_01.vsnd_c,Yes.,0.9483333230018616
+sounds/vo/invoker/kidvoker_yes_02.vsnd_c,Yes!,1.1708958148956299
+sounds/vo/invoker/kidvoker_yes_03.vsnd_c,Yeeesssss!,1.229395866394043

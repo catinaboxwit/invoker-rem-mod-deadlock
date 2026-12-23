@@ -1,0 +1,5 @@
+import json,struct,sys,numpy as np
+from pathlib import Path
+sys.path.insert(0,'scripts');from v23_native import dm,hierarchy,worlds,R
+p=Path('assets/compiled_review/v24_open_book.gltf');g=json.loads(p.read_text());skin=g['skins'][1];idx=next(i for i,j in enumerate(skin['joints']) if g['nodes'][j]['name']=='pillow_1');a=g['accessors'][skin['inverseBindMatrices']];v=g['bufferViews'][a['bufferView']];b=(p.parent/g['buffers'][v['buffer']]['uri']).read_bytes();off=v.get('byteOffset',0)+a.get('byteOffset',0)+idx*64;ibm=np.array(struct.unpack_from('<16f',b,off)).reshape(4,4).T;axis=np.eye(4);axis[:3,:3]=R.from_euler('x',90,degrees=True).as_matrix();bind=axis@np.linalg.inv(ibm)@np.linalg.inv(axis);print('IBM book bind Native',bind)
+plan=json.loads(Path('config/runtime_v24_plan.json').read_text());d=dm.load(str(Path(plan['content'])/plan['native_case_dmx']));j,p=hierarchy(next(e for e in d.elements if e.type=='DmeModel'));case=worlds(j,p)['pillow_1'];case[:3,3]*=.0254;print('case',case);print('error',np.max(np.abs(case-bind)))

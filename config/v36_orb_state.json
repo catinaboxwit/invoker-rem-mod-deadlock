@@ -1,0 +1,591 @@
+{
+  "reference": {
+    "additional_neck_vertical_reduction_fraction": 0.06,
+    "old_idle_neck_vertical_m": 0.11183780431747437,
+    "additional_idle_head_lowering_m": 0.006710268259048462,
+    "head_constraint_target_source": [
+      3.3973758220672607,
+      -0.11200054734945297,
+      -0.039932042360305786
+    ],
+    "persona_reference_model_scale": 0.44,
+    "persona_original_orb_radii_m": {
+      "quas": 0.2233116933531543,
+      "wex": 0.22802199026354225,
+      "exort": 0.2604864240118082
+    },
+    "equal_reading_orb_radius_m": 0.2372733692095016,
+    "reading_orbit_radius_m": 0.32,
+    "overhead_center_spine3_local_source": [
+      30.129859924316406,
+      5.116120338439941,
+      -0.49671128392219543
+    ],
+    "overhead_center_idle_world_m": [
+      -0.02570776827633381,
+      0.2576611042022705,
+      1.4956912994384766
+    ],
+    "head_clearance_below_orbs_m": 0.075,
+    "closed_orbit_radius_m": 0.0624,
+    "state_smoothing_per_step": 0.08,
+    "native_animation_clips_unchanged": true,
+    "orb_growth_starts_at_state": 0.3,
+    "transition_lift_m": 0.22
+  },
+  "state_bone": "iv_orb36_state",
+  "state_constraint": {
+    "_class": "AnimConstraintPoseSpaceBone",
+    "m_name": "persona_reading_orbs36",
+    "m_vUpVector": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "m_slaves": [
+      {
+        "m_nBoneHash": 748023923,
+        "m_flWeight": 1.0,
+        "m_qBaseOrientation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "m_vBasePosition": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "m_targets": [
+      {
+        "m_nBoneHash": 4069847793,
+        "m_bIsAttachment": true,
+        "m_flWeight": 1.0,
+        "m_vOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m_qOffset": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "m_eRbfType": 3,
+    "m_flFalloff": 1.0,
+    "m_inputList": [
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          44.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.5,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          0.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          20.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          40.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          40.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.01123046875,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          41.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.04296875,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          41.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.09228515625,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          42.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.15625,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          42.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.23193359375,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          43.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.31640625,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          43.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.40673828125,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          44.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.59326171875,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          45.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.68359375,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          45.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.76806640625,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          46.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.84375,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          46.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.90771484375,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          47.0
+        ],
+        "m_outputTransformList": [
+          [
+            0.95703125,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          47.5
+        ],
+        "m_outputTransformList": [
+          [
+            0.98876953125,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "m_inputValue": [
+          6.732269,
+          2e-06,
+          48.0
+        ],
+        "m_outputTransformList": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ]
+  },
+  "fx_only_hitboxes": [
+    {
+      "_class": "HitboxCapsule",
+      "name": "orb36_fx_0",
+      "parent_bone": "hand_R",
+      "radius": 0.001,
+      "point0": [
+        -10.201420783996582,
+        -5.385557651519775,
+        1.869384765625
+      ],
+      "point1": [
+        -10.201420783996582,
+        -5.385557651519775,
+        1.869384765625
+      ],
+      "surface_property": "default",
+      "translation_only": false,
+      "group_id": 0
+    },
+    {
+      "_class": "HitboxCapsule",
+      "name": "orb36_fx_1",
+      "parent_bone": "spine_3",
+      "radius": 0.001,
+      "point0": [
+        30.129859924316406,
+        5.116120338439941,
+        -0.49671128392219543
+      ],
+      "point1": [
+        30.129859924316406,
+        5.116120338439941,
+        -0.49671128392219543
+      ],
+      "surface_property": "default",
+      "translation_only": false,
+      "group_id": 0
+    },
+    {
+      "_class": "HitboxCapsule",
+      "name": "orb36_fx_2",
+      "parent_bone": "iv_orb36_state",
+      "radius": 0.001,
+      "point0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "point1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surface_property": "default",
+      "translation_only": false,
+      "group_id": 0
+    },
+    {
+      "_class": "HitboxCapsule",
+      "name": "orb36_fx_3",
+      "parent_bone": "head",
+      "radius": 0.001,
+      "point0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "point1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surface_property": "default",
+      "translation_only": false,
+      "group_id": 0
+    },
+    {
+      "_class": "HitboxCapsule",
+      "name": "orb36_fx_4",
+      "parent_bone": "head",
+      "radius": 0.001,
+      "point0": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "point1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "surface_property": "default",
+      "translation_only": false,
+      "group_id": 0
+    }
+  ],
+  "native_default_combat_hitboxes_unchanged": true,
+  "guide_control_points": [
+    10,
+    11,
+    12,
+    13,
+    16
+  ],
+  "raw_state_cp": 14,
+  "smoothed_state_cp": 15,
+  "spin_cp": 4,
+  "model_scale_factors_at_reading": {
+    "quas": 5.605120711701939,
+    "wex": 6.021786025672153,
+    "exort": 5.067081748674978
+  },
+  "particle_sources": [
+    "models/heroes_wip/familiar/familiar_wip.vmdl",
+    "particles/invoker_rem/reading36/guide_0.vpcf",
+    "particles/invoker_rem/reading36/guide_1.vpcf",
+    "particles/invoker_rem/reading36/guide_2.vpcf",
+    "particles/invoker_rem/reading36/guide_3.vpcf",
+    "particles/invoker_rem/reading36/guide_4.vpcf",
+    "particles/invoker_rem/reading36/quas_model.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_ice.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_mist.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_flakes_c.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_light.vpcf",
+    "particles/invoker_rem/reading36/quas_orbit.vpcf",
+    "particles/invoker_rem/reading36/wex_model.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_electric.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_sparks_b.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_sparks.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_light.vpcf",
+    "particles/invoker_rem/reading36/wex_orbit.vpcf",
+    "particles/invoker_rem/reading36/exort_model.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_fire.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_embers.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_light.vpcf",
+    "particles/invoker_rem/reading36/exort_orbit.vpcf",
+    "particles/invoker_rem/reading36/layout.vpcf",
+    "particles/invoker_rem/hand22/hand_orbit.vpcf"
+  ],
+  "original_orb_model_and_idle_resources_unchanged": true,
+  "native_runtime_untested": true
+}

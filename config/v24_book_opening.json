@@ -1,0 +1,56 @@
+{
+  "source": "Original Persona idle_rare_2_book",
+  "source_frames": [
+    57,
+    75
+  ],
+  "source_rate_hz": 30,
+  "source_root_travel_removed": true,
+  "morphs": [
+    "iv_book_open_01",
+    "iv_book_open_02",
+    "iv_book_open_03",
+    "iv_book_open_04",
+    "iv_book_open_05",
+    "iv_book_open_06",
+    "iv_book_open_07",
+    "iv_book_open_08"
+  ],
+  "incremental_morphs": true,
+  "uniform_book_scale": 0.5,
+  "vertices": 13074,
+  "triangles": [
+    2044,
+    3366,
+    416
+  ],
+  "closure_belts_unfasten_at_seam": true,
+  "hand_contact_skin_preserved": true,
+  "opening_duration_seconds": 0.6,
+  "source_to_native_matrix": [
+    [
+      0.15416416518334963,
+      0.29300657843294875,
+      -0.37467393179715225,
+      -21.117325204120938
+    ],
+    [
+      -0.2419471266546282,
+      -0.2907906138673649,
+      -0.32695933507121405,
+      27.820213950017223
+    ],
+    [
+      -0.40950579736664316,
+      0.28211338834173977,
+      0.05212521502547974,
+      10.347702706221442
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

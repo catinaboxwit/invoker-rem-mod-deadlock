@@ -1,0 +1,2496 @@
+{
+  "ribbon_source_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    965,
+    966,
+    967,
+    968,
+    969,
+    970,
+    971,
+    972,
+    973,
+    974,
+    975,
+    976,
+    977,
+    978,
+    979,
+    980,
+    981,
+    982,
+    983,
+    984,
+    985,
+    986,
+    987,
+    988,
+    989,
+    990,
+    991,
+    992,
+    993,
+    994,
+    995,
+    996,
+    997,
+    998,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061,
+    1062,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1068,
+    1069,
+    1070,
+    1071,
+    1072,
+    1073,
+    1074,
+    1075,
+    1076,
+    1077,
+    1078,
+    1079,
+    1080,
+    1081,
+    1082,
+    1083,
+    1084,
+    1085,
+    1086,
+    1087,
+    1088,
+    1089,
+    1090,
+    1091,
+    1092,
+    1093,
+    1094,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1569,
+    1570,
+    1571,
+    1572,
+    1573,
+    1574,
+    1575,
+    1576,
+    1577,
+    1578,
+    1579,
+    1580,
+    1581,
+    1582,
+    1583,
+    1584,
+    1585,
+    1586,
+    1587,
+    1588,
+    1589,
+    1590,
+    1591,
+    1592,
+    1593,
+    1594,
+    1595,
+    1596,
+    1597,
+    1598,
+    1599,
+    1600,
+    1791,
+    1792,
+    1793,
+    1794,
+    1795,
+    1796,
+    1797,
+    1798,
+    1799,
+    1800,
+    1801,
+    1802,
+    1803,
+    1804,
+    1805,
+    1806,
+    1807,
+    1808,
+    1809,
+    1810,
+    1811,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816
+  ],
+  "ribbon_outward_max_m": 0.012,
+  "guard_count": 84,
+  "guards": [
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_072",
+      "parent_bone": "iv_cape_surface49_072",
+      "point0": [
+        0.11612396894341623,
+        0.9269870345760362,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341623,
+        0.9269870345760362,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_073",
+      "parent_bone": "iv_cape_surface49_073",
+      "point0": [
+        0.11612396894341595,
+        0.9269870345760362,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341595,
+        0.9269870345760362,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_074",
+      "parent_bone": "iv_cape_surface49_074",
+      "point0": [
+        0.11612396894340858,
+        0.9269870345760373,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894340858,
+        0.9269870345760373,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_075",
+      "parent_bone": "iv_cape_surface49_075",
+      "point0": [
+        0.11612396894341405,
+        0.9269870345760362,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341405,
+        0.9269870345760362,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_080",
+      "parent_bone": "iv_cape_surface49_080",
+      "point0": [
+        0.11612396894341527,
+        0.926987034576035,
+        -0.14146281753728904
+      ],
+      "point1": [
+        0.11612396894341527,
+        0.926987034576035,
+        -0.14136281753728905
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_081",
+      "parent_bone": "iv_cape_surface49_081",
+      "point0": [
+        0.1161239689434133,
+        0.9269870345760362,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.1161239689434133,
+        0.9269870345760362,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_082",
+      "parent_bone": "iv_cape_surface49_082",
+      "point0": [
+        0.11612396894341323,
+        0.9269870345760362,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.11612396894341323,
+        0.9269870345760362,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_083",
+      "parent_bone": "iv_cape_surface49_083",
+      "point0": [
+        0.11612396894341555,
+        0.9269870345760395,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341555,
+        0.9269870345760395,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_084",
+      "parent_bone": "iv_cape_surface49_084",
+      "point0": [
+        0.11612396894341595,
+        0.9269870345760373,
+        -0.14146281753728712
+      ],
+      "point1": [
+        0.11612396894341595,
+        0.9269870345760373,
+        -0.14136281753728713
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_103",
+      "parent_bone": "iv_cape_surface49_103",
+      "point0": [
+        0.4277118401454164,
+        0.8425346170748657,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.4277118401454164,
+        0.8425346170748657,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_111",
+      "parent_bone": "iv_cape_surface49_111",
+      "point0": [
+        0.42771184014541314,
+        0.8425346170748679,
+        1.2886175613008618e-07
+      ],
+      "point1": [
+        0.42771184014541314,
+        0.8425346170748679,
+        0.00010012886175613009
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_112",
+      "parent_bone": "iv_cape_surface49_112",
+      "point0": [
+        0.4277118401454164,
+        0.8425346170748634,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.4277118401454164,
+        0.8425346170748634,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_113",
+      "parent_bone": "iv_cape_surface49_113",
+      "point0": [
+        0.427711840145412,
+        0.84253461707487,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.427711840145412,
+        0.84253461707487,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_114",
+      "parent_bone": "iv_cape_surface49_114",
+      "point0": [
+        0.4277118401454164,
+        0.84253461707487,
+        1.2886175435438497e-07
+      ],
+      "point1": [
+        0.4277118401454164,
+        0.84253461707487,
+        0.00010012886175435439
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_115",
+      "parent_bone": "iv_cape_surface49_115",
+      "point0": [
+        0.4277118401454115,
+        0.84253461707487,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.4277118401454115,
+        0.84253461707487,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_116",
+      "parent_bone": "iv_cape_surface49_116",
+      "point0": [
+        0.4277118401454115,
+        0.8425346170748679,
+        1.2886175449097737e-07
+      ],
+      "point1": [
+        0.4277118401454115,
+        0.8425346170748679,
+        0.00010012886175449098
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_117",
+      "parent_bone": "iv_cape_surface49_117",
+      "point0": [
+        0.4277118401454126,
+        0.84253461707487,
+        1.2886175428608878e-07
+      ],
+      "point1": [
+        0.4277118401454126,
+        0.84253461707487,
+        0.0001001288617542861
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_118",
+      "parent_bone": "iv_cape_surface49_118",
+      "point0": [
+        0.11612396894341623,
+        0.9269870345760389,
+        -0.14146281753728904
+      ],
+      "point1": [
+        0.11612396894341623,
+        0.9269870345760389,
+        -0.14136281753728905
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_119",
+      "parent_bone": "iv_cape_surface49_119",
+      "point0": [
+        0.4277118401454115,
+        0.8425346170748645,
+        1.2886175613008618e-07
+      ],
+      "point1": [
+        0.4277118401454115,
+        0.8425346170748645,
+        0.00010012886175613009
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_120",
+      "parent_bone": "iv_cape_surface49_120",
+      "point0": [
+        0.11612396894342032,
+        0.9269870345760367,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894342032,
+        0.9269870345760367,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_121",
+      "parent_bone": "iv_cape_surface49_121",
+      "point0": [
+        0.11612396894341391,
+        0.9269870345760384,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341391,
+        0.9269870345760384,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_123",
+      "parent_bone": "iv_cape_surface49_123",
+      "point0": [
+        0.42771184014541913,
+        0.8425346170748634,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.42771184014541913,
+        0.8425346170748634,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_125",
+      "parent_bone": "iv_cape_surface49_125",
+      "point0": [
+        0.11612396894341595,
+        0.9269870345760373,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341595,
+        0.9269870345760373,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_126",
+      "parent_bone": "iv_cape_surface49_126",
+      "point0": [
+        0.11612396894341691,
+        0.9269870345760356,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341691,
+        0.9269870345760356,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_129",
+      "parent_bone": "iv_cape_surface49_129",
+      "point0": [
+        0.11612396894341076,
+        0.9269870345760389,
+        -0.1414628175372904
+      ],
+      "point1": [
+        0.11612396894341076,
+        0.9269870345760389,
+        -0.1413628175372904
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_130",
+      "parent_bone": "iv_cape_surface49_130",
+      "point0": [
+        0.11612396894341145,
+        0.9269870345760362,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341145,
+        0.9269870345760362,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_133",
+      "parent_bone": "iv_cape_surface49_133",
+      "point0": [
+        0.11612396894340968,
+        0.9269870345760395,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894340968,
+        0.9269870345760395,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_154",
+      "parent_bone": "iv_cape_surface49_154",
+      "point0": [
+        0.42771184014541314,
+        0.8425346170748679,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.42771184014541314,
+        0.8425346170748679,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_156",
+      "parent_bone": "iv_cape_surface49_156",
+      "point0": [
+        0.42771184014541097,
+        0.8425346170748679,
+        1.2886175449097737e-07
+      ],
+      "point1": [
+        0.42771184014541097,
+        0.8425346170748679,
+        0.00010012886175449098
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_157",
+      "parent_bone": "iv_cape_surface49_157",
+      "point0": [
+        0.4277118401454153,
+        0.8425346170748679,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454153,
+        0.8425346170748679,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_159",
+      "parent_bone": "iv_cape_surface49_159",
+      "point0": [
+        0.42771184014541425,
+        0.84253461707487,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.42771184014541425,
+        0.84253461707487,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_160",
+      "parent_bone": "iv_cape_surface49_160",
+      "point0": [
+        0.42771184014541314,
+        0.8425346170748679,
+        1.2886175428608878e-07
+      ],
+      "point1": [
+        0.42771184014541314,
+        0.8425346170748679,
+        0.0001001288617542861
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_163",
+      "parent_bone": "iv_cape_surface49_163",
+      "point0": [
+        0.4277118401454104,
+        0.8425346170748645,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.4277118401454104,
+        0.8425346170748645,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_164",
+      "parent_bone": "iv_cape_surface49_164",
+      "point0": [
+        0.42771184014540986,
+        0.8425346170748657,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.42771184014540986,
+        0.8425346170748657,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_165",
+      "parent_bone": "iv_cape_surface49_165",
+      "point0": [
+        0.4277118401454126,
+        0.8425346170748668,
+        1.288617533982382e-07
+      ],
+      "point1": [
+        0.4277118401454126,
+        0.8425346170748668,
+        0.00010012886175339824
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_166",
+      "parent_bone": "iv_cape_surface49_166",
+      "point0": [
+        0.11612396894342032,
+        0.9269870345760389,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894342032,
+        0.9269870345760389,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_167",
+      "parent_bone": "iv_cape_surface49_167",
+      "point0": [
+        0.4277118401454126,
+        0.8425346170748668,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454126,
+        0.8425346170748668,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_169",
+      "parent_bone": "iv_cape_surface49_169",
+      "point0": [
+        0.11612396894341452,
+        0.9269870345760373,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341452,
+        0.9269870345760373,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_170",
+      "parent_bone": "iv_cape_surface49_170",
+      "point0": [
+        0.11612396894341719,
+        0.9269870345760384,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341719,
+        0.9269870345760384,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_171",
+      "parent_bone": "iv_cape_surface49_171",
+      "point0": [
+        0.4277118401454126,
+        0.8425346170748645,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454126,
+        0.8425346170748645,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_172",
+      "parent_bone": "iv_cape_surface49_172",
+      "point0": [
+        0.42771184014541097,
+        0.8425346170748668,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.42771184014541097,
+        0.8425346170748668,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_173",
+      "parent_bone": "iv_cape_surface49_173",
+      "point0": [
+        0.1161239689434202,
+        0.9269870345760367,
+        -0.14146281753728848
+      ],
+      "point1": [
+        0.1161239689434202,
+        0.9269870345760367,
+        -0.1413628175372885
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_174",
+      "parent_bone": "iv_cape_surface49_174",
+      "point0": [
+        0.11612396894341487,
+        0.9269870345760373,
+        -0.14146281753728848
+      ],
+      "point1": [
+        0.11612396894341487,
+        0.9269870345760373,
+        -0.1413628175372885
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_175",
+      "parent_bone": "iv_cape_surface49_175",
+      "point0": [
+        0.11612396894341975,
+        0.9269870345760378,
+        -0.14146281753728765
+      ],
+      "point1": [
+        0.11612396894341975,
+        0.9269870345760378,
+        -0.14136281753728766
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_176",
+      "parent_bone": "iv_cape_surface49_176",
+      "point0": [
+        0.11612396894341227,
+        0.9269870345760384,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341227,
+        0.9269870345760384,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_177",
+      "parent_bone": "iv_cape_surface49_177",
+      "point0": [
+        0.11612396894341473,
+        0.9269870345760384,
+        -0.14146281753728904
+      ],
+      "point1": [
+        0.11612396894341473,
+        0.9269870345760384,
+        -0.14136281753728905
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_178",
+      "parent_bone": "iv_cape_surface49_178",
+      "point0": [
+        0.11612396894341487,
+        0.9269870345760384,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341487,
+        0.9269870345760384,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_179",
+      "parent_bone": "iv_cape_surface49_179",
+      "point0": [
+        0.1161239689434178,
+        0.9269870345760378,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.1161239689434178,
+        0.9269870345760378,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_181",
+      "parent_bone": "iv_cape_surface49_181",
+      "point0": [
+        0.11612396894341302,
+        0.9269870345760362,
+        -0.14146281753728876
+      ],
+      "point1": [
+        0.11612396894341302,
+        0.9269870345760362,
+        -0.14136281753728877
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_182",
+      "parent_bone": "iv_cape_surface49_182",
+      "point0": [
+        0.11612396894341569,
+        0.9269870345760384,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.11612396894341569,
+        0.9269870345760384,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_184",
+      "parent_bone": "iv_cape_surface49_184",
+      "point0": [
+        0.11612396894341814,
+        0.9269870345760373,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341814,
+        0.9269870345760373,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_185",
+      "parent_bone": "iv_cape_surface49_185",
+      "point0": [
+        0.11612396894341405,
+        0.9269870345760395,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341405,
+        0.9269870345760395,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_187",
+      "parent_bone": "iv_cape_surface49_187",
+      "point0": [
+        0.11612396894341868,
+        0.9269870345760389,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.11612396894341868,
+        0.9269870345760389,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_188",
+      "parent_bone": "iv_cape_surface49_188",
+      "point0": [
+        0.11612396894341118,
+        0.9269870345760384,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341118,
+        0.9269870345760384,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_195",
+      "parent_bone": "iv_cape_surface49_195",
+      "point0": [
+        0.11612396894341405,
+        0.9269870345760378,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341405,
+        0.9269870345760378,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_196",
+      "parent_bone": "iv_cape_surface49_196",
+      "point0": [
+        0.11612396894341295,
+        0.9269870345760395,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341295,
+        0.9269870345760395,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_197",
+      "parent_bone": "iv_cape_surface49_197",
+      "point0": [
+        0.4277118401454153,
+        0.8425346170748634,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454153,
+        0.8425346170748634,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_198",
+      "parent_bone": "iv_cape_surface49_198",
+      "point0": [
+        0.11612396894342292,
+        0.9269870345760384,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894342292,
+        0.9269870345760384,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_199",
+      "parent_bone": "iv_cape_surface49_199",
+      "point0": [
+        0.11612396894341992,
+        0.9269870345760384,
+        -0.14146281753728848
+      ],
+      "point1": [
+        0.11612396894341992,
+        0.9269870345760384,
+        -0.1413628175372885
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_203",
+      "parent_bone": "iv_cape_surface49_203",
+      "point0": [
+        0.42771184014541586,
+        0.8425346170748668,
+        1.2886175449097737e-07
+      ],
+      "point1": [
+        0.42771184014541586,
+        0.8425346170748668,
+        0.00010012886175449098
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_204",
+      "parent_bone": "iv_cape_surface49_204",
+      "point0": [
+        0.4277118401454126,
+        0.8425346170748711,
+        1.2886175435438497e-07
+      ],
+      "point1": [
+        0.4277118401454126,
+        0.8425346170748711,
+        0.00010012886175435439
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_205",
+      "parent_bone": "iv_cape_surface49_205",
+      "point0": [
+        0.427711840145412,
+        0.8425346170748679,
+        1.2886175449097737e-07
+      ],
+      "point1": [
+        0.427711840145412,
+        0.8425346170748679,
+        0.00010012886175449098
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_206",
+      "parent_bone": "iv_cape_surface49_206",
+      "point0": [
+        0.4277118401454164,
+        0.8425346170748689,
+        1.2886175558371657e-07
+      ],
+      "point1": [
+        0.4277118401454164,
+        0.8425346170748689,
+        0.00010012886175558372
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_208",
+      "parent_bone": "iv_cape_surface49_208",
+      "point0": [
+        0.42771184014541314,
+        0.8425346170748634,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.42771184014541314,
+        0.8425346170748634,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_212",
+      "parent_bone": "iv_cape_surface49_212",
+      "point0": [
+        0.42771184014541314,
+        0.8425346170748679,
+        1.2886175449097737e-07
+      ],
+      "point1": [
+        0.42771184014541314,
+        0.8425346170748679,
+        0.00010012886175449098
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_232",
+      "parent_bone": "iv_cape_surface49_232",
+      "point0": [
+        0.11612396894341281,
+        0.9269870345760395,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.11612396894341281,
+        0.9269870345760395,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_233",
+      "parent_bone": "iv_cape_surface49_233",
+      "point0": [
+        0.11612396894341295,
+        0.9269870345760384,
+        -0.14146281753728848
+      ],
+      "point1": [
+        0.11612396894341295,
+        0.9269870345760384,
+        -0.1413628175372885
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_235",
+      "parent_bone": "iv_cape_surface49_235",
+      "point0": [
+        0.11612396894342172,
+        0.9269870345760389,
+        -0.14146281753728793
+      ],
+      "point1": [
+        0.11612396894342172,
+        0.9269870345760389,
+        -0.14136281753728794
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_236",
+      "parent_bone": "iv_cape_surface49_236",
+      "point0": [
+        0.11612396894342102,
+        0.9269870345760367,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.11612396894342102,
+        0.9269870345760367,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_237",
+      "parent_bone": "iv_cape_surface49_237",
+      "point0": [
+        0.11612396894341527,
+        0.9269870345760367,
+        -0.1414628175372882
+      ],
+      "point1": [
+        0.11612396894341527,
+        0.9269870345760367,
+        -0.14136281753728822
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_241",
+      "parent_bone": "iv_cape_surface49_241",
+      "point0": [
+        0.11612396894341721,
+        0.9269870345760384,
+        -0.14146281753728984
+      ],
+      "point1": [
+        0.11612396894341721,
+        0.9269870345760384,
+        -0.14136281753728985
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_243",
+      "parent_bone": "iv_cape_surface49_243",
+      "point0": [
+        0.11612396894341637,
+        0.9269870345760389,
+        -0.14146281753728848
+      ],
+      "point1": [
+        0.11612396894341637,
+        0.9269870345760389,
+        -0.1413628175372885
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_244",
+      "parent_bone": "iv_cape_surface49_244",
+      "point0": [
+        0.1161239689434083,
+        0.9269870345760373,
+        -0.1414628175372893
+      ],
+      "point1": [
+        0.1161239689434083,
+        0.9269870345760373,
+        -0.1413628175372893
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_245",
+      "parent_bone": "iv_cape_surface49_245",
+      "point0": [
+        0.4277118401454049,
+        0.8425346170748711,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454049,
+        0.8425346170748711,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_246",
+      "parent_bone": "iv_cape_surface49_246",
+      "point0": [
+        0.11612396894341323,
+        0.9269870345760378,
+        -0.14146281753728904
+      ],
+      "point1": [
+        0.11612396894341323,
+        0.9269870345760378,
+        -0.14136281753728905
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_247",
+      "parent_bone": "iv_cape_surface49_247",
+      "point0": [
+        0.11612396894341637,
+        0.9269870345760389,
+        -0.14146281753728904
+      ],
+      "point1": [
+        0.11612396894341637,
+        0.9269870345760389,
+        -0.14136281753728905
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_249",
+      "parent_bone": "iv_cape_surface49_249",
+      "point0": [
+        0.4277118401454115,
+        0.8425346170748612,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454115,
+        0.8425346170748612,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_250",
+      "parent_bone": "iv_cape_surface49_250",
+      "point0": [
+        0.42771184014541097,
+        0.8425346170748645,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.42771184014541097,
+        0.8425346170748645,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_251",
+      "parent_bone": "iv_cape_surface49_251",
+      "point0": [
+        0.4277118401454181,
+        0.84253461707487,
+        1.2886175442268118e-07
+      ],
+      "point1": [
+        0.4277118401454181,
+        0.84253461707487,
+        0.00010012886175442269
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_252",
+      "parent_bone": "iv_cape_surface49_252",
+      "point0": [
+        0.4277118401454153,
+        0.84253461707487,
+        1.2886175425194067e-07
+      ],
+      "point1": [
+        0.4277118401454153,
+        0.84253461707487,
+        0.00010012886175425194
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_254",
+      "parent_bone": "iv_cape_surface49_254",
+      "point0": [
+        0.4277118401454153,
+        0.8425346170748679,
+        1.2886175394460776e-07
+      ],
+      "point1": [
+        0.4277118401454153,
+        0.8425346170748679,
+        0.00010012886175394461
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_255",
+      "parent_bone": "iv_cape_surface49_255",
+      "point0": [
+        0.42771184014541097,
+        0.8425346170748668,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.42771184014541097,
+        0.8425346170748668,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_256",
+      "parent_bone": "iv_cape_surface49_256",
+      "point0": [
+        0.42771184014541425,
+        0.8425346170748657,
+        1.2886175421779257e-07
+      ],
+      "point1": [
+        0.42771184014541425,
+        0.8425346170748657,
+        0.0001001288617542178
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "ribbon53_iv_cape_surface49_259",
+      "parent_bone": "iv_cape_surface49_259",
+      "point0": [
+        0.42771184014541425,
+        0.8425346170748679,
+        1.2886175503734697e-07
+      ],
+      "point1": [
+        0.42771184014541425,
+        0.8425346170748679,
+        0.00010012886175503735
+      ],
+      "radius0": 1.2598425196850394,
+      "radius1": 1.2598425196850394,
+      "cloth_collision_layer0": true,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": false,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    }
+  ],
+  "ribbon_collision_mask": 16,
+  "translation_simulated_cape_controls": [
+    "iv_cape_surface49_000",
+    "iv_cape_surface49_001",
+    "iv_cape_surface49_002",
+    "iv_cape_surface49_003",
+    "iv_cape_surface49_004",
+    "iv_cape_surface49_005",
+    "iv_cape_surface49_006",
+    "iv_cape_surface49_007",
+    "iv_cape_surface49_008",
+    "iv_cape_surface49_009",
+    "iv_cape_surface49_010",
+    "iv_cape_surface49_011",
+    "iv_cape_surface49_012",
+    "iv_cape_surface49_013",
+    "iv_cape_surface49_014",
+    "iv_cape_surface49_015",
+    "iv_cape_surface49_016",
+    "iv_cape_surface49_017",
+    "iv_cape_surface49_018",
+    "iv_cape_surface49_019",
+    "iv_cape_surface49_020",
+    "iv_cape_surface49_021",
+    "iv_cape_surface49_022",
+    "iv_cape_surface49_023",
+    "iv_cape_surface49_024",
+    "iv_cape_surface49_025",
+    "iv_cape_surface49_026",
+    "iv_cape_surface49_027",
+    "iv_cape_surface49_028",
+    "iv_cape_surface49_029",
+    "iv_cape_surface49_030",
+    "iv_cape_surface49_031",
+    "iv_cape_surface49_032",
+    "iv_cape_surface49_033",
+    "iv_cape_surface49_034",
+    "iv_cape_surface49_035",
+    "iv_cape_surface49_036",
+    "iv_cape_surface49_037",
+    "iv_cape_surface49_038",
+    "iv_cape_surface49_039",
+    "iv_cape_surface49_040",
+    "iv_cape_surface49_041",
+    "iv_cape_surface49_042",
+    "iv_cape_surface49_043",
+    "iv_cape_surface49_044",
+    "iv_cape_surface49_045",
+    "iv_cape_surface49_046",
+    "iv_cape_surface49_047",
+    "iv_cape_surface49_048",
+    "iv_cape_surface49_049",
+    "iv_cape_surface49_050",
+    "iv_cape_surface49_051",
+    "iv_cape_surface49_052",
+    "iv_cape_surface49_053",
+    "iv_cape_surface49_054",
+    "iv_cape_surface49_055",
+    "iv_cape_surface49_056",
+    "iv_cape_surface49_057",
+    "iv_cape_surface49_058",
+    "iv_cape_surface49_059",
+    "iv_cape_surface49_060",
+    "iv_cape_surface49_061",
+    "iv_cape_surface49_062",
+    "iv_cape_surface49_063",
+    "iv_cape_surface49_064",
+    "iv_cape_surface49_065",
+    "iv_cape_surface49_066",
+    "iv_cape_surface49_067",
+    "iv_cape_surface49_068",
+    "iv_cape_surface49_069",
+    "iv_cape_surface49_070",
+    "iv_cape_surface49_071",
+    "iv_cape_surface49_072",
+    "iv_cape_surface49_073",
+    "iv_cape_surface49_074",
+    "iv_cape_surface49_075",
+    "iv_cape_surface49_076",
+    "iv_cape_surface49_077",
+    "iv_cape_surface49_078",
+    "iv_cape_surface49_079",
+    "iv_cape_surface49_080",
+    "iv_cape_surface49_081",
+    "iv_cape_surface49_082",
+    "iv_cape_surface49_083",
+    "iv_cape_surface49_084",
+    "iv_cape_surface49_085",
+    "iv_cape_surface49_086",
+    "iv_cape_surface49_087",
+    "iv_cape_surface49_088",
+    "iv_cape_surface49_089",
+    "iv_cape_surface49_090",
+    "iv_cape_surface49_091",
+    "iv_cape_surface49_092",
+    "iv_cape_surface49_093",
+    "iv_cape_surface49_094",
+    "iv_cape_surface49_095",
+    "iv_cape_surface49_096",
+    "iv_cape_surface49_097",
+    "iv_cape_surface49_098",
+    "iv_cape_surface49_099",
+    "iv_cape_surface49_100",
+    "iv_cape_surface49_101",
+    "iv_cape_surface49_102",
+    "iv_cape_surface49_103",
+    "iv_cape_surface49_104",
+    "iv_cape_surface49_105",
+    "iv_cape_surface49_106",
+    "iv_cape_surface49_107",
+    "iv_cape_surface49_108",
+    "iv_cape_surface49_109",
+    "iv_cape_surface49_110",
+    "iv_cape_surface49_111",
+    "iv_cape_surface49_112",
+    "iv_cape_surface49_113",
+    "iv_cape_surface49_114",
+    "iv_cape_surface49_115",
+    "iv_cape_surface49_116",
+    "iv_cape_surface49_117",
+    "iv_cape_surface49_118",
+    "iv_cape_surface49_119",
+    "iv_cape_surface49_120",
+    "iv_cape_surface49_121",
+    "iv_cape_surface49_122",
+    "iv_cape_surface49_123",
+    "iv_cape_surface49_124",
+    "iv_cape_surface49_125",
+    "iv_cape_surface49_126",
+    "iv_cape_surface49_127",
+    "iv_cape_surface49_128",
+    "iv_cape_surface49_129",
+    "iv_cape_surface49_130",
+    "iv_cape_surface49_131",
+    "iv_cape_surface49_132",
+    "iv_cape_surface49_133",
+    "iv_cape_surface49_134",
+    "iv_cape_surface49_135",
+    "iv_cape_surface49_136",
+    "iv_cape_surface49_137",
+    "iv_cape_surface49_138",
+    "iv_cape_surface49_139",
+    "iv_cape_surface49_140",
+    "iv_cape_surface49_141",
+    "iv_cape_surface49_142",
+    "iv_cape_surface49_143",
+    "iv_cape_surface49_144",
+    "iv_cape_surface49_145",
+    "iv_cape_surface49_146",
+    "iv_cape_surface49_147",
+    "iv_cape_surface49_148",
+    "iv_cape_surface49_149",
+    "iv_cape_surface49_150",
+    "iv_cape_surface49_151",
+    "iv_cape_surface49_152",
+    "iv_cape_surface49_153",
+    "iv_cape_surface49_154",
+    "iv_cape_surface49_155",
+    "iv_cape_surface49_156",
+    "iv_cape_surface49_157",
+    "iv_cape_surface49_158",
+    "iv_cape_surface49_159",
+    "iv_cape_surface49_160",
+    "iv_cape_surface49_161",
+    "iv_cape_surface49_162",
+    "iv_cape_surface49_163",
+    "iv_cape_surface49_164",
+    "iv_cape_surface49_165",
+    "iv_cape_surface49_166",
+    "iv_cape_surface49_167",
+    "iv_cape_surface49_168",
+    "iv_cape_surface49_169",
+    "iv_cape_surface49_170",
+    "iv_cape_surface49_171",
+    "iv_cape_surface49_172",
+    "iv_cape_surface49_173",
+    "iv_cape_surface49_174",
+    "iv_cape_surface49_175",
+    "iv_cape_surface49_176",
+    "iv_cape_surface49_177",
+    "iv_cape_surface49_178",
+    "iv_cape_surface49_179",
+    "iv_cape_surface49_180",
+    "iv_cape_surface49_181",
+    "iv_cape_surface49_182",
+    "iv_cape_surface49_183",
+    "iv_cape_surface49_184",
+    "iv_cape_surface49_185",
+    "iv_cape_surface49_186",
+    "iv_cape_surface49_187",
+    "iv_cape_surface49_188",
+    "iv_cape_surface49_189",
+    "iv_cape_surface49_190",
+    "iv_cape_surface49_191",
+    "iv_cape_surface49_192",
+    "iv_cape_surface49_193",
+    "iv_cape_surface49_194",
+    "iv_cape_surface49_195",
+    "iv_cape_surface49_196",
+    "iv_cape_surface49_197",
+    "iv_cape_surface49_198",
+    "iv_cape_surface49_199",
+    "iv_cape_surface49_200",
+    "iv_cape_surface49_201",
+    "iv_cape_surface49_202",
+    "iv_cape_surface49_203",
+    "iv_cape_surface49_204",
+    "iv_cape_surface49_205",
+    "iv_cape_surface49_206",
+    "iv_cape_surface49_207",
+    "iv_cape_surface49_208",
+    "iv_cape_surface49_209",
+    "iv_cape_surface49_210",
+    "iv_cape_surface49_211",
+    "iv_cape_surface49_212",
+    "iv_cape_surface49_213",
+    "iv_cape_surface49_214",
+    "iv_cape_surface49_215",
+    "iv_cape_surface49_216",
+    "iv_cape_surface49_217",
+    "iv_cape_surface49_218",
+    "iv_cape_surface49_219",
+    "iv_cape_surface49_220",
+    "iv_cape_surface49_221",
+    "iv_cape_surface49_222",
+    "iv_cape_surface49_223",
+    "iv_cape_surface49_224",
+    "iv_cape_surface49_225",
+    "iv_cape_surface49_226",
+    "iv_cape_surface49_227",
+    "iv_cape_surface49_228",
+    "iv_cape_surface49_229",
+    "iv_cape_surface49_230",
+    "iv_cape_surface49_231",
+    "iv_cape_surface49_232",
+    "iv_cape_surface49_233",
+    "iv_cape_surface49_234",
+    "iv_cape_surface49_235",
+    "iv_cape_surface49_236",
+    "iv_cape_surface49_237",
+    "iv_cape_surface49_238",
+    "iv_cape_surface49_239",
+    "iv_cape_surface49_240",
+    "iv_cape_surface49_241",
+    "iv_cape_surface49_242",
+    "iv_cape_surface49_243",
+    "iv_cape_surface49_244",
+    "iv_cape_surface49_245",
+    "iv_cape_surface49_246",
+    "iv_cape_surface49_247",
+    "iv_cape_surface49_248",
+    "iv_cape_surface49_249",
+    "iv_cape_surface49_250",
+    "iv_cape_surface49_251",
+    "iv_cape_surface49_252",
+    "iv_cape_surface49_253",
+    "iv_cape_surface49_254",
+    "iv_cape_surface49_255",
+    "iv_cape_surface49_256",
+    "iv_cape_surface49_257",
+    "iv_cape_surface49_258",
+    "iv_cape_surface49_259",
+    "iv_cape_surface49_260",
+    "iv_cape_surface49_261",
+    "iv_cape_surface49_262",
+    "iv_cape_surface49_263",
+    "iv_cape_surface49_264",
+    "iv_cape_surface49_265",
+    "iv_cape_surface49_266",
+    "iv_cape_surface49_267",
+    "iv_cape_surface49_268",
+    "iv_cape_surface49_269",
+    "iv_cape_surface49_270",
+    "iv_cape_surface49_271",
+    "iv_cape_surface49_272",
+    "iv_cape_surface49_273",
+    "iv_cape_surface49_274",
+    "iv_cape_surface49_275",
+    "iv_cape_surface49_276",
+    "iv_cape_surface49_277",
+    "iv_cape_surface49_278",
+    "iv_cape_surface49_279"
+  ],
+  "normal_rebuild": {
+    "Invoker_Cape": {
+      "faces": 1024,
+      "opposed_face_normals_before": 10,
+      "opposed_face_normals_after": 0,
+      "local_junction_corner_corrections": 7,
+      "authored_smooth_fans_recovered": true
+    },
+    "Invoker_Shoulder": {
+      "faces": 2326,
+      "opposed_face_normals_before": 9,
+      "opposed_face_normals_after": 0,
+      "local_junction_corner_corrections": 5,
+      "authored_smooth_fans_recovered": true
+    }
+  },
+  "native_game_tested": false
+}

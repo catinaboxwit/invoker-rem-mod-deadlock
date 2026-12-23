@@ -1,0 +1,3590 @@
+{
+  "shell_pairs": [
+    [
+      "iv_cape_surface49_000",
+      "iv_cape_surface49_003"
+    ],
+    [
+      "iv_cape_surface49_001",
+      "iv_cape_surface49_002"
+    ],
+    [
+      "iv_cape_surface49_004",
+      "iv_cape_surface49_005"
+    ],
+    [
+      "iv_cape_surface49_006",
+      "iv_cape_surface49_007"
+    ],
+    [
+      "iv_cape_surface49_008",
+      "iv_cape_surface49_009"
+    ],
+    [
+      "iv_cape_surface49_010",
+      "iv_cape_surface49_011"
+    ],
+    [
+      "iv_cape_surface49_012",
+      "iv_cape_surface49_013"
+    ],
+    [
+      "iv_cape_surface49_014",
+      "iv_cape_surface49_015"
+    ],
+    [
+      "iv_cape_surface49_016",
+      "iv_cape_surface49_017"
+    ],
+    [
+      "iv_cape_surface49_018",
+      "iv_cape_surface49_019"
+    ],
+    [
+      "iv_cape_surface49_020",
+      "iv_cape_surface49_021"
+    ],
+    [
+      "iv_cape_surface49_022",
+      "iv_cape_surface49_023"
+    ],
+    [
+      "iv_cape_surface49_024",
+      "iv_cape_surface49_025"
+    ],
+    [
+      "iv_cape_surface49_026",
+      "iv_cape_surface49_027"
+    ],
+    [
+      "iv_cape_surface49_056",
+      "iv_cape_surface49_057"
+    ],
+    [
+      "iv_cape_surface49_058",
+      "iv_cape_surface49_059"
+    ],
+    [
+      "iv_cape_surface49_060",
+      "iv_cape_surface49_061"
+    ],
+    [
+      "iv_cape_surface49_062",
+      "iv_cape_surface49_063"
+    ],
+    [
+      "iv_cape_surface49_072",
+      "iv_cape_surface49_073"
+    ],
+    [
+      "iv_cape_surface49_074",
+      "iv_cape_surface49_075"
+    ],
+    [
+      "iv_cape_surface49_076",
+      "iv_cape_surface49_077"
+    ],
+    [
+      "iv_cape_surface49_078",
+      "iv_cape_surface49_079"
+    ],
+    [
+      "iv_cape_surface49_088",
+      "iv_cape_surface49_229"
+    ],
+    [
+      "iv_cape_surface49_089",
+      "iv_cape_surface49_228"
+    ],
+    [
+      "iv_cape_surface49_090",
+      "iv_cape_surface49_221"
+    ],
+    [
+      "iv_cape_surface49_091",
+      "iv_cape_surface49_220"
+    ],
+    [
+      "iv_cape_surface49_092",
+      "iv_cape_surface49_231"
+    ],
+    [
+      "iv_cape_surface49_093",
+      "iv_cape_surface49_230"
+    ],
+    [
+      "iv_cape_surface49_094",
+      "iv_cape_surface49_227"
+    ],
+    [
+      "iv_cape_surface49_095",
+      "iv_cape_surface49_226"
+    ],
+    [
+      "iv_cape_surface49_096",
+      "iv_cape_surface49_224"
+    ],
+    [
+      "iv_cape_surface49_097",
+      "iv_cape_surface49_225"
+    ],
+    [
+      "iv_cape_surface49_098",
+      "iv_cape_surface49_223"
+    ],
+    [
+      "iv_cape_surface49_099",
+      "iv_cape_surface49_215"
+    ],
+    [
+      "iv_cape_surface49_100",
+      "iv_cape_surface49_222"
+    ],
+    [
+      "iv_cape_surface49_101",
+      "iv_cape_surface49_218"
+    ],
+    [
+      "iv_cape_surface49_102",
+      "iv_cape_surface49_214"
+    ],
+    [
+      "iv_cape_surface49_103",
+      "iv_cape_surface49_212"
+    ],
+    [
+      "iv_cape_surface49_104",
+      "iv_cape_surface49_219"
+    ],
+    [
+      "iv_cape_surface49_105",
+      "iv_cape_surface49_216"
+    ],
+    [
+      "iv_cape_surface49_106",
+      "iv_cape_surface49_217"
+    ],
+    [
+      "iv_cape_surface49_107",
+      "iv_cape_surface49_213"
+    ],
+    [
+      "iv_cape_surface49_108",
+      "iv_cape_surface49_209"
+    ],
+    [
+      "iv_cape_surface49_109",
+      "iv_cape_surface49_210"
+    ],
+    [
+      "iv_cape_surface49_110",
+      "iv_cape_surface49_202"
+    ],
+    [
+      "iv_cape_surface49_111",
+      "iv_cape_surface49_211"
+    ],
+    [
+      "iv_cape_surface49_112",
+      "iv_cape_surface49_208"
+    ],
+    [
+      "iv_cape_surface49_113",
+      "iv_cape_surface49_206"
+    ],
+    [
+      "iv_cape_surface49_114",
+      "iv_cape_surface49_205"
+    ],
+    [
+      "iv_cape_surface49_115",
+      "iv_cape_surface49_207"
+    ],
+    [
+      "iv_cape_surface49_116",
+      "iv_cape_surface49_203"
+    ],
+    [
+      "iv_cape_surface49_117",
+      "iv_cape_surface49_204"
+    ],
+    [
+      "iv_cape_surface49_118",
+      "iv_cape_surface49_199"
+    ],
+    [
+      "iv_cape_surface49_119",
+      "iv_cape_surface49_201"
+    ],
+    [
+      "iv_cape_surface49_120",
+      "iv_cape_surface49_198"
+    ],
+    [
+      "iv_cape_surface49_121",
+      "iv_cape_surface49_196"
+    ],
+    [
+      "iv_cape_surface49_122",
+      "iv_cape_surface49_200"
+    ],
+    [
+      "iv_cape_surface49_123",
+      "iv_cape_surface49_197"
+    ],
+    [
+      "iv_cape_surface49_124",
+      "iv_cape_surface49_194"
+    ],
+    [
+      "iv_cape_surface49_125",
+      "iv_cape_surface49_195"
+    ],
+    [
+      "iv_cape_surface49_126",
+      "iv_cape_surface49_188"
+    ],
+    [
+      "iv_cape_surface49_127",
+      "iv_cape_surface49_193"
+    ],
+    [
+      "iv_cape_surface49_128",
+      "iv_cape_surface49_192"
+    ],
+    [
+      "iv_cape_surface49_129",
+      "iv_cape_surface49_187"
+    ],
+    [
+      "iv_cape_surface49_130",
+      "iv_cape_surface49_185"
+    ],
+    [
+      "iv_cape_surface49_131",
+      "iv_cape_surface49_191"
+    ],
+    [
+      "iv_cape_surface49_132",
+      "iv_cape_surface49_189"
+    ],
+    [
+      "iv_cape_surface49_133",
+      "iv_cape_surface49_184"
+    ],
+    [
+      "iv_cape_surface49_134",
+      "iv_cape_surface49_186"
+    ],
+    [
+      "iv_cape_surface49_135",
+      "iv_cape_surface49_190"
+    ],
+    [
+      "iv_cape_surface49_028",
+      "iv_cape_surface49_029"
+    ],
+    [
+      "iv_cape_surface49_030",
+      "iv_cape_surface49_031"
+    ],
+    [
+      "iv_cape_surface49_032",
+      "iv_cape_surface49_033"
+    ],
+    [
+      "iv_cape_surface49_034",
+      "iv_cape_surface49_035"
+    ],
+    [
+      "iv_cape_surface49_036",
+      "iv_cape_surface49_037"
+    ],
+    [
+      "iv_cape_surface49_038",
+      "iv_cape_surface49_039"
+    ],
+    [
+      "iv_cape_surface49_040",
+      "iv_cape_surface49_041"
+    ],
+    [
+      "iv_cape_surface49_042",
+      "iv_cape_surface49_043"
+    ],
+    [
+      "iv_cape_surface49_044",
+      "iv_cape_surface49_045"
+    ],
+    [
+      "iv_cape_surface49_046",
+      "iv_cape_surface49_047"
+    ],
+    [
+      "iv_cape_surface49_048",
+      "iv_cape_surface49_049"
+    ],
+    [
+      "iv_cape_surface49_050",
+      "iv_cape_surface49_051"
+    ],
+    [
+      "iv_cape_surface49_052",
+      "iv_cape_surface49_053"
+    ],
+    [
+      "iv_cape_surface49_054",
+      "iv_cape_surface49_055"
+    ],
+    [
+      "iv_cape_surface49_064",
+      "iv_cape_surface49_065"
+    ],
+    [
+      "iv_cape_surface49_066",
+      "iv_cape_surface49_067"
+    ],
+    [
+      "iv_cape_surface49_068",
+      "iv_cape_surface49_069"
+    ],
+    [
+      "iv_cape_surface49_070",
+      "iv_cape_surface49_071"
+    ],
+    [
+      "iv_cape_surface49_080",
+      "iv_cape_surface49_083"
+    ],
+    [
+      "iv_cape_surface49_081",
+      "iv_cape_surface49_082"
+    ],
+    [
+      "iv_cape_surface49_084",
+      "iv_cape_surface49_085"
+    ],
+    [
+      "iv_cape_surface49_086",
+      "iv_cape_surface49_087"
+    ],
+    [
+      "iv_cape_surface49_136",
+      "iv_cape_surface49_277"
+    ],
+    [
+      "iv_cape_surface49_137",
+      "iv_cape_surface49_276"
+    ],
+    [
+      "iv_cape_surface49_138",
+      "iv_cape_surface49_269"
+    ],
+    [
+      "iv_cape_surface49_139",
+      "iv_cape_surface49_278"
+    ],
+    [
+      "iv_cape_surface49_140",
+      "iv_cape_surface49_279"
+    ],
+    [
+      "iv_cape_surface49_141",
+      "iv_cape_surface49_275"
+    ],
+    [
+      "iv_cape_surface49_142",
+      "iv_cape_surface49_274"
+    ],
+    [
+      "iv_cape_surface49_143",
+      "iv_cape_surface49_272"
+    ],
+    [
+      "iv_cape_surface49_144",
+      "iv_cape_surface49_273"
+    ],
+    [
+      "iv_cape_surface49_145",
+      "iv_cape_surface49_271"
+    ],
+    [
+      "iv_cape_surface49_146",
+      "iv_cape_surface49_263"
+    ],
+    [
+      "iv_cape_surface49_147",
+      "iv_cape_surface49_270"
+    ],
+    [
+      "iv_cape_surface49_148",
+      "iv_cape_surface49_268"
+    ],
+    [
+      "iv_cape_surface49_149",
+      "iv_cape_surface49_266"
+    ],
+    [
+      "iv_cape_surface49_150",
+      "iv_cape_surface49_267"
+    ],
+    [
+      "iv_cape_surface49_151",
+      "iv_cape_surface49_265"
+    ],
+    [
+      "iv_cape_surface49_152",
+      "iv_cape_surface49_264"
+    ],
+    [
+      "iv_cape_surface49_153",
+      "iv_cape_surface49_262"
+    ],
+    [
+      "iv_cape_surface49_154",
+      "iv_cape_surface49_260"
+    ],
+    [
+      "iv_cape_surface49_155",
+      "iv_cape_surface49_261"
+    ],
+    [
+      "iv_cape_surface49_156",
+      "iv_cape_surface49_259"
+    ],
+    [
+      "iv_cape_surface49_157",
+      "iv_cape_surface49_256"
+    ],
+    [
+      "iv_cape_surface49_158",
+      "iv_cape_surface49_257"
+    ],
+    [
+      "iv_cape_surface49_159",
+      "iv_cape_surface49_255"
+    ],
+    [
+      "iv_cape_surface49_160",
+      "iv_cape_surface49_252"
+    ],
+    [
+      "iv_cape_surface49_161",
+      "iv_cape_surface49_258"
+    ],
+    [
+      "iv_cape_surface49_162",
+      "iv_cape_surface49_253"
+    ],
+    [
+      "iv_cape_surface49_163",
+      "iv_cape_surface49_250"
+    ],
+    [
+      "iv_cape_surface49_164",
+      "iv_cape_surface49_251"
+    ],
+    [
+      "iv_cape_surface49_165",
+      "iv_cape_surface49_254"
+    ],
+    [
+      "iv_cape_surface49_166",
+      "iv_cape_surface49_247"
+    ],
+    [
+      "iv_cape_surface49_167",
+      "iv_cape_surface49_249"
+    ],
+    [
+      "iv_cape_surface49_168",
+      "iv_cape_surface49_248"
+    ],
+    [
+      "iv_cape_surface49_169",
+      "iv_cape_surface49_246"
+    ],
+    [
+      "iv_cape_surface49_170",
+      "iv_cape_surface49_244"
+    ],
+    [
+      "iv_cape_surface49_171",
+      "iv_cape_surface49_245"
+    ],
+    [
+      "iv_cape_surface49_172",
+      "iv_cape_surface49_242"
+    ],
+    [
+      "iv_cape_surface49_173",
+      "iv_cape_surface49_243"
+    ],
+    [
+      "iv_cape_surface49_174",
+      "iv_cape_surface49_236"
+    ],
+    [
+      "iv_cape_surface49_175",
+      "iv_cape_surface49_241"
+    ],
+    [
+      "iv_cape_surface49_176",
+      "iv_cape_surface49_240"
+    ],
+    [
+      "iv_cape_surface49_177",
+      "iv_cape_surface49_235"
+    ],
+    [
+      "iv_cape_surface49_178",
+      "iv_cape_surface49_233"
+    ],
+    [
+      "iv_cape_surface49_179",
+      "iv_cape_surface49_237"
+    ],
+    [
+      "iv_cape_surface49_180",
+      "iv_cape_surface49_239"
+    ],
+    [
+      "iv_cape_surface49_181",
+      "iv_cape_surface49_232"
+    ],
+    [
+      "iv_cape_surface49_182",
+      "iv_cape_surface49_234"
+    ],
+    [
+      "iv_cape_surface49_183",
+      "iv_cape_surface49_238"
+    ]
+  ],
+  "master_map": {
+    "iv_cape_surface49_000": "iv_cape_surface49_000",
+    "iv_cape_surface49_003": "iv_cape_surface49_000",
+    "iv_cape_surface49_001": "iv_cape_surface49_001",
+    "iv_cape_surface49_002": "iv_cape_surface49_001",
+    "iv_cape_surface49_004": "iv_cape_surface49_004",
+    "iv_cape_surface49_005": "iv_cape_surface49_004",
+    "iv_cape_surface49_006": "iv_cape_surface49_006",
+    "iv_cape_surface49_007": "iv_cape_surface49_006",
+    "iv_cape_surface49_008": "iv_cape_surface49_008",
+    "iv_cape_surface49_009": "iv_cape_surface49_008",
+    "iv_cape_surface49_010": "iv_cape_surface49_010",
+    "iv_cape_surface49_011": "iv_cape_surface49_010",
+    "iv_cape_surface49_012": "iv_cape_surface49_012",
+    "iv_cape_surface49_013": "iv_cape_surface49_012",
+    "iv_cape_surface49_014": "iv_cape_surface49_014",
+    "iv_cape_surface49_015": "iv_cape_surface49_014",
+    "iv_cape_surface49_016": "iv_cape_surface49_016",
+    "iv_cape_surface49_017": "iv_cape_surface49_016",
+    "iv_cape_surface49_018": "iv_cape_surface49_018",
+    "iv_cape_surface49_019": "iv_cape_surface49_018",
+    "iv_cape_surface49_020": "iv_cape_surface49_020",
+    "iv_cape_surface49_021": "iv_cape_surface49_020",
+    "iv_cape_surface49_022": "iv_cape_surface49_022",
+    "iv_cape_surface49_023": "iv_cape_surface49_022",
+    "iv_cape_surface49_024": "iv_cape_surface49_024",
+    "iv_cape_surface49_025": "iv_cape_surface49_024",
+    "iv_cape_surface49_026": "iv_cape_surface49_026",
+    "iv_cape_surface49_027": "iv_cape_surface49_026",
+    "iv_cape_surface49_056": "iv_cape_surface49_056",
+    "iv_cape_surface49_057": "iv_cape_surface49_056",
+    "iv_cape_surface49_058": "iv_cape_surface49_058",
+    "iv_cape_surface49_059": "iv_cape_surface49_058",
+    "iv_cape_surface49_060": "iv_cape_surface49_060",
+    "iv_cape_surface49_061": "iv_cape_surface49_060",
+    "iv_cape_surface49_062": "iv_cape_surface49_062",
+    "iv_cape_surface49_063": "iv_cape_surface49_062",
+    "iv_cape_surface49_072": "iv_cape_surface49_072",
+    "iv_cape_surface49_073": "iv_cape_surface49_072",
+    "iv_cape_surface49_074": "iv_cape_surface49_074",
+    "iv_cape_surface49_075": "iv_cape_surface49_074",
+    "iv_cape_surface49_076": "iv_cape_surface49_076",
+    "iv_cape_surface49_077": "iv_cape_surface49_076",
+    "iv_cape_surface49_078": "iv_cape_surface49_078",
+    "iv_cape_surface49_079": "iv_cape_surface49_078",
+    "iv_cape_surface49_088": "iv_cape_surface49_088",
+    "iv_cape_surface49_229": "iv_cape_surface49_088",
+    "iv_cape_surface49_089": "iv_cape_surface49_089",
+    "iv_cape_surface49_228": "iv_cape_surface49_089",
+    "iv_cape_surface49_090": "iv_cape_surface49_090",
+    "iv_cape_surface49_221": "iv_cape_surface49_090",
+    "iv_cape_surface49_091": "iv_cape_surface49_091",
+    "iv_cape_surface49_220": "iv_cape_surface49_091",
+    "iv_cape_surface49_092": "iv_cape_surface49_092",
+    "iv_cape_surface49_231": "iv_cape_surface49_092",
+    "iv_cape_surface49_093": "iv_cape_surface49_093",
+    "iv_cape_surface49_230": "iv_cape_surface49_093",
+    "iv_cape_surface49_094": "iv_cape_surface49_094",
+    "iv_cape_surface49_227": "iv_cape_surface49_094",
+    "iv_cape_surface49_095": "iv_cape_surface49_095",
+    "iv_cape_surface49_226": "iv_cape_surface49_095",
+    "iv_cape_surface49_096": "iv_cape_surface49_096",
+    "iv_cape_surface49_224": "iv_cape_surface49_096",
+    "iv_cape_surface49_097": "iv_cape_surface49_097",
+    "iv_cape_surface49_225": "iv_cape_surface49_097",
+    "iv_cape_surface49_098": "iv_cape_surface49_098",
+    "iv_cape_surface49_223": "iv_cape_surface49_098",
+    "iv_cape_surface49_099": "iv_cape_surface49_099",
+    "iv_cape_surface49_215": "iv_cape_surface49_099",
+    "iv_cape_surface49_100": "iv_cape_surface49_100",
+    "iv_cape_surface49_222": "iv_cape_surface49_100",
+    "iv_cape_surface49_101": "iv_cape_surface49_101",
+    "iv_cape_surface49_218": "iv_cape_surface49_101",
+    "iv_cape_surface49_102": "iv_cape_surface49_102",
+    "iv_cape_surface49_214": "iv_cape_surface49_102",
+    "iv_cape_surface49_103": "iv_cape_surface49_103",
+    "iv_cape_surface49_212": "iv_cape_surface49_103",
+    "iv_cape_surface49_104": "iv_cape_surface49_104",
+    "iv_cape_surface49_219": "iv_cape_surface49_104",
+    "iv_cape_surface49_105": "iv_cape_surface49_105",
+    "iv_cape_surface49_216": "iv_cape_surface49_105",
+    "iv_cape_surface49_106": "iv_cape_surface49_106",
+    "iv_cape_surface49_217": "iv_cape_surface49_106",
+    "iv_cape_surface49_107": "iv_cape_surface49_107",
+    "iv_cape_surface49_213": "iv_cape_surface49_107",
+    "iv_cape_surface49_108": "iv_cape_surface49_108",
+    "iv_cape_surface49_209": "iv_cape_surface49_108",
+    "iv_cape_surface49_109": "iv_cape_surface49_109",
+    "iv_cape_surface49_210": "iv_cape_surface49_109",
+    "iv_cape_surface49_110": "iv_cape_surface49_110",
+    "iv_cape_surface49_202": "iv_cape_surface49_110",
+    "iv_cape_surface49_111": "iv_cape_surface49_111",
+    "iv_cape_surface49_211": "iv_cape_surface49_111",
+    "iv_cape_surface49_112": "iv_cape_surface49_112",
+    "iv_cape_surface49_208": "iv_cape_surface49_112",
+    "iv_cape_surface49_113": "iv_cape_surface49_113",
+    "iv_cape_surface49_206": "iv_cape_surface49_113",
+    "iv_cape_surface49_114": "iv_cape_surface49_114",
+    "iv_cape_surface49_205": "iv_cape_surface49_114",
+    "iv_cape_surface49_115": "iv_cape_surface49_115",
+    "iv_cape_surface49_207": "iv_cape_surface49_115",
+    "iv_cape_surface49_116": "iv_cape_surface49_116",
+    "iv_cape_surface49_203": "iv_cape_surface49_116",
+    "iv_cape_surface49_117": "iv_cape_surface49_117",
+    "iv_cape_surface49_204": "iv_cape_surface49_117",
+    "iv_cape_surface49_118": "iv_cape_surface49_118",
+    "iv_cape_surface49_199": "iv_cape_surface49_118",
+    "iv_cape_surface49_119": "iv_cape_surface49_119",
+    "iv_cape_surface49_201": "iv_cape_surface49_119",
+    "iv_cape_surface49_120": "iv_cape_surface49_120",
+    "iv_cape_surface49_198": "iv_cape_surface49_120",
+    "iv_cape_surface49_121": "iv_cape_surface49_121",
+    "iv_cape_surface49_196": "iv_cape_surface49_121",
+    "iv_cape_surface49_122": "iv_cape_surface49_122",
+    "iv_cape_surface49_200": "iv_cape_surface49_122",
+    "iv_cape_surface49_123": "iv_cape_surface49_123",
+    "iv_cape_surface49_197": "iv_cape_surface49_123",
+    "iv_cape_surface49_124": "iv_cape_surface49_124",
+    "iv_cape_surface49_194": "iv_cape_surface49_124",
+    "iv_cape_surface49_125": "iv_cape_surface49_125",
+    "iv_cape_surface49_195": "iv_cape_surface49_125",
+    "iv_cape_surface49_126": "iv_cape_surface49_126",
+    "iv_cape_surface49_188": "iv_cape_surface49_126",
+    "iv_cape_surface49_127": "iv_cape_surface49_127",
+    "iv_cape_surface49_193": "iv_cape_surface49_127",
+    "iv_cape_surface49_128": "iv_cape_surface49_128",
+    "iv_cape_surface49_192": "iv_cape_surface49_128",
+    "iv_cape_surface49_129": "iv_cape_surface49_129",
+    "iv_cape_surface49_187": "iv_cape_surface49_129",
+    "iv_cape_surface49_130": "iv_cape_surface49_130",
+    "iv_cape_surface49_185": "iv_cape_surface49_130",
+    "iv_cape_surface49_131": "iv_cape_surface49_131",
+    "iv_cape_surface49_191": "iv_cape_surface49_131",
+    "iv_cape_surface49_132": "iv_cape_surface49_132",
+    "iv_cape_surface49_189": "iv_cape_surface49_132",
+    "iv_cape_surface49_133": "iv_cape_surface49_133",
+    "iv_cape_surface49_184": "iv_cape_surface49_133",
+    "iv_cape_surface49_134": "iv_cape_surface49_134",
+    "iv_cape_surface49_186": "iv_cape_surface49_134",
+    "iv_cape_surface49_135": "iv_cape_surface49_135",
+    "iv_cape_surface49_190": "iv_cape_surface49_135",
+    "iv_cape_surface49_028": "iv_cape_surface49_028",
+    "iv_cape_surface49_029": "iv_cape_surface49_028",
+    "iv_cape_surface49_030": "iv_cape_surface49_030",
+    "iv_cape_surface49_031": "iv_cape_surface49_030",
+    "iv_cape_surface49_032": "iv_cape_surface49_032",
+    "iv_cape_surface49_033": "iv_cape_surface49_032",
+    "iv_cape_surface49_034": "iv_cape_surface49_034",
+    "iv_cape_surface49_035": "iv_cape_surface49_034",
+    "iv_cape_surface49_036": "iv_cape_surface49_036",
+    "iv_cape_surface49_037": "iv_cape_surface49_036",
+    "iv_cape_surface49_038": "iv_cape_surface49_038",
+    "iv_cape_surface49_039": "iv_cape_surface49_038",
+    "iv_cape_surface49_040": "iv_cape_surface49_040",
+    "iv_cape_surface49_041": "iv_cape_surface49_040",
+    "iv_cape_surface49_042": "iv_cape_surface49_042",
+    "iv_cape_surface49_043": "iv_cape_surface49_042",
+    "iv_cape_surface49_044": "iv_cape_surface49_044",
+    "iv_cape_surface49_045": "iv_cape_surface49_044",
+    "iv_cape_surface49_046": "iv_cape_surface49_046",
+    "iv_cape_surface49_047": "iv_cape_surface49_046",
+    "iv_cape_surface49_048": "iv_cape_surface49_048",
+    "iv_cape_surface49_049": "iv_cape_surface49_048",
+    "iv_cape_surface49_050": "iv_cape_surface49_050",
+    "iv_cape_surface49_051": "iv_cape_surface49_050",
+    "iv_cape_surface49_052": "iv_cape_surface49_052",
+    "iv_cape_surface49_053": "iv_cape_surface49_052",
+    "iv_cape_surface49_054": "iv_cape_surface49_054",
+    "iv_cape_surface49_055": "iv_cape_surface49_054",
+    "iv_cape_surface49_064": "iv_cape_surface49_064",
+    "iv_cape_surface49_065": "iv_cape_surface49_064",
+    "iv_cape_surface49_066": "iv_cape_surface49_066",
+    "iv_cape_surface49_067": "iv_cape_surface49_066",
+    "iv_cape_surface49_068": "iv_cape_surface49_068",
+    "iv_cape_surface49_069": "iv_cape_surface49_068",
+    "iv_cape_surface49_070": "iv_cape_surface49_070",
+    "iv_cape_surface49_071": "iv_cape_surface49_070",
+    "iv_cape_surface49_080": "iv_cape_surface49_080",
+    "iv_cape_surface49_083": "iv_cape_surface49_080",
+    "iv_cape_surface49_081": "iv_cape_surface49_081",
+    "iv_cape_surface49_082": "iv_cape_surface49_081",
+    "iv_cape_surface49_084": "iv_cape_surface49_084",
+    "iv_cape_surface49_085": "iv_cape_surface49_084",
+    "iv_cape_surface49_086": "iv_cape_surface49_086",
+    "iv_cape_surface49_087": "iv_cape_surface49_086",
+    "iv_cape_surface49_136": "iv_cape_surface49_136",
+    "iv_cape_surface49_277": "iv_cape_surface49_136",
+    "iv_cape_surface49_137": "iv_cape_surface49_137",
+    "iv_cape_surface49_276": "iv_cape_surface49_137",
+    "iv_cape_surface49_138": "iv_cape_surface49_138",
+    "iv_cape_surface49_269": "iv_cape_surface49_138",
+    "iv_cape_surface49_139": "iv_cape_surface49_139",
+    "iv_cape_surface49_278": "iv_cape_surface49_139",
+    "iv_cape_surface49_140": "iv_cape_surface49_140",
+    "iv_cape_surface49_279": "iv_cape_surface49_140",
+    "iv_cape_surface49_141": "iv_cape_surface49_141",
+    "iv_cape_surface49_275": "iv_cape_surface49_141",
+    "iv_cape_surface49_142": "iv_cape_surface49_142",
+    "iv_cape_surface49_274": "iv_cape_surface49_142",
+    "iv_cape_surface49_143": "iv_cape_surface49_143",
+    "iv_cape_surface49_272": "iv_cape_surface49_143",
+    "iv_cape_surface49_144": "iv_cape_surface49_144",
+    "iv_cape_surface49_273": "iv_cape_surface49_144",
+    "iv_cape_surface49_145": "iv_cape_surface49_145",
+    "iv_cape_surface49_271": "iv_cape_surface49_145",
+    "iv_cape_surface49_146": "iv_cape_surface49_146",
+    "iv_cape_surface49_263": "iv_cape_surface49_146",
+    "iv_cape_surface49_147": "iv_cape_surface49_147",
+    "iv_cape_surface49_270": "iv_cape_surface49_147",
+    "iv_cape_surface49_148": "iv_cape_surface49_148",
+    "iv_cape_surface49_268": "iv_cape_surface49_148",
+    "iv_cape_surface49_149": "iv_cape_surface49_149",
+    "iv_cape_surface49_266": "iv_cape_surface49_149",
+    "iv_cape_surface49_150": "iv_cape_surface49_150",
+    "iv_cape_surface49_267": "iv_cape_surface49_150",
+    "iv_cape_surface49_151": "iv_cape_surface49_151",
+    "iv_cape_surface49_265": "iv_cape_surface49_151",
+    "iv_cape_surface49_152": "iv_cape_surface49_152",
+    "iv_cape_surface49_264": "iv_cape_surface49_152",
+    "iv_cape_surface49_153": "iv_cape_surface49_153",
+    "iv_cape_surface49_262": "iv_cape_surface49_153",
+    "iv_cape_surface49_154": "iv_cape_surface49_154",
+    "iv_cape_surface49_260": "iv_cape_surface49_154",
+    "iv_cape_surface49_155": "iv_cape_surface49_155",
+    "iv_cape_surface49_261": "iv_cape_surface49_155",
+    "iv_cape_surface49_156": "iv_cape_surface49_156",
+    "iv_cape_surface49_259": "iv_cape_surface49_156",
+    "iv_cape_surface49_157": "iv_cape_surface49_157",
+    "iv_cape_surface49_256": "iv_cape_surface49_157",
+    "iv_cape_surface49_158": "iv_cape_surface49_158",
+    "iv_cape_surface49_257": "iv_cape_surface49_158",
+    "iv_cape_surface49_159": "iv_cape_surface49_159",
+    "iv_cape_surface49_255": "iv_cape_surface49_159",
+    "iv_cape_surface49_160": "iv_cape_surface49_160",
+    "iv_cape_surface49_252": "iv_cape_surface49_160",
+    "iv_cape_surface49_161": "iv_cape_surface49_161",
+    "iv_cape_surface49_258": "iv_cape_surface49_161",
+    "iv_cape_surface49_162": "iv_cape_surface49_162",
+    "iv_cape_surface49_253": "iv_cape_surface49_162",
+    "iv_cape_surface49_163": "iv_cape_surface49_163",
+    "iv_cape_surface49_250": "iv_cape_surface49_163",
+    "iv_cape_surface49_164": "iv_cape_surface49_164",
+    "iv_cape_surface49_251": "iv_cape_surface49_164",
+    "iv_cape_surface49_165": "iv_cape_surface49_165",
+    "iv_cape_surface49_254": "iv_cape_surface49_165",
+    "iv_cape_surface49_166": "iv_cape_surface49_166",
+    "iv_cape_surface49_247": "iv_cape_surface49_166",
+    "iv_cape_surface49_167": "iv_cape_surface49_167",
+    "iv_cape_surface49_249": "iv_cape_surface49_167",
+    "iv_cape_surface49_168": "iv_cape_surface49_168",
+    "iv_cape_surface49_248": "iv_cape_surface49_168",
+    "iv_cape_surface49_169": "iv_cape_surface49_169",
+    "iv_cape_surface49_246": "iv_cape_surface49_169",
+    "iv_cape_surface49_170": "iv_cape_surface49_170",
+    "iv_cape_surface49_244": "iv_cape_surface49_170",
+    "iv_cape_surface49_171": "iv_cape_surface49_171",
+    "iv_cape_surface49_245": "iv_cape_surface49_171",
+    "iv_cape_surface49_172": "iv_cape_surface49_172",
+    "iv_cape_surface49_242": "iv_cape_surface49_172",
+    "iv_cape_surface49_173": "iv_cape_surface49_173",
+    "iv_cape_surface49_243": "iv_cape_surface49_173",
+    "iv_cape_surface49_174": "iv_cape_surface49_174",
+    "iv_cape_surface49_236": "iv_cape_surface49_174",
+    "iv_cape_surface49_175": "iv_cape_surface49_175",
+    "iv_cape_surface49_241": "iv_cape_surface49_175",
+    "iv_cape_surface49_176": "iv_cape_surface49_176",
+    "iv_cape_surface49_240": "iv_cape_surface49_176",
+    "iv_cape_surface49_177": "iv_cape_surface49_177",
+    "iv_cape_surface49_235": "iv_cape_surface49_177",
+    "iv_cape_surface49_178": "iv_cape_surface49_178",
+    "iv_cape_surface49_233": "iv_cape_surface49_178",
+    "iv_cape_surface49_179": "iv_cape_surface49_179",
+    "iv_cape_surface49_237": "iv_cape_surface49_179",
+    "iv_cape_surface49_180": "iv_cape_surface49_180",
+    "iv_cape_surface49_239": "iv_cape_surface49_180",
+    "iv_cape_surface49_181": "iv_cape_surface49_181",
+    "iv_cape_surface49_232": "iv_cape_surface49_181",
+    "iv_cape_surface49_182": "iv_cape_surface49_182",
+    "iv_cape_surface49_234": "iv_cape_surface49_182",
+    "iv_cape_surface49_183": "iv_cape_surface49_183",
+    "iv_cape_surface49_238": "iv_cape_surface49_183"
+  },
+  "ribbon_bindings": {
+    "0": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4941976059057618,
+        0.4941976059057618,
+        0.011604788188476434,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4864498451338295,
+        0.4864498451338295,
+        0.02710030973234101,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "2": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.472384105539027,
+        0.472384105539027,
+        0.05523178892194602,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "3": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4681739543219959,
+        0.4681739543219959,
+        0.06365209135600824,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "4": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4638068114647492,
+        0.4638068114647492,
+        0.07238637707050155,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "5": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4682683425533417,
+        0.4682683425533417,
+        0.06346331489331658,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "6": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4519741482044826,
+        0.4519741482044826,
+        0.09605170359103476,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "7": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45702449622396696,
+        0.45702449622396696,
+        0.08595100755206608,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "8": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45211300476844335,
+        0.45211300476844335,
+        0.0957739904631133,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "9": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45572510770496344,
+        0.45572510770496344,
+        0.08854978459007312,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "10": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.36669759701469995,
+        0.36669759701469995,
+        0.2666048059706001,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "11": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3591669787863032,
+        0.3591669787863032,
+        0.28166604242739357,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "12": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38585339630762877,
+        0.38585339630762877,
+        0.22829320738474246,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "13": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38415808898905385,
+        0.38415808898905385,
+        0.2316838220218923,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "14": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3572687005514312,
+        0.3572687005514312,
+        0.28546259889713765,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "15": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3648280071340868,
+        0.3648280071340868,
+        0.2703439857318264,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "16": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3334900740348921,
+        0.3334900740348921,
+        0.33301985193021577,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "17": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.34135771998451664,
+        0.34135771998451664,
+        0.3172845600309667,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "18": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3412247722219234,
+        0.3293876138890383,
+        0.3293876138890383,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "19": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3390588982075945,
+        0.33047055089620275,
+        0.33047055089620275,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "957": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.5063552882293014,
+        0.24682235588534931,
+        0.24682235588534931,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "958": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7826446294053389,
+        0.10867768529733057,
+        0.10867768529733057,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "959": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7635748220150381,
+        0.11821258899248094,
+        0.11821258899248094,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "960": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7455853080411026,
+        0.1272073459794487,
+        0.1272073459794487,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "961": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45934023193513673,
+        0.27032988403243163,
+        0.27032988403243163,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "962": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9533312846632196,
+        0.023334357668390177,
+        0.023334357668390177,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "963": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.47470757237812056,
+        0.2626462138109397,
+        0.2626462138109397,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "964": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38415808898905385,
+        0.38415808898905385,
+        0.2316838220218923,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "965": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38585339630762877,
+        0.38585339630762877,
+        0.22829320738474246,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "966": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3591669787863032,
+        0.3591669787863032,
+        0.28166604242739357,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "967": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3572687005514312,
+        0.3572687005514312,
+        0.28546259889713765,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "968": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3334900740348921,
+        0.3334900740348921,
+        0.33301985193021577,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "969": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.5487379254320165,
+        0.22563103728399175,
+        0.22563103728399175,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "970": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3412247722219234,
+        0.3293876138890383,
+        0.3293876138890383,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "971": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3390588982075945,
+        0.33047055089620275,
+        0.33047055089620275,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "972": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.5481598024399182,
+        0.22592009878004088,
+        0.22592009878004088,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "973": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.807147232604058,
+        0.09642638369797103,
+        0.09642638369797103,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "974": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.8009077927574882,
+        0.09954610362125588,
+        0.09954610362125588,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "975": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9766205619138599,
+        0.011689719043070024,
+        0.011689719043070024,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "976": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9732898826722205,
+        0.01335505866388975,
+        0.01335505866388975,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "977": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9695787056257319,
+        0.015210647187134076,
+        0.015210647187134076,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "978": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.963114698386783,
+        0.0184426508066085,
+        0.0184426508066085,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "979": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8414817633995644
+    },
+    "980": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8126794815063475
+    },
+    "981": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.43434203514686015
+    },
+    "982": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.7991345420250526
+    },
+    "983": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4034312057495117
+    },
+    "984": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.049858198899489246
+    },
+    "985": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.7775168991088868
+    },
+    "986": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8031064224243164
+    },
+    "987": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4044183995173529
+    },
+    "988": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.3815784102219798
+    },
+    "989": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4000663992074822
+    },
+    "990": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.030518666780912425
+    },
+    "991": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "992": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "993": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.03612618079552257
+    },
+    "994": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.05812133495624295
+    },
+    "995": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0486731191781852
+    },
+    "996": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "997": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "998": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1056": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.43718773162687014,
+        0.43718773162687014,
+        0.12562453674625973,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1057": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4681739543219959,
+        0.4681739543219959,
+        0.06365209135600824,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1058": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4864498451338295,
+        0.4864498451338295,
+        0.02710030973234101,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1059": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4941976059057618,
+        0.4941976059057618,
+        0.011604788188476434,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1060": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.44826583783827406,
+        0.44826583783827406,
+        0.10346832432345188,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1061": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38973315911193573,
+        0.38973315911193573,
+        0.22053368177612853,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1062": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.418548265586695,
+        0.418548265586695,
+        0.16290346882661,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1063": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4638068114647492,
+        0.4638068114647492,
+        0.07238637707050155,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1064": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.373090862138683,
+        0.373090862138683,
+        0.25381827572263405,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1065": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.42915460728480337,
+        0.2854226963575983,
+        0.2854226963575983,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1066": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4519741482044826,
+        0.4519741482044826,
+        0.09605170359103476,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1067": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4119307447864652,
+        0.4119307447864652,
+        0.17613851042706963,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1068": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45211300476844335,
+        0.45211300476844335,
+        0.0957739904631133,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1069": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45572510770496344,
+        0.45572510770496344,
+        0.08854978459007312,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1070": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.41736980037369337,
+        0.41736980037369337,
+        0.16526039925261327,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1071": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.47475730821554096,
+        0.2626213458922295,
+        0.2626213458922295,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1072": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.35579904735587037,
+        0.35579904735587037,
+        0.28840190528825926,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1073": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7187865275447367,
+        0.14060673622763167,
+        0.14060673622763167,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1074": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3499787906963008,
+        0.3499787906963008,
+        0.30004241860739844,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1075": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3570296123913249,
+        0.3570296123913249,
+        0.2859407752173502,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1076": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.5030152963724249,
+        0.24849235181378754,
+        0.24849235181378754,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1077": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.48920068793135096,
+        0.2553996560343245,
+        0.2553996560343245,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1078": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4968679885674576,
+        0.2515660057162712,
+        0.2515660057162712,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1079": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7353999683567158,
+        0.13230001582164208,
+        0.13230001582164208,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1080": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7413794039502806,
+        0.12931029802485974,
+        0.12931029802485974,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1081": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9505396737614809,
+        0.024730163119259557,
+        0.024730163119259557,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1082": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7479837553261368,
+        0.12600812233693157,
+        0.12600812233693157,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1083": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.753508640825877,
+        0.1232456795870615,
+        0.1232456795870615,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1084": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9427454605580193,
+        0.028627269720990316,
+        0.028627269720990316,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1085": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9560943056031994,
+        0.021952847198400304,
+        0.021952847198400304,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1086": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8667295514620267
+    },
+    "1087": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8740859897320088
+    },
+    "1088": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9525558433508192,
+        0.023722078324590362,
+        0.023722078324590362,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1089": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9529112200776919,
+        0.023544389961154034,
+        0.023544389961154034,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1090": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8973336762648365
+    },
+    "1091": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8760518059363731
+    },
+    "1092": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8746595235971304
+    },
+    "1093": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.47817284217247596
+    },
+    "1094": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4613816041212812
+    },
+    "1095": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.08003934713510369
+    },
+    "1096": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.45701879648061866
+    },
+    "1097": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4557058921227093
+    },
+    "1098": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.46552751981295054
+    },
+    "1099": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.059997711181640594
+    },
+    "1100": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.055267081627479
+    },
+    "1101": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1102": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1103": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1104": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.06863463181715745
+    },
+    "1105": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1106": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.06151744549091065
+    },
+    "1107": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1569": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.44826583783827406,
+        0.44826583783827406,
+        0.10346832432345188,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1570": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4941976059057618,
+        0.4941976059057618,
+        0.011604788188476434,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1571": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.472384105539027,
+        0.472384105539027,
+        0.05523178892194602,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1572": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4248072886780376,
+        0.4248072886780376,
+        0.15038542264392485,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1573": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.4682683425533417,
+        0.4682683425533417,
+        0.06346331489331658,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1574": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38973315911193573,
+        0.38973315911193573,
+        0.22053368177612853,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1575": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45702449622396696,
+        0.45702449622396696,
+        0.08595100755206608,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1576": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.41736980037369337,
+        0.41736980037369337,
+        0.16526039925261327,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1577": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45572510770496344,
+        0.45572510770496344,
+        0.08854978459007312,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1578": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.36337992797066065,
+        0.36337992797066065,
+        0.2732401440586787,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1579": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.42915460728480337,
+        0.2854226963575983,
+        0.2854226963575983,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1580": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3570296123913249,
+        0.3570296123913249,
+        0.2859407752173502,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1581": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.48019535396652013,
+        0.25990232301673993,
+        0.25990232301673993,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1582": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7187865275447367,
+        0.14060673622763167,
+        0.14060673622763167,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1583": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.48920068793135096,
+        0.2553996560343245,
+        0.2553996560343245,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1584": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7331576857444316,
+        0.13342115712778418,
+        0.13342115712778418,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1585": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7353999683567158,
+        0.13230001582164208,
+        0.13230001582164208,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1586": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9505396737614809,
+        0.024730163119259557,
+        0.024730163119259557,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1587": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9427454605580193,
+        0.028627269720990316,
+        0.028627269720990316,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1588": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9446584717351036,
+        0.0276707641324482,
+        0.0276707641324482,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1589": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8740859897320088
+    },
+    "1590": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8973336762648365
+    },
+    "1591": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8970217543381914
+    },
+    "1592": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4557058921227093
+    },
+    "1593": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.47817284217247596
+    },
+    "1594": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.48649858621450615
+    },
+    "1595": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.055267081627479
+    },
+    "1596": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.08003934713510369
+    },
+    "1597": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.09036780137282169
+    },
+    "1598": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1599": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1600": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1791": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.48967806193756014,
+        0.25516096903121993,
+        0.25516096903121993,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1792": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.45934023193513673,
+        0.27032988403243163,
+        0.27032988403243163,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1793": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7455853080411026,
+        0.1272073459794487,
+        0.1272073459794487,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1794": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.36669759701469995,
+        0.36669759701469995,
+        0.2666048059706001,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1795": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.38415808898905385,
+        0.38415808898905385,
+        0.2316838220218923,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1796": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3648280071340868,
+        0.3648280071340868,
+        0.2703439857318264,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1797": {
+      "bones": [
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "spine_3",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.34135771998451664,
+        0.34135771998451664,
+        0.3172845600309667,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1798": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.5481598024399182,
+        0.22592009878004088,
+        0.22592009878004088,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1799": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.3390588982075945,
+        0.33047055089620275,
+        0.33047055089620275,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1800": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.7684619128157204,
+        0.11576904359213977,
+        0.11576904359213977,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1801": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9533312846632196,
+        0.023334357668390177,
+        0.023334357668390177,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1802": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.8009077927574882,
+        0.09954610362125588,
+        0.09954610362125588,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1803": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9630509246469605,
+        0.018474537676519766,
+        0.018474537676519766,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1804": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8414817633995644
+    },
+    "1805": {
+      "bones": [
+        "spine_3",
+        "iv_cape_surface49_099",
+        "iv_cape_surface49_146",
+        "Rem_Rig"
+      ],
+      "weights": [
+        0.9732898826722205,
+        0.01335505866388975,
+        0.01335505866388975,
+        0.0
+      ],
+      "blend": 1.0
+    },
+    "1806": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8201044904268702
+    },
+    "1807": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.43434203514686015
+    },
+    "1808": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.8031064224243164
+    },
+    "1809": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4253890932523289
+    },
+    "1810": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.4000663992074822
+    },
+    "1811": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.049858198899489246
+    },
+    "1812": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.05812133495624295
+    },
+    "1813": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.07176577641413781
+    },
+    "1814": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1815": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    },
+    "1816": {
+      "bones": [
+        "spine_3",
+        "Rem_Rig",
+        "Rem_Rig",
+        "Rem_Rig"
+      ],
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blend": 0.0
+    }
+  },
+  "ribbon_world_refit_max_m": 0.07877842280948139,
+  "removed_reciprocal_guards": [
+    "layer51_center11_00",
+    "layer51_center11_01",
+    "layer51_center11_02",
+    "layer51_center11_03",
+    "layer51_center11_04",
+    "layer51_center11_05",
+    "layer51_center11_06",
+    "layer51_center11_07",
+    "layer51_center11_08",
+    "layer51_center11_09",
+    "layer51_center11_10",
+    "layer51_center11_11",
+    "layer51_center11_12",
+    "layer51_center11_13",
+    "layer51_center11_14",
+    "layer51_center11_15",
+    "layer51_center11_16",
+    "layer51_center11_17",
+    "layer51_center11_18",
+    "layer51_center11_19",
+    "layer51_center11_20",
+    "layer51_center11_21",
+    "layer51_center11_22",
+    "layer51_center11_23",
+    "layer51_center11_24",
+    "layer51_center11_25",
+    "layer51_center11_26",
+    "layer51_center11_27",
+    "layer51_center11_28",
+    "layer51_center11_29",
+    "layer51_center11_30",
+    "layer51_center11_31",
+    "layer51_center11_32",
+    "layer51_center11_33",
+    "layer51_center11_34",
+    "layer51_center11_35",
+    "layer51_center11_36",
+    "layer51_center11_37",
+    "layer51_center11_38",
+    "layer51_center11_39",
+    "layer51_center12_00",
+    "layer51_center12_01",
+    "layer51_center12_02",
+    "layer51_center12_03",
+    "layer51_center12_04",
+    "layer51_center12_05",
+    "layer51_center12_06",
+    "layer51_center12_07",
+    "layer51_center12_08",
+    "layer51_center12_09",
+    "layer51_center12_10",
+    "layer51_center12_11",
+    "layer51_center12_12",
+    "layer51_center12_13",
+    "layer51_center12_14",
+    "layer51_center12_15",
+    "layer51_center12_16",
+    "layer51_center12_17",
+    "layer51_center12_18",
+    "layer51_center12_19",
+    "layer51_center12_20",
+    "layer51_center12_21",
+    "layer51_center12_22",
+    "layer51_center12_23",
+    "layer51_center12_24",
+    "layer51_center12_25",
+    "layer51_center12_26",
+    "layer51_center12_27",
+    "layer51_center12_28",
+    "layer51_center12_29",
+    "layer51_center12_30",
+    "layer51_center12_31",
+    "layer51_center12_32",
+    "ribbon53_iv_cape_surface49_072",
+    "ribbon53_iv_cape_surface49_073",
+    "ribbon53_iv_cape_surface49_074",
+    "ribbon53_iv_cape_surface49_075",
+    "ribbon53_iv_cape_surface49_080",
+    "ribbon53_iv_cape_surface49_081",
+    "ribbon53_iv_cape_surface49_082",
+    "ribbon53_iv_cape_surface49_083",
+    "ribbon53_iv_cape_surface49_084",
+    "ribbon53_iv_cape_surface49_103",
+    "ribbon53_iv_cape_surface49_111",
+    "ribbon53_iv_cape_surface49_112",
+    "ribbon53_iv_cape_surface49_113",
+    "ribbon53_iv_cape_surface49_114",
+    "ribbon53_iv_cape_surface49_115",
+    "ribbon53_iv_cape_surface49_116",
+    "ribbon53_iv_cape_surface49_117",
+    "ribbon53_iv_cape_surface49_118",
+    "ribbon53_iv_cape_surface49_119",
+    "ribbon53_iv_cape_surface49_120",
+    "ribbon53_iv_cape_surface49_121",
+    "ribbon53_iv_cape_surface49_123",
+    "ribbon53_iv_cape_surface49_125",
+    "ribbon53_iv_cape_surface49_126",
+    "ribbon53_iv_cape_surface49_129",
+    "ribbon53_iv_cape_surface49_130",
+    "ribbon53_iv_cape_surface49_133",
+    "ribbon53_iv_cape_surface49_154",
+    "ribbon53_iv_cape_surface49_156",
+    "ribbon53_iv_cape_surface49_157",
+    "ribbon53_iv_cape_surface49_159",
+    "ribbon53_iv_cape_surface49_160",
+    "ribbon53_iv_cape_surface49_163",
+    "ribbon53_iv_cape_surface49_164",
+    "ribbon53_iv_cape_surface49_165",
+    "ribbon53_iv_cape_surface49_166",
+    "ribbon53_iv_cape_surface49_167",
+    "ribbon53_iv_cape_surface49_169",
+    "ribbon53_iv_cape_surface49_170",
+    "ribbon53_iv_cape_surface49_171",
+    "ribbon53_iv_cape_surface49_172",
+    "ribbon53_iv_cape_surface49_173",
+    "ribbon53_iv_cape_surface49_174",
+    "ribbon53_iv_cape_surface49_175",
+    "ribbon53_iv_cape_surface49_176",
+    "ribbon53_iv_cape_surface49_177",
+    "ribbon53_iv_cape_surface49_178",
+    "ribbon53_iv_cape_surface49_179",
+    "ribbon53_iv_cape_surface49_181",
+    "ribbon53_iv_cape_surface49_182",
+    "ribbon53_iv_cape_surface49_184",
+    "ribbon53_iv_cape_surface49_185",
+    "ribbon53_iv_cape_surface49_187",
+    "ribbon53_iv_cape_surface49_188",
+    "ribbon53_iv_cape_surface49_195",
+    "ribbon53_iv_cape_surface49_196",
+    "ribbon53_iv_cape_surface49_197",
+    "ribbon53_iv_cape_surface49_198",
+    "ribbon53_iv_cape_surface49_199",
+    "ribbon53_iv_cape_surface49_203",
+    "ribbon53_iv_cape_surface49_204",
+    "ribbon53_iv_cape_surface49_205",
+    "ribbon53_iv_cape_surface49_206",
+    "ribbon53_iv_cape_surface49_208",
+    "ribbon53_iv_cape_surface49_212",
+    "ribbon53_iv_cape_surface49_232",
+    "ribbon53_iv_cape_surface49_233",
+    "ribbon53_iv_cape_surface49_235",
+    "ribbon53_iv_cape_surface49_236",
+    "ribbon53_iv_cape_surface49_237",
+    "ribbon53_iv_cape_surface49_241",
+    "ribbon53_iv_cape_surface49_243",
+    "ribbon53_iv_cape_surface49_244",
+    "ribbon53_iv_cape_surface49_245",
+    "ribbon53_iv_cape_surface49_246",
+    "ribbon53_iv_cape_surface49_247",
+    "ribbon53_iv_cape_surface49_249",
+    "ribbon53_iv_cape_surface49_250",
+    "ribbon53_iv_cape_surface49_251",
+    "ribbon53_iv_cape_surface49_252",
+    "ribbon53_iv_cape_surface49_254",
+    "ribbon53_iv_cape_surface49_255",
+    "ribbon53_iv_cape_surface49_256",
+    "ribbon53_iv_cape_surface49_259"
+  ],
+  "ribbon_chain_no_longer_independently_simulated": true,
+  "cape_source_positions_unchanged": true
+}

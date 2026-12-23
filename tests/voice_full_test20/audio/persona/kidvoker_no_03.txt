@@ -1,0 +1,19 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD nu 0.624 1.088
+	{
+		110 n 0.624 1.072 1
+		117 u 1.072 1.088 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

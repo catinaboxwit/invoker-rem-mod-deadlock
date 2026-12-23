@@ -1,0 +1,84 @@
+{
+  "cape_world_collision_bones": [
+    "iv_cloth_cape_0_1",
+    "iv_cloth_cape_0_2",
+    "iv_cloth_cape_0_3",
+    "iv_cloth_cape_1_1",
+    "iv_cloth_cape_1_2",
+    "iv_cloth_cape_1_3",
+    "iv_cloth_cape_2_1",
+    "iv_cloth_cape_2_2",
+    "iv_cloth_cape_2_3",
+    "iv_cloth_cape_3_1",
+    "iv_cloth_cape_3_2",
+    "iv_cloth_cape_3_3",
+    "iv_cloth_cape_4_1",
+    "iv_cloth_cape_4_2",
+    "iv_cloth_cape_4_3"
+  ],
+  "book_points": {
+    "pillow_1": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "book_frame_x40": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "book_frame_y40": [
+      0.0,
+      4.0,
+      0.0
+    ],
+    "book_corner40_0": [
+      -11.027236698254885,
+      -5.282490736665977,
+      -19.356703203043942
+    ],
+    "book_corner40_1": [
+      -11.027236698254885,
+      -5.282490736665977,
+      19.393132786944278
+    ],
+    "book_corner40_2": [
+      -11.027236698254885,
+      6.116156087296655,
+      -19.356703203043942
+    ],
+    "book_corner40_3": [
+      -11.027236698254885,
+      6.116156087296655,
+      19.393132786944278
+    ],
+    "book_corner40_4": [
+      27.89022118019238,
+      -5.282490736665977,
+      -19.356703203043942
+    ],
+    "book_corner40_5": [
+      27.89022118019238,
+      -5.282490736665977,
+      19.393132786944278
+    ],
+    "book_corner40_6": [
+      27.89022118019238,
+      6.116156087296655,
+      -19.356703203043942
+    ],
+    "book_corner40_7": [
+      27.89022118019238,
+      6.116156087296655,
+      19.393132786944278
+    ]
+  },
+  "book_corner_radius_source_units": 0.35,
+  "book_animation_stray_limit_source_units": 3.0,
+  "book_root_simulated": "pillow_1",
+  "book_grip_unchanged": "pillow_0",
+  "book_zero_gravity_animation_follow": true,
+  "hair_cape_guard": "head-attached capsule",
+  "spin_source_end_frame": 26,
+  "spin_source_rate_unchanged": true
+}

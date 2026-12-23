@@ -1,0 +1,10 @@
+"""Prepare isolated model/material changes and the native particle edit plan."""
+import copy,json,re,shutil
+from pathlib import Path
+from runtime_common import ROOT,parse_kv3,serialize
+old=json.loads((ROOT/'config/runtime_v38_plan.json').read_text());p=copy.deepcopy(old);p.update(version='0.1.0-runtime-test.39-pages-purple-core',base='staging/v38_compiled',content=str(ROOT.parent/'tools/Reduced_CSDK_13/content/citadel_addons/invoker_rem_pages39'),game=str(ROOT.parent/'tools/Reduced_CSDK_13/game/citadel_addons/invoker_rem_pages39'));content=Path(p['content']);game=Path(p['game']);content.mkdir(parents=True,exist_ok=True);shutil.copytree(ROOT/p['base'],game,dirs_exist_ok=True)
+p['page_model']='models/invoker_rem/pages39/persona_loose_page.vmdl';p['page_mesh']='models/invoker_rem/pages39/page_mesh.dmx';p['page_animation']='models/invoker_rem/pages39/anims/page_flutter39.dmx';p['page_renderer_template']='particles/invoker_rem/pages39/page_renderer_template.vpcf';p['purple_core_material']='models/invoker_rem/pages39/octarine_core_purple.vmat';p['clips']=[];p['native_patches']=[];p['imported_compiled_resources']=[]
+p['feather_particles']=[f'particles/abilities/familiar/{name}.vpcf' for name in ['familiar_anim_melee_feathers','familiar_anim_tagalong_call_feathers','familiar_naptime_explode_feathers','familiar_pillow_explode_feathers']]
+p['core_color_particles']=[f'particles/generic/{name}.vpcf' for name in ['holding_gold_neutral_model','holding_gold_neutral_embers','holding_gold_neutral_glow','holding_gold_neutral_model_glow','holding_gold_neutral_smoke','holding_gold_neutral_trail_dark','holding_gold_dropped_embers','holding_gold_dropped_beam']]
+p['compile_sources']=[p['page_model'],p['container_model'],p['purple_core_material'],p['page_renderer_template']];p['seeds']=[p['page_model'],p['container_model'],p['purple_core_material']]+p['feather_particles']+p['core_color_particles'];p['purple_rgb']=[178,88,255]
+(ROOT/'config/runtime_v39_plan.json').write_text(json.dumps(p,indent=2));print('PREPARED PAGE/CORE ADDON',len(p['seeds']),'seeds')

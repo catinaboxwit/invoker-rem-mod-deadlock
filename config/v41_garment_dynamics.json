@@ -1,0 +1,533 @@
+{
+  "chains": [
+    {
+      "name": "dota_collar_a_l",
+      "kind": "collar",
+      "bones": [
+        "iv_cloth_dota_cape_collar_a_0_l",
+        "iv_cloth_dota_cape_collar_a_1_l",
+        "iv_cloth_dota_cape_collar_a_2_l"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_0_l",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_1_l",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_0_l",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.8661417322799999,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_2_l",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_1_l",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 1.2598425196799998,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_collar_b_l",
+      "kind": "collar",
+      "bones": [
+        "iv_cloth_dota_cape_collar_a_0_l",
+        "iv_cloth_dota_cape_collar_b_0_l"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_0_l",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 0,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_b_0_l",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_0_l",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.8661417322799999,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_collar_a_r",
+      "kind": "collar",
+      "bones": [
+        "iv_cloth_dota_cape_collar_a_0_r",
+        "iv_cloth_dota_cape_collar_a_1_r",
+        "iv_cloth_dota_cape_collar_a_2_r"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_0_r",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_1_r",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_0_r",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.8661417322799999,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_2_r",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_1_r",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 1.2598425196799998,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_collar_b_r",
+      "kind": "collar",
+      "bones": [
+        "iv_cloth_dota_cape_collar_a_0_r",
+        "iv_cloth_dota_cape_collar_b_0_r"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_a_0_r",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 0,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cape_collar_b_0_r",
+          "joint_parent": "iv_cloth_dota_cape_collar_a_0_r",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.3,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.8661417322799999,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.55,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.25,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_rear_bow",
+      "kind": "bow",
+      "bones": [
+        "iv_cloth_dota_bow_rear_0",
+        "iv_cloth_dota_bow_rear_1",
+        "iv_cloth_dota_bow_rear_2"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_bow_rear_0",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 1.0,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_bow_rear_1",
+          "joint_parent": "iv_cloth_dota_bow_rear_0",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.16,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 1.0,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 1.7716535432999998,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_bow_rear_2",
+          "joint_parent": "iv_cloth_dota_bow_rear_1",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.16,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 1.0,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 3.3464566929,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_chest_tie",
+      "kind": "tie",
+      "bones": [
+        "iv_cloth_dota_tie_0",
+        "iv_cloth_dota_tie_1"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_tie_0",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 1.0,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_tie_1",
+          "joint_parent": "iv_cloth_dota_tie_0",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.16,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 1.0,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 1.3779527559,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    },
+    {
+      "name": "dota_hair_tuft",
+      "kind": "hair",
+      "bones": [
+        "iv_cloth_dota_cowlick_0",
+        "iv_cloth_dota_cowlick_1"
+      ],
+      "joints": [
+        {
+          "joint_name": "iv_cloth_dota_cowlick_0",
+          "joint_parent": "",
+          "simulate": false,
+          "allow_rotation": false,
+          "lock_translation": true,
+          "goal_strength": 1.0,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.0,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 0.0
+        },
+        {
+          "joint_name": "iv_cloth_dota_cowlick_1",
+          "joint_parent": "iv_cloth_dota_cowlick_0",
+          "simulate": true,
+          "allow_rotation": true,
+          "lock_translation": true,
+          "goal_strength": 0.16,
+          "goal_damping": 0.0,
+          "twist_relax": 0.0,
+          "gravity_z": 0.3,
+          "drag": 0.3,
+          "mass": 1.0,
+          "collision_radius": 0.15,
+          "stray_radius": 0.7086614173199999,
+          "stretch_spring": 1.0,
+          "bend_spring": 0.35,
+          "torsion_spring": 0.55,
+          "extrude_sides": 3,
+          "extrude_radius": 0.15,
+          "world_collision": false,
+          "end_effector": 1.0
+        }
+      ]
+    }
+  ],
+  "neck_constraints": [
+    {
+      "_class": "AnimConstraintPoint",
+      "name": "persona_neck_translation_damping",
+      "children": [
+        {
+          "_class": "AnimConstraintSlave",
+          "parent_bone": "neck_0",
+          "weight": 0.25,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "_class": "AnimConstraintBoneInput",
+          "parent_bone": "spine_3",
+          "weight": 1.0,
+          "relative_origin": [
+            4.855439186096191,
+            1.9799734218395315e-05,
+            1.1018036275345366e-05
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "_class": "AnimConstraintPoint",
+      "name": "persona_head_extension_damping",
+      "children": [
+        {
+          "_class": "AnimConstraintSlave",
+          "parent_bone": "head",
+          "weight": 0.55,
+          "relative_origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "_class": "AnimConstraintBoneInput",
+          "parent_bone": "neck_0",
+          "weight": 1.0,
+          "relative_origin": [
+            3.3973758220672607,
+            -0.11200054734945297,
+            -0.039932042360305786
+          ],
+          "relative_angles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "persona_idle_vertical_target_m": 0.09738967895507812,
+  "head_translation_blend": 0.55,
+  "neck_translation_blend": 0.25,
+  "head_target_offset_ratio": 0.7182847971415044,
+  "predicted_bind_vertical_neck_m": 0.11457822167873383,
+  "head_and_neck_rotation_preserved": true,
+  "native_runtime_constraints": true,
+  "cloth_source": "Original Dota Persona named bone weights/rest anchors adapted to native cloth chains."
+}

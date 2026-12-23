@@ -1,0 +1,68 @@
+{
+  "original_event": "Hero_Invoker.Attack",
+  "original_resource": "sounds/weapons/hero/witch_doctor/attack.vsnd_c",
+  "persona_has_no_attack_sound_override_in_items_game": true,
+  "distinct_original_attack_recordings": 1,
+  "three_pitch_variants_not_three_original_recordings": true,
+  "gain": 0.55,
+  "original_weapon_random_selection_preserved": true,
+  "last_shot_replaced": true,
+  "mapping": [
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_01.wav",
+      "variant": 1,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_1.wav",
+      "pitch_multiplier": 0.96,
+      "duration": 0.9155328798185941
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_02.wav",
+      "variant": 2,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_2.wav",
+      "pitch_multiplier": 1.0,
+      "duration": 0.8789115646258503
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_03.wav",
+      "variant": 3,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_3.wav",
+      "pitch_multiplier": 1.04,
+      "duration": 0.845124716553288
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_04.wav",
+      "variant": 1,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_1.wav",
+      "pitch_multiplier": 0.96,
+      "duration": 0.9155328798185941
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_05.wav",
+      "variant": 2,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_2.wav",
+      "pitch_multiplier": 1.0,
+      "duration": 0.8789115646258503
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_06.wav",
+      "variant": 3,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_3.wav",
+      "pitch_multiplier": 1.04,
+      "duration": 0.845124716553288
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_last_shot_01.wav",
+      "variant": 1,
+      "file": "C:\\dev\\invoker-rem-mod\\assets\\v29_reference\\attack_variant_1.wav",
+      "pitch_multiplier": 0.96,
+      "duration": 0.9155328798185941
+    }
+  ]
+}

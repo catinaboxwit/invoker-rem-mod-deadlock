@@ -1,0 +1,547 @@
+{
+  "guide": "tail_8 to parent tail_7",
+  "guide_in_low_lod49": true,
+  "default_stock_angle_maximum": 129.33351973299037,
+  "opening_angle_range": [
+    140,
+    175
+  ],
+  "delay_seconds": 0.5,
+  "opening_seconds": 0.6,
+  "wrist_constraint": {
+    "_class": "AnimConstraintOrient",
+    "name": "claw_palm_up24",
+    "children": [
+      {
+        "_class": "AnimConstraintSlave",
+        "parent_bone": "hand_R",
+        "weight": 1.0,
+        "relative_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_angles": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "_class": "AnimConstraintBoneInput",
+        "parent_bone": "arm_lower_R",
+        "weight": 1.0,
+        "relative_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_angles": [
+          -17.330561778477712,
+          -5.493552581121208,
+          -9.469198684954996
+        ]
+      }
+    ]
+  },
+  "morph_drivers": [
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_01",
+      "m_flRemap": [
+        140.0,
+        144.375,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_02",
+      "m_flRemap": [
+        144.375,
+        148.75,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_03",
+      "m_flRemap": [
+        148.75,
+        153.125,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_04",
+      "m_flRemap": [
+        153.125,
+        157.5,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_05",
+      "m_flRemap": [
+        157.5,
+        161.875,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_06",
+      "m_flRemap": [
+        161.875,
+        166.25,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_07",
+      "m_flRemap": [
+        166.25,
+        170.625,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "_class": "AnimConstraintDotToMorph",
+      "m_sBoneName": "tail_8",
+      "m_sTargetBoneName": "tail_7",
+      "m_sMorphChannelName": "iv_book_open_08",
+      "m_flRemap": [
+        170.625,
+        175.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "clip": "weapon_to_occ_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.0333,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.0666,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.1,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.1333,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.1666,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.2,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.2333,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.2666,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.3,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.3333,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.3666,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.4,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.4333,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.4666,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.5,
+          "angle": 140.0,
+          "progress": 0.0
+        },
+        {
+          "time": 0.5333,
+          "angle": 141.9425,
+          "progress": 0.055499999999999994
+        },
+        {
+          "time": 0.5666,
+          "angle": 143.885,
+          "progress": 0.11099999999999999
+        },
+        {
+          "time": 0.6,
+          "angle": 145.83333333333334,
+          "progress": 0.16666666666666663
+        },
+        {
+          "time": 0.6333,
+          "angle": 147.77583333333334,
+          "progress": 0.22216666666666662
+        },
+        {
+          "time": 0.6666,
+          "angle": 149.71833333333333,
+          "progress": 0.2776666666666666
+        },
+        {
+          "time": 0.7,
+          "angle": 151.66666666666666,
+          "progress": 0.33333333333333326
+        },
+        {
+          "time": 0.7333,
+          "angle": 153.60916666666665,
+          "progress": 0.38883333333333325
+        },
+        {
+          "time": 0.7666,
+          "angle": 155.55166666666668,
+          "progress": 0.44433333333333325
+        },
+        {
+          "time": 0.8,
+          "angle": 157.5,
+          "progress": 0.5000000000000001
+        },
+        {
+          "time": 0.8333,
+          "angle": 159.4425,
+          "progress": 0.5555000000000001
+        },
+        {
+          "time": 0.8666,
+          "angle": 161.385,
+          "progress": 0.6110000000000001
+        },
+        {
+          "time": 0.9,
+          "angle": 163.33333333333334,
+          "progress": 0.6666666666666667
+        },
+        {
+          "time": 0.9333,
+          "angle": 165.27583333333334,
+          "progress": 0.7221666666666667
+        },
+        {
+          "time": 0.9666,
+          "angle": 167.21833333333333,
+          "progress": 0.7776666666666667
+        },
+        {
+          "time": 1.0,
+          "angle": 169.16666666666666,
+          "progress": 0.8333333333333334
+        },
+        {
+          "time": 1.0333,
+          "angle": 171.10916666666668,
+          "progress": 0.8888333333333336
+        },
+        {
+          "time": 1.0666,
+          "angle": 173.05166666666668,
+          "progress": 0.9443333333333334
+        },
+        {
+          "time": 1.1,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.1333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.1666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2666,
+          "angle": 175.0,
+          "progress": 1.0
+        }
+      ]
+    },
+    {
+      "clip": "out_of_combat_stand_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.0333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.0666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.1,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.1333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.1666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.2,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.2333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.2666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.3,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.3333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.3666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.4,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.4333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.4666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.5,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.5333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.5666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.6,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.6333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.6666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.7,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.7333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.7666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.8,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.8333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.8666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.9,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.9333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 0.9666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.0,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.0333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.0666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.1,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.1333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.1666,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2333,
+          "angle": 175.0,
+          "progress": 1.0
+        },
+        {
+          "time": 1.2666,
+          "angle": 175.0,
+          "progress": 1.0
+        }
+      ]
+    }
+  ]
+}

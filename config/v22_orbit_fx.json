@@ -1,0 +1,183 @@
+{
+  "seeds": [
+    "models/heroes_wip/familiar/familiar_wip.vmdl",
+    "models/abilities/familiar/familiar_helper_npc.vmdl",
+    "particles/abilities/familiar/familiar_ambient_candle.vpcf",
+    "particles/abilities/familiar/familiar_ambient_ui.vpcf",
+    "particles/invoker_rem/hand22/hand_orbit.vpcf",
+    "particles/invoker_rem/hand22/dragon_ambient.vpcf",
+    "particles/abilities/familiar/familiar_sprite_ambient.vpcf",
+    "models/invoker_rem/hand22/orb_quas.vmdl",
+    "models/invoker_rem/hand22/orb_wex.vmdl",
+    "models/invoker_rem/hand22/orb_exort.vmdl",
+    "particles/invoker_rem/hand22/quas_orbit.vpcf",
+    "particles/invoker_rem/hand22/wex_orbit.vpcf",
+    "particles/invoker_rem/hand22/exort_orbit.vpcf",
+    "particles/invoker_rem/hand22/quas_orb_glow.vpcf",
+    "particles/invoker_rem/hand22/quas_orb_ice.vpcf",
+    "particles/invoker_rem/hand22/quas_orb_mist.vpcf",
+    "particles/invoker_rem/hand22/quas_orb_flakes_c.vpcf",
+    "particles/invoker_rem/hand22/quas_orb_light.vpcf",
+    "particles/invoker_rem/hand22/wex_orb_glow.vpcf",
+    "particles/invoker_rem/hand22/wex_orb_electric.vpcf",
+    "particles/invoker_rem/hand22/wex_orb_sparks.vpcf",
+    "particles/invoker_rem/hand22/wex_orb_sparks_b.vpcf",
+    "particles/invoker_rem/hand22/wex_orb_light.vpcf",
+    "particles/invoker_rem/hand22/exort_orb_glow.vpcf",
+    "particles/invoker_rem/hand22/exort_orb_fire.vpcf",
+    "particles/invoker_rem/hand22/exort_orb_embers.vpcf",
+    "particles/invoker_rem/hand22/exort_orb_light.vpcf",
+    "particles/invoker_rem/hand22/forge_spirit_ambient_fire.vpcf",
+    "particles/invoker_rem/hand22/forge_spirit_ambient_light.vpcf",
+    "particles/invoker_rem/hand22/quas_model.vpcf",
+    "particles/invoker_rem/hand22/wex_model.vpcf",
+    "particles/invoker_rem/hand22/exort_model.vpcf",
+    "particles/abilities/familiar/familiar_ambient_candle_embers.vpcf",
+    "particles/abilities/familiar/familiar_ambient_candle_flame.vpcf",
+    "particles/abilities/familiar/familiar_ambient_candle_flame_rope.vpcf",
+    "particles/abilities/familiar/familiar_ambient_candle_light.vpcf",
+    "particles/abilities/familiar/familiar_ambient_candle_smoke_trail.vpcf",
+    "particles/abilities/familiar/familiar_ambient_ui_candle_flame_rope.vpcf",
+    "particles/abilities/familiar/familiar_ambient_ui_candle_light.vpcf",
+    "particles/abilities/familiar/familiar_ambient_ui_candle_smoke_trail.vpcf"
+  ],
+  "model_paths": [
+    "models/invoker_rem/hand22/orb_quas.vmdl",
+    "models/invoker_rem/hand22/orb_wex.vmdl",
+    "models/invoker_rem/hand22/orb_exort.vmdl"
+  ],
+  "texture_imports": {
+    "materials/particle/particle_flares/aircraft_blue.vtex": {
+      "source": "materials/particle/particle_flares/aircraft_blue.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_flares/aircraft_blue.vtex",
+      "game": "dota"
+    },
+    "materials/particle/crystal2/crystal2.vtex": {
+      "source": "materials/particle/crystal2/crystal2.vtex",
+      "target": "materials/invoker_rem/hand22/particle/crystal2/crystal2.vtex",
+      "game": "dota"
+    },
+    "materials/particle/smoke3/smoke3b.vtex": {
+      "source": "materials/particle/smoke3/smoke3b.vtex",
+      "target": "materials/invoker_rem/hand22/particle/smoke3/smoke3b.vtex",
+      "game": "dota"
+    },
+    "materials/particle/impact/fleks3.vtex": {
+      "source": "materials/particle/impact/fleks3.vtex",
+      "target": "materials/invoker_rem/hand22/particle/impact/fleks3.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_glow_05.vtex": {
+      "source": "materials/particle/particle_glow_05.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_glow_05.vtex",
+      "game": "dota"
+    },
+    "materials/particle/electrical_arc3/electrical_arc3.vtex": {
+      "source": "materials/particle/electrical_arc3/electrical_arc3.vtex",
+      "target": "materials/invoker_rem/hand22/particle/electrical_arc3/electrical_arc3.vtex",
+      "game": "dota"
+    },
+    "materials/particle/sparks/sparks.vtex": {
+      "source": "materials/particle/sparks/sparks.vtex",
+      "target": "materials/invoker_rem/hand22/particle/sparks/sparks.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_flares/aircraft_white.vtex": {
+      "source": "materials/particle/particle_flares/aircraft_white.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_flares/aircraft_white.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_glow_04.vtex": {
+      "source": "materials/particle/particle_glow_04.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_glow_04.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_ring_wave_8.vtex": {
+      "source": "materials/particle/particle_ring_wave_8.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_ring_wave_8.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_flares/particle_flare_004.vtex": {
+      "source": "materials/particle/particle_flares/particle_flare_004.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_flares/particle_flare_004.vtex",
+      "game": "dota"
+    },
+    "materials/particle/fire_particle_10/fire_particle_10_low.vtex": {
+      "source": "materials/particle/fire_particle_10/fire_particle_10_low.vtex",
+      "target": "materials/invoker_rem/hand22/particle/fire_particle_10/fire_particle_10_low.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_flares/aircraft_red.vtex": {
+      "source": "materials/particle/particle_flares/aircraft_red.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_flares/aircraft_red.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_flares/particle_flare_004b_mod.vtex": {
+      "source": "materials/particle/particle_flares/particle_flare_004b_mod.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_flares/particle_flare_004b_mod.vtex",
+      "game": "dota"
+    },
+    "materials/particle/particle_glow_03.vtex": {
+      "source": "materials/particle/particle_glow_03.vtex",
+      "target": "materials/invoker_rem/hand22/particle/particle_glow_03.vtex",
+      "game": "dota"
+    },
+    "materials/particle/smoke/steam/steam.vtex": {
+      "source": "materials/particle/smoke/steam/steam.vtex",
+      "target": "materials/invoker_rem/hand22/particle/smoke/steam/steam.vtex",
+      "game": "dota"
+    }
+  },
+  "original_effect_imports": {
+    "particles/invoker_rem/hand22/quas_orb_glow.vpcf": "quas_orb_glow",
+    "particles/invoker_rem/hand22/quas_orb_ice.vpcf": "quas_orb_ice",
+    "particles/invoker_rem/hand22/quas_orb_mist.vpcf": "quas_orb_mist",
+    "particles/invoker_rem/hand22/quas_orb_flakes_c.vpcf": "quas_orb_flakes_c",
+    "particles/invoker_rem/hand22/quas_orb_light.vpcf": "quas_orb_light",
+    "particles/invoker_rem/hand22/wex_orb_glow.vpcf": "wex_orb_glow",
+    "particles/invoker_rem/hand22/wex_orb_electric.vpcf": "wex_orb_electric",
+    "particles/invoker_rem/hand22/wex_orb_sparks.vpcf": "wex_orb_sparks",
+    "particles/invoker_rem/hand22/wex_orb_sparks_b.vpcf": "wex_orb_sparks_b",
+    "particles/invoker_rem/hand22/wex_orb_light.vpcf": "wex_orb_light",
+    "particles/invoker_rem/hand22/exort_orb_glow.vpcf": "exort_orb_glow",
+    "particles/invoker_rem/hand22/exort_orb_fire.vpcf": "exort_orb_fire",
+    "particles/invoker_rem/hand22/exort_orb_embers.vpcf": "exort_orb_embers",
+    "particles/invoker_rem/hand22/exort_orb_light.vpcf": "exort_orb_light",
+    "particles/invoker_rem/hand22/forge_spirit_ambient_fire.vpcf": "forge_spirit_ambient_fire",
+    "particles/invoker_rem/hand22/forge_spirit_ambient_light.vpcf": "forge_spirit_ambient_light"
+  },
+  "orbit_radius_m": 0.048,
+  "period_seconds": 6.0,
+  "phase_degrees": [
+    0,
+    120,
+    240
+  ],
+  "minimum_orb_surface_gap_m": 0.003138438763306106,
+  "hand_cluster_bind_position_source": [
+    5.768821654678695,
+    -25.156829052026566,
+    18.68866196622039
+  ],
+  "hand_attachment_offset_source": [
+    -10.017310577539122,
+    -4.212336195884369,
+    4.2985669559065425
+  ],
+  "hand_exclusion_vertex_count": 519,
+  "minimum_swept_sphere_hand_gap_m": 0.015383321444400392,
+  "extra_clearance_shift_m": 0.049530000000000025,
+  "removed_static_orb_meshes": 3,
+  "suppressed_idle_candle_particles": [
+    "familiar_ambient_candle_embers",
+    "familiar_ambient_candle_flame",
+    "familiar_ambient_candle_flame_rope",
+    "familiar_ambient_candle_light",
+    "familiar_ambient_candle_smoke_trail",
+    "familiar_ambient_ui_candle_flame_rope",
+    "familiar_ambient_ui_candle_light",
+    "familiar_ambient_ui_candle_smoke_trail"
+  ],
+  "dragon_effect_scale": 0.14475149085127484,
+  "live_game_tested": false
+}

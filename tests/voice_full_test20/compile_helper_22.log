@@ -1,0 +1,17 @@
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/citadel' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/citadel' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\content'
+WARNING: Suffix 'F:\SteamLibrary\steamapps\common\Deadlock\game\citadel\bin\win64' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:\SteamLibrary\steamapps\common\Deadlock\game\citadel\bin' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/core' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/core' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\content'
+WARNING: Suffix 'F:\SteamLibrary\steamapps\common\Deadlock\game\core\bin\win64' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:\SteamLibrary\steamapps\common\Deadlock\game\core\bin' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\game'
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/citadel' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\src\shaders'
+WARNING: Suffix 'F:/SteamLibrary/steamapps/common/Deadlock/game/core' is an absolute path, cannot be prefixed with 'C:\dev\tools\Reduced_CSDK_13\src\shaders'
+Creating render device for graphics adapter 0 'AMD Radeon RX 5700 XT' [VendorId 0x1002 / DeviceId 0x731F]: 32.0.21041.1000
+- citadel_addons\invoker_rem_voice20\sounds\abilities\familiar\familiar_helper_emote_attack_07.wav
+
+-----------------------------------------------------------------
+ OK: 1 compiled, 0 failed, 0 skipped, 0m:01s
+-----------------------------------------------------------------
+Leaked KeyValues blocks: 442

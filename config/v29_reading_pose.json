@@ -1,0 +1,989 @@
+{
+  "eye_frame": {
+    "method": "UV barycentric eye surface and normals; opposite eye recovered from nearest mirrored mesh surface",
+    "eye_head_local_m": [
+      0.06659160554409027,
+      0.07805632054805756,
+      0.054143961519002914
+    ],
+    "opposite_eye_head_local_m": [
+      0.06940489262342453,
+      0.07665520906448364,
+      -0.05933844670653343
+    ],
+    "eye_center_head_local_m": [
+      0.0679982453584671,
+      0.0773557648062706,
+      -0.002597242593765259
+    ],
+    "forward_head_local": [
+      -0.08350369334220886,
+      0.9964038133621216,
+      -0.014372201636433601
+    ],
+    "up_head_local": [
+      0.9961993098258972,
+      0.08382785320281982,
+      0.023661309853196144
+    ],
+    "right_head_local": [
+      -0.024781011044979095,
+      0.012341776862740517,
+      0.9996167421340942
+    ],
+    "opposite_surface_distance_m": 0.0060712676495313644
+  },
+  "head_turn_seconds": [
+    0.8,
+    1.2
+  ],
+  "book_lift_preserved_from_test28": true,
+  "clips": [
+    {
+      "clip": "weapon_to_occ_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 115.63232959151284,
+          "head_downward_pitch_degrees": 3.801407226003873,
+          "test28_head_downward_pitch_degrees": 3.8014123489609406,
+          "book_center_world_m": [
+            0.4692000448703766,
+            0.5427830219268799,
+            0.17161552608013153
+          ]
+        },
+        {
+          "time": 0.0333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 103.50126475759905,
+          "head_downward_pitch_degrees": 7.145018127170027,
+          "test28_head_downward_pitch_degrees": 7.145025994312377,
+          "book_center_world_m": [
+            0.5684447884559631,
+            0.44017764925956726,
+            0.14307278394699097
+          ]
+        },
+        {
+          "time": 0.0666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 81.31368210675777,
+          "head_downward_pitch_degrees": 12.552703160817645,
+          "test28_head_downward_pitch_degrees": 12.573275100315485,
+          "book_center_world_m": [
+            0.5974123477935791,
+            0.2875519394874573,
+            0.11616409569978714
+          ]
+        },
+        {
+          "time": 0.1,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 63.13926589521669,
+          "head_downward_pitch_degrees": 13.476122103332441,
+          "test28_head_downward_pitch_degrees": 13.476141756806722,
+          "book_center_world_m": [
+            0.597478449344635,
+            0.1580873280763626,
+            0.13647876679897308
+          ]
+        },
+        {
+          "time": 0.1333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 53.734505219459336,
+          "head_downward_pitch_degrees": 10.66347498867156,
+          "test28_head_downward_pitch_degrees": 10.663412040862626,
+          "book_center_world_m": [
+            0.6366252899169922,
+            0.042460355907678604,
+            0.18917536735534668
+          ]
+        },
+        {
+          "time": 0.1666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 45.854444257029336,
+          "head_downward_pitch_degrees": 5.320633155716836,
+          "test28_head_downward_pitch_degrees": 5.2962942672294915,
+          "book_center_world_m": [
+            0.7927358746528625,
+            -0.154765322804451,
+            0.3101349472999573
+          ]
+        },
+        {
+          "time": 0.2,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 43.67742049683074,
+          "head_downward_pitch_degrees": -3.0437583157294017,
+          "test28_head_downward_pitch_degrees": -3.0425371093619025,
+          "book_center_world_m": [
+            0.8941134810447693,
+            -0.3178359568119049,
+            0.4938986003398895
+          ]
+        },
+        {
+          "time": 0.2333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 53.927724440889826,
+          "head_downward_pitch_degrees": -11.053546840807645,
+          "test28_head_downward_pitch_degrees": -11.05207078840264,
+          "book_center_world_m": [
+            0.9942572116851807,
+            -0.06864672899246216,
+            0.979714572429657
+          ]
+        },
+        {
+          "time": 0.2666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 43.06978296260431,
+          "head_downward_pitch_degrees": -15.095846767579545,
+          "test28_head_downward_pitch_degrees": -15.098527621140384,
+          "book_center_world_m": [
+            0.9646885395050049,
+            -0.265730082988739,
+            1.4911916255950928
+          ]
+        },
+        {
+          "time": 0.3,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 34.96459896513069,
+          "head_downward_pitch_degrees": -16.0559641302354,
+          "test28_head_downward_pitch_degrees": -16.05557132488289,
+          "book_center_world_m": [
+            0.8617956638336182,
+            -0.48879513144493103,
+            1.7831761837005615
+          ]
+        },
+        {
+          "time": 0.3333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 37.94071729218035,
+          "head_downward_pitch_degrees": -17.007872129954745,
+          "test28_head_downward_pitch_degrees": -17.007407769631065,
+          "book_center_world_m": [
+            0.7372305393218994,
+            -0.5031351447105408,
+            2.0023725032806396
+          ]
+        },
+        {
+          "time": 0.3666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 43.36516815363985,
+          "head_downward_pitch_degrees": -17.9027210913991,
+          "test28_head_downward_pitch_degrees": -17.905945355191054,
+          "book_center_world_m": [
+            0.6175885796546936,
+            -0.4513201415538788,
+            2.175917148590088
+          ]
+        },
+        {
+          "time": 0.4,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 48.60431598291691,
+          "head_downward_pitch_degrees": -18.688867583513126,
+          "test28_head_downward_pitch_degrees": -18.688310457143942,
+          "book_center_world_m": [
+            0.5232470631599426,
+            -0.3655586838722229,
+            2.2832870483398438
+          ]
+        },
+        {
+          "time": 0.4333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 52.49641390408405,
+          "head_downward_pitch_degrees": -19.322171985496297,
+          "test28_head_downward_pitch_degrees": -19.32158942962897,
+          "book_center_world_m": [
+            0.470598965883255,
+            -0.2787349820137024,
+            2.3357205390930176
+          ]
+        },
+        {
+          "time": 0.4666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 55.15739754811307,
+          "head_downward_pitch_degrees": -19.78529424279652,
+          "test28_head_downward_pitch_degrees": -19.788493354016396,
+          "book_center_world_m": [
+            0.42000359296798706,
+            -0.21086269617080688,
+            2.342283248901367
+          ]
+        },
+        {
+          "time": 0.5,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 57.270460001829086,
+          "head_downward_pitch_degrees": -20.053943940091344,
+          "test28_head_downward_pitch_degrees": -20.053356800531905,
+          "book_center_world_m": [
+            0.34646740555763245,
+            -0.16314023733139038,
+            2.3121840953826904
+          ]
+        },
+        {
+          "time": 0.5333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 58.80420630071213,
+          "head_downward_pitch_degrees": -20.0752332245797,
+          "test28_head_downward_pitch_degrees": -20.074665531609313,
+          "book_center_world_m": [
+            0.2871631681919098,
+            -0.13339824974536896,
+            2.2732303142547607
+          ]
+        },
+        {
+          "time": 0.5666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 59.738630820683234,
+          "head_downward_pitch_degrees": -19.83102675595715,
+          "test28_head_downward_pitch_degrees": -19.835166048032942,
+          "book_center_world_m": [
+            0.23814935982227325,
+            -0.11293766647577286,
+            2.1948580741882324
+          ]
+        },
+        {
+          "time": 0.6,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 57.64870904787522,
+          "head_downward_pitch_degrees": -19.321614590913473,
+          "test28_head_downward_pitch_degrees": -19.321159882561577,
+          "book_center_world_m": [
+            0.22240765392780304,
+            -0.14276166260242462,
+            2.0943408012390137
+          ]
+        },
+        {
+          "time": 0.6333,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 56.072058915720746,
+          "head_downward_pitch_degrees": -18.539207457805908,
+          "test28_head_downward_pitch_degrees": -18.538841134295808,
+          "book_center_world_m": [
+            0.23106083273887634,
+            -0.14351868629455566,
+            1.9709399938583374
+          ]
+        },
+        {
+          "time": 0.6666,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 53.2347641835516,
+          "head_downward_pitch_degrees": -17.475308474668065,
+          "test28_head_downward_pitch_degrees": -17.4780328080997,
+          "book_center_world_m": [
+            0.26108643412590027,
+            -0.1554090678691864,
+            1.8397613763809204
+          ]
+        },
+        {
+          "time": 0.7,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 51.05249483807043,
+          "head_downward_pitch_degrees": -16.178441222952976,
+          "test28_head_downward_pitch_degrees": -16.178277185607154,
+          "book_center_world_m": [
+            0.3006962537765503,
+            -0.15728659927845,
+            1.7122130393981934
+          ]
+        },
+        {
+          "time": 0.7332,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 55.552274689693604,
+          "head_downward_pitch_degrees": -12.591293193499641,
+          "test28_head_downward_pitch_degrees": -12.579099907140712,
+          "book_center_world_m": [
+            0.3808972239494324,
+            -0.12341010570526123,
+            1.5715657472610474
+          ]
+        },
+        {
+          "time": 0.7665,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 65.66800000144134,
+          "head_downward_pitch_degrees": -7.25950216759493,
+          "test28_head_downward_pitch_degrees": -7.250927865625855,
+          "book_center_world_m": [
+            0.4328659474849701,
+            -0.08728234469890594,
+            1.3743667602539062
+          ]
+        },
+        {
+          "time": 0.8,
+          "blend": 0.0,
+          "eye_aim_error_degrees": 61.066918199143124,
+          "head_downward_pitch_degrees": -3.575886665607445,
+          "test28_head_downward_pitch_degrees": -3.5755564836439064,
+          "book_center_world_m": [
+            0.4038272500038147,
+            -0.20701587200164795,
+            1.2466098070144653
+          ]
+        },
+        {
+          "time": 0.8333,
+          "blend": 0.019637748843749993,
+          "eye_aim_error_degrees": 80.98482898878916,
+          "head_downward_pitch_degrees": -2.4559250453996317,
+          "test28_head_downward_pitch_degrees": -2.3756971626453636,
+          "book_center_world_m": [
+            0.4656687378883362,
+            -0.11480648070573807,
+            1.1134628057479858
+          ]
+        },
+        {
+          "time": 0.8666,
+          "blend": 0.07393524074999998,
+          "eye_aim_error_degrees": 82.32179070749497,
+          "head_downward_pitch_degrees": -1.6478772697231898,
+          "test28_head_downward_pitch_degrees": -1.3586844613976337,
+          "book_center_world_m": [
+            0.4805868864059448,
+            -0.1312250941991806,
+            1.0676829814910889
+          ]
+        },
+        {
+          "time": 0.9,
+          "blend": 0.15624999999999994,
+          "eye_aim_error_degrees": 93.35061327353046,
+          "head_downward_pitch_degrees": 0.33247353259631496,
+          "test28_head_downward_pitch_degrees": 0.8804603713902316,
+          "book_center_world_m": [
+            0.5650807619094849,
+            -0.015115420334041119,
+            1.1050035953521729
+          ]
+        },
+        {
+          "time": 0.9333,
+          "blend": 0.2591481550937499,
+          "eye_aim_error_degrees": 71.96649309551445,
+          "head_downward_pitch_degrees": 1.5927511922099886,
+          "test28_head_downward_pitch_degrees": 2.7577727913725667,
+          "book_center_world_m": [
+            0.4260687232017517,
+            -0.12628139555454254,
+            1.1059980392456055
+          ]
+        },
+        {
+          "time": 0.9666,
+          "blend": 0.3759143657499999,
+          "eye_aim_error_degrees": 64.00866018410011,
+          "head_downward_pitch_degrees": 5.453225687537848,
+          "test28_head_downward_pitch_degrees": 7.119176358614258,
+          "book_center_world_m": [
+            0.5334532260894775,
+            -0.1328214406967163,
+            1.0480914115905762
+          ]
+        },
+        {
+          "time": 1.0,
+          "blend": 0.4999999999999998,
+          "eye_aim_error_degrees": 51.2177034537147,
+          "head_downward_pitch_degrees": 1.1682355078336057,
+          "test28_head_downward_pitch_degrees": 3.6983590327550355,
+          "book_center_world_m": [
+            0.45178472995758057,
+            -0.13121633231639862,
+            1.126998782157898
+          ]
+        },
+        {
+          "time": 1.0333,
+          "blend": 0.6237210613437502,
+          "eye_aim_error_degrees": 32.66816642276735,
+          "head_downward_pitch_degrees": 4.292830017820821,
+          "test28_head_downward_pitch_degrees": 7.5490454556615925,
+          "book_center_world_m": [
+            0.4346908628940582,
+            -0.24387237429618835,
+            1.0649988651275635
+          ]
+        },
+        {
+          "time": 1.0666,
+          "blend": 0.7405184907499998,
+          "eye_aim_error_degrees": 21.55030380316429,
+          "head_downward_pitch_degrees": 2.589262403396124,
+          "test28_head_downward_pitch_degrees": 6.585056323773381,
+          "book_center_world_m": [
+            0.4121563732624054,
+            -0.26989537477493286,
+            1.0757554769515991
+          ]
+        },
+        {
+          "time": 1.1,
+          "blend": 0.8437500000000002,
+          "eye_aim_error_degrees": 12.390259413858379,
+          "head_downward_pitch_degrees": 0.44389501000479353,
+          "test28_head_downward_pitch_degrees": 5.079625959544045,
+          "book_center_world_m": [
+            0.3903074562549591,
+            -0.29417383670806885,
+            1.0835235118865967
+          ]
+        },
+        {
+          "time": 1.1333,
+          "blend": 0.92585646759375,
+          "eye_aim_error_degrees": 5.87476352589115,
+          "head_downward_pitch_degrees": -1.4486188314411166,
+          "test28_head_downward_pitch_degrees": 3.6876234408143618,
+          "book_center_world_m": [
+            0.38568562269210815,
+            -0.2951665222644806,
+            1.084810733795166
+          ]
+        },
+        {
+          "time": 1.1666,
+          "blend": 0.9802476157500001,
+          "eye_aim_error_degrees": 1.5599707034796015,
+          "head_downward_pitch_degrees": -3.0129310045996953,
+          "test28_head_downward_pitch_degrees": 2.4549404644330655,
+          "book_center_world_m": [
+            0.38020727038383484,
+            -0.29636090993881226,
+            1.0831098556518555
+          ]
+        },
+        {
+          "time": 1.2,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -3.810539358531807,
+          "test28_head_downward_pitch_degrees": 1.774243925970347,
+          "book_center_world_m": [
+            0.3750012516975403,
+            -0.2974065840244293,
+            1.079998254776001
+          ]
+        },
+        {
+          "time": 1.2333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -4.0545731521805335,
+          "test28_head_downward_pitch_degrees": 1.528218933384973,
+          "book_center_world_m": [
+            0.371071994304657,
+            -0.2981494665145874,
+            1.077014684677124
+          ]
+        },
+        {
+          "time": 1.2666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -4.1438756372659356,
+          "test28_head_downward_pitch_degrees": 1.4400955305219594,
+          "book_center_world_m": [
+            0.3695879876613617,
+            -0.29839465022087097,
+            1.0756120681762695
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "out_of_combat_stand_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -3.29378089390808,
+          "test28_head_downward_pitch_degrees": 2.273355314192425,
+          "book_center_world_m": [
+            0.3707544207572937,
+            -0.3023882210254669,
+            1.0741568803787231
+          ]
+        },
+        {
+          "time": 0.0333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -3.301381442693422,
+          "test28_head_downward_pitch_degrees": 2.2688812467507526,
+          "book_center_world_m": [
+            0.3571578562259674,
+            -0.3104899823665619,
+            1.0785253047943115
+          ]
+        },
+        {
+          "time": 0.0666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -3.063371508958563,
+          "test28_head_downward_pitch_degrees": 2.50523568278485,
+          "book_center_world_m": [
+            0.3421464264392853,
+            -0.3217504322528839,
+            1.0802226066589355
+          ]
+        },
+        {
+          "time": 0.1,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.690997486866326,
+          "test28_head_downward_pitch_degrees": 2.8774274515852745,
+          "book_center_world_m": [
+            0.3272400200366974,
+            -0.3335835635662079,
+            1.0801907777786255
+          ]
+        },
+        {
+          "time": 0.1333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.2802883793522146,
+          "test28_head_downward_pitch_degrees": 3.2936296730493058,
+          "book_center_world_m": [
+            0.3142086863517761,
+            -0.34370511770248413,
+            1.0793970823287964
+          ]
+        },
+        {
+          "time": 0.1666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.003333868165476,
+          "test28_head_downward_pitch_degrees": 3.571148372870028,
+          "book_center_world_m": [
+            0.30371809005737305,
+            -0.35066530108451843,
+            1.0794790983200073
+          ]
+        },
+        {
+          "time": 0.2,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.8968953079985726,
+          "test28_head_downward_pitch_degrees": 3.6754938865197007,
+          "book_center_world_m": [
+            0.29586198925971985,
+            -0.3547760844230652,
+            1.0807241201400757
+          ]
+        },
+        {
+          "time": 0.2333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.8625737678374388,
+          "test28_head_downward_pitch_degrees": 3.7117109083406388,
+          "book_center_world_m": [
+            0.2905091643333435,
+            -0.3569723069667816,
+            1.0823490619659424
+          ]
+        },
+        {
+          "time": 0.2666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.9043356179780788,
+          "test28_head_downward_pitch_degrees": 3.671519247935125,
+          "book_center_world_m": [
+            0.28777921199798584,
+            -0.35740727186203003,
+            1.0843836069107056
+          ]
+        },
+        {
+          "time": 0.3,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.042093537332455,
+          "test28_head_downward_pitch_degrees": 3.534191387287407,
+          "book_center_world_m": [
+            0.28823819756507874,
+            -0.35572126507759094,
+            1.0868289470672607
+          ]
+        },
+        {
+          "time": 0.3333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.1601885006397854,
+          "test28_head_downward_pitch_degrees": 3.4172667073138783,
+          "book_center_world_m": [
+            0.29358887672424316,
+            -0.35174092650413513,
+            1.0884089469909668
+          ]
+        },
+        {
+          "time": 0.3666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.1469694267063413,
+          "test28_head_downward_pitch_degrees": 3.428649010177738,
+          "book_center_world_m": [
+            0.3051230013370514,
+            -0.3453560173511505,
+            1.0878816843032837
+          ]
+        },
+        {
+          "time": 0.4,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.9773617768393916,
+          "test28_head_downward_pitch_degrees": 3.5949641491962296,
+          "book_center_world_m": [
+            0.32127681374549866,
+            -0.3373183310031891,
+            1.085212230682373
+          ]
+        },
+        {
+          "time": 0.4333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.6300600248354786,
+          "test28_head_downward_pitch_degrees": 3.9407780069620224,
+          "book_center_world_m": [
+            0.3408765494823456,
+            -0.32806193828582764,
+            1.080381155014038
+          ]
+        },
+        {
+          "time": 0.4666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.103551897223928,
+          "test28_head_downward_pitch_degrees": 4.466772463815526,
+          "book_center_world_m": [
+            0.3631375730037689,
+            -0.31760406494140625,
+            1.0732028484344482
+          ]
+        },
+        {
+          "time": 0.5,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -0.439707995186105,
+          "test28_head_downward_pitch_degrees": 5.1235637342740565,
+          "book_center_world_m": [
+            0.3870185315608978,
+            -0.30590787529945374,
+            1.064033031463623
+          ]
+        },
+        {
+          "time": 0.5333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 0.32472429375582257,
+          "test28_head_downward_pitch_degrees": 5.883690563857696,
+          "book_center_world_m": [
+            0.41160181164741516,
+            -0.2931971848011017,
+            1.053026556968689
+          ]
+        },
+        {
+          "time": 0.5666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 1.1261401439688836,
+          "test28_head_downward_pitch_degrees": 6.686023802830406,
+          "book_center_world_m": [
+            0.4360849857330322,
+            -0.2797461450099945,
+            1.040814995765686
+          ]
+        },
+        {
+          "time": 0.6,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 1.908883658428407,
+          "test28_head_downward_pitch_degrees": 7.460381871469985,
+          "book_center_world_m": [
+            0.4589093029499054,
+            -0.26657184958457947,
+            1.0281881093978882
+          ]
+        },
+        {
+          "time": 0.6333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 2.6446726747602987,
+          "test28_head_downward_pitch_degrees": 8.194672258430733,
+          "book_center_world_m": [
+            0.4797717034816742,
+            -0.25395166873931885,
+            1.0153882503509521
+          ]
+        },
+        {
+          "time": 0.6666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 3.4033116032676056,
+          "test28_head_downward_pitch_degrees": 8.949550628073608,
+          "book_center_world_m": [
+            0.4977227747440338,
+            -0.24371321499347687,
+            1.001758337020874
+          ]
+        },
+        {
+          "time": 0.7,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 4.267892611770433,
+          "test28_head_downward_pitch_degrees": 9.809191003588163,
+          "book_center_world_m": [
+            0.5117771625518799,
+            -0.23796460032463074,
+            0.9866326451301575
+          ]
+        },
+        {
+          "time": 0.7332,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 5.145657960621944,
+          "test28_head_downward_pitch_degrees": 10.686238588956414,
+          "book_center_world_m": [
+            0.521891713142395,
+            -0.23664957284927368,
+            0.9822598695755005
+          ]
+        },
+        {
+          "time": 0.7665,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 5.785270731795927,
+          "test28_head_downward_pitch_degrees": 11.324692968837995,
+          "book_center_world_m": [
+            0.5274343490600586,
+            -0.2385907769203186,
+            0.9802057147026062
+          ]
+        },
+        {
+          "time": 0.8,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 6.113137683903346,
+          "test28_head_downward_pitch_degrees": 11.655561224485597,
+          "book_center_world_m": [
+            0.5291887521743774,
+            -0.24219004809856415,
+            0.9811479449272156
+          ]
+        },
+        {
+          "time": 0.8333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 6.174906837689008,
+          "test28_head_downward_pitch_degrees": 11.715404952383476,
+          "book_center_world_m": [
+            0.5284399390220642,
+            -0.2460079789161682,
+            0.9846234917640686
+          ]
+        },
+        {
+          "time": 0.8666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 5.890120083772388,
+          "test28_head_downward_pitch_degrees": 11.43043780382043,
+          "book_center_world_m": [
+            0.5250744819641113,
+            -0.24944719672203064,
+            0.9913733601570129
+          ]
+        },
+        {
+          "time": 0.9,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 5.3318416360224115,
+          "test28_head_downward_pitch_degrees": 10.877703314490928,
+          "book_center_world_m": [
+            0.5193948149681091,
+            -0.2526925504207611,
+            1.0005296468734741
+          ]
+        },
+        {
+          "time": 0.9333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 4.598345632516203,
+          "test28_head_downward_pitch_degrees": 10.14662336920373,
+          "book_center_world_m": [
+            0.5112163424491882,
+            -0.2565222382545471,
+            1.0111067295074463
+          ]
+        },
+        {
+          "time": 0.9666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 3.7872538645416522,
+          "test28_head_downward_pitch_degrees": 9.336457735214259,
+          "book_center_world_m": [
+            0.5009007453918457,
+            -0.2611760199069977,
+            1.0219756364822388
+          ]
+        },
+        {
+          "time": 1.0,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 2.918180633367984,
+          "test28_head_downward_pitch_degrees": 8.47016755562128,
+          "book_center_world_m": [
+            0.4887310564517975,
+            -0.26640909910202026,
+            1.032796859741211
+          ]
+        },
+        {
+          "time": 1.0333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 1.9652205942991785,
+          "test28_head_downward_pitch_degrees": 7.516610641114509,
+          "book_center_world_m": [
+            0.4750070571899414,
+            -0.2715761959552765,
+            1.0437512397766113
+          ]
+        },
+        {
+          "time": 1.0666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": 0.9799834587636528,
+          "test28_head_downward_pitch_degrees": 6.535447376858532,
+          "book_center_world_m": [
+            0.46005791425704956,
+            -0.2766607701778412,
+            1.053966760635376
+          ]
+        },
+        {
+          "time": 1.1,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -0.013542556674111542,
+          "test28_head_downward_pitch_degrees": 5.545653456203911,
+          "book_center_world_m": [
+            0.44452086091041565,
+            -0.2810932993888855,
+            1.0630015134811401
+          ]
+        },
+        {
+          "time": 1.1333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -0.9486934095293265,
+          "test28_head_downward_pitch_degrees": 4.609766594458544,
+          "book_center_world_m": [
+            0.4287972152233124,
+            -0.28507909178733826,
+            1.0702160596847534
+          ]
+        },
+        {
+          "time": 1.1666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -1.7807378182123903,
+          "test28_head_downward_pitch_degrees": 3.7808601184033486,
+          "book_center_world_m": [
+            0.4131982922554016,
+            -0.2889713943004608,
+            1.0752050876617432
+          ]
+        },
+        {
+          "time": 1.2,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.4832710616895644,
+          "test28_head_downward_pitch_degrees": 3.0795823049957174,
+          "book_center_world_m": [
+            0.398162841796875,
+            -0.29284581542015076,
+            1.0778354406356812
+          ]
+        },
+        {
+          "time": 1.2333,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -2.999546145267093,
+          "test28_head_downward_pitch_degrees": 2.567668326438951,
+          "book_center_world_m": [
+            0.38379761576652527,
+            -0.29730746150016785,
+            1.0775588750839233
+          ]
+        },
+        {
+          "time": 1.2666,
+          "blend": 1.0,
+          "eye_aim_error_degrees": 0.0,
+          "head_downward_pitch_degrees": -3.293457170972825,
+          "test28_head_downward_pitch_degrees": 2.274746394626121,
+          "book_center_world_m": [
+            0.37076759338378906,
+            -0.3023838400840759,
+            1.074160099029541
+          ]
+        }
+      ]
+    }
+  ]
+}

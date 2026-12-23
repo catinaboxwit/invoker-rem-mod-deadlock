@@ -1,0 +1,5 @@
+"""Apply/restore the prepared config only after explicit user approval."""
+import argparse,json,hashlib
+from pathlib import Path
+from runtime_common import ROOT
+parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['apply','restore']);args=parser.parse_args();out=ROOT/'reports/runtime_cloth_config_test';plan=json.loads((out/'plan.json').read_text());target=Path(plan['target']);assert target.resolve()==Path(r'F:\SteamLibrary\steamapps\common\Deadlock\game\citadel\gameinfo.gi').resolve();current=hashlib.sha256(target.read_bytes()).hexdigest();expected=plan['input_sha256'] if args.mode=='apply' else plan['candidate_sha256'];assert current==expected,'Game configuration changed since preparation; refusing to overwrite it';source=out/('gameinfo.cloth-defaults.gi' if args.mode=='apply' else 'gameinfo.before.gi');blob=source.read_bytes();target.write_bytes(blob);assert target.read_bytes()==blob;plan['applied']=args.mode=='apply';(out/'plan.json').write_text(json.dumps(plan,indent=2));print(args.mode.upper(),'cloth config test; all other settings preserved')

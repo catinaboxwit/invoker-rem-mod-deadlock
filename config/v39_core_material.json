@@ -1,0 +1,21 @@
+{
+  "purple_triangles": 1203,
+  "gold_triangles": 3261,
+  "total_triangles": 4464,
+  "original_positions_normals_uvs_skin_unchanged": true,
+  "texture_bytes_unchanged": true,
+  "emissive_only_on_purple_faces": true,
+  "purple_srgb": [
+    178,
+    88,
+    255
+  ],
+  "purple_linear_tint": [
+    0.44520119451622786,
+    0.09758734714186246,
+    1.0
+  ],
+  "self_illumination_scale": 0.65,
+  "gold_original_material": "models/invoker_rem/octarine35/octarine_core.vmat",
+  "core_material": "models/invoker_rem/pages39/octarine_core_purple.vmat"
+}

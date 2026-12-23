@@ -1,0 +1,336 @@
+{
+  "additional_upward_rotation_degrees": 30,
+  "head_local_pitch_axis": [
+    -0.024781010436365897,
+    0.012341776559630677,
+    0.9996167175838472
+  ],
+  "transition_seconds": [
+    0.8,
+    1.2
+  ],
+  "clips": [
+    {
+      "clip": "weapon_to_occ_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.0333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.0666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.1,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.1333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.1666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.2,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.2333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.2666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.3,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.3333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.3666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.4,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.4333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.4666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.5,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.5333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.5666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.6,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.6333,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.6666,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.7,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.7332,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.7665,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.8,
+          "additional_upward_rotation_degrees": 0.0
+        },
+        {
+          "time": 0.8333,
+          "additional_upward_rotation_degrees": 0.5891324653124999
+        },
+        {
+          "time": 0.8666,
+          "additional_upward_rotation_degrees": 2.2180572224999993
+        },
+        {
+          "time": 0.9,
+          "additional_upward_rotation_degrees": 4.687499999999998
+        },
+        {
+          "time": 0.9333,
+          "additional_upward_rotation_degrees": 7.774444652812496
+        },
+        {
+          "time": 0.9666,
+          "additional_upward_rotation_degrees": 11.277430972499998
+        },
+        {
+          "time": 1.0,
+          "additional_upward_rotation_degrees": 14.999999999999993
+        },
+        {
+          "time": 1.0333,
+          "additional_upward_rotation_degrees": 18.711631840312506
+        },
+        {
+          "time": 1.0666,
+          "additional_upward_rotation_degrees": 22.21555472249999
+        },
+        {
+          "time": 1.1,
+          "additional_upward_rotation_degrees": 25.312500000000007
+        },
+        {
+          "time": 1.1333,
+          "additional_upward_rotation_degrees": 27.7756940278125
+        },
+        {
+          "time": 1.1666,
+          "additional_upward_rotation_degrees": 29.4074284725
+        },
+        {
+          "time": 1.2,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.2333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.2666,
+          "additional_upward_rotation_degrees": 30.0
+        }
+      ]
+    },
+    {
+      "clip": "out_of_combat_stand_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.0333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.0666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.1,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.1333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.1666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.2,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.2333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.2666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.3,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.3333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.3666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.4,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.4333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.4666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.5,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.5333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.5666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.6,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.6333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.6666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.7,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.7332,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.7665,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.8,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.8333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.8666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.9,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.9333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 0.9666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.0,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.0333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.0666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.1,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.1333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.1666,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.2,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.2333,
+          "additional_upward_rotation_degrees": 30.0
+        },
+        {
+          "time": 1.2666,
+          "additional_upward_rotation_degrees": 30.0
+        }
+      ]
+    }
+  ]
+}

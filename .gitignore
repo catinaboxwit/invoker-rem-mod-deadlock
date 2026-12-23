@@ -1,0 +1,15 @@
+# Large local-only folders (excluded from lite GitHub mirror)
+assets/
+dist/
+reports/
+staging/
+tools/
+preview/
+
+# Temp / cache / dumps
+*.blend1
+*.pyc
+*.mdmp
+__pycache__/
+.pytest_cache/
+exceptions.txt

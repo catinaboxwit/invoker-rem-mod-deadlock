@@ -1,0 +1,177 @@
+{
+  "original_sleeve_to_port_mapping": {
+    "cape_sleeves_a_0_l": "iv_cloth_sleeve_L_0_0",
+    "cape_sleeves_a_1_l": "iv_cloth_sleeve_L_0_1",
+    "cape_sleeves_a_2_l": "iv_cloth_sleeve_L_0_2",
+    "cape_sleeves_b_0_l": "iv_cloth_sleeve_L_1_0",
+    "cape_sleeves_b_1_l": "iv_cloth_sleeve_L_1_1",
+    "cape_sleeves_b_2_l": "iv_cloth_sleeve_L_1_2",
+    "cape_sleeves_a_0_r": "iv_cloth_sleeve_R_0_0",
+    "cape_sleeves_a_1_r": "iv_cloth_sleeve_R_0_1",
+    "cape_sleeves_a_2_r": "iv_cloth_sleeve_R_0_2",
+    "cape_sleeves_b_0_r": "iv_cloth_sleeve_R_1_0",
+    "cape_sleeves_b_1_r": "iv_cloth_sleeve_R_1_1",
+    "cape_sleeves_b_2_r": "iv_cloth_sleeve_R_1_2"
+  },
+  "chains": [
+    {
+      "name": "persona_sleeve_L_0",
+      "bones": [
+        "iv_cloth_sleeve_L_0_0",
+        "iv_cloth_sleeve_L_0_1",
+        "iv_cloth_sleeve_L_0_2"
+      ],
+      "points_m": [
+        [
+          0.46264544129371643,
+          0.01395671907812357,
+          0.6968052983283997
+        ],
+        [
+          0.4182354807853699,
+          0.024095892906188965,
+          0.5965380668640137
+        ],
+        [
+          0.3748622536659241,
+          0.032243695110082626,
+          0.5106478333473206
+        ]
+      ],
+      "segment_lengths_m": [
+        0.11012976315623191,
+        0.09656477505572619
+      ],
+      "stray_radii_source": [
+        0.0,
+        9.105216638864642,
+        17.08891851351873
+      ]
+    },
+    {
+      "name": "persona_sleeve_L_1",
+      "bones": [
+        "iv_cloth_sleeve_L_1_0",
+        "iv_cloth_sleeve_L_1_1",
+        "iv_cloth_sleeve_L_1_2"
+      ],
+      "points_m": [
+        [
+          0.4114161729812622,
+          0.031086111441254616,
+          0.7194890379905701
+        ],
+        [
+          0.37507304549217224,
+          0.04061675816774368,
+          0.6500741839408875
+        ],
+        [
+          0.34309104084968567,
+          0.04825880378484726,
+          0.5868850946426392
+        ]
+      ],
+      "segment_lengths_m": [
+        0.07893084239320111,
+        0.07123279192964338
+      ],
+      "stray_radii_source": [
+        0.0,
+        6.525778308073201,
+        12.415103625067403
+      ]
+    },
+    {
+      "name": "persona_sleeve_R_0",
+      "bones": [
+        "iv_cloth_sleeve_R_0_0",
+        "iv_cloth_sleeve_R_0_1",
+        "iv_cloth_sleeve_R_0_2"
+      ],
+      "points_m": [
+        [
+          -0.46264809370040894,
+          0.013957812450826168,
+          0.6968117356300354
+        ],
+        [
+          -0.4182412922382355,
+          0.024096211418509483,
+          0.5965450406074524
+        ],
+        [
+          -0.37487080693244934,
+          0.03224329650402069,
+          0.5106555819511414
+        ]
+      ],
+      "segment_lengths_m": [
+        0.11012793176010165,
+        0.0965627934597193
+      ],
+      "stray_radii_source": [
+        0.0,
+        9.105065224223951,
+        17.088603266137316
+      ]
+    },
+    {
+      "name": "persona_sleeve_R_1",
+      "bones": [
+        "iv_cloth_sleeve_R_1_0",
+        "iv_cloth_sleeve_R_1_1",
+        "iv_cloth_sleeve_R_1_2"
+      ],
+      "points_m": [
+        [
+          -0.4114188551902771,
+          0.03108738176524639,
+          0.7194944024085999
+        ],
+        [
+          -0.3750779926776886,
+          0.04061760753393173,
+          0.6500805616378784
+        ],
+        [
+          -0.34309834241867065,
+          0.048259180039167404,
+          0.5868934392929077
+        ]
+      ],
+      "segment_lengths_m": [
+        0.07892885793260457,
+        0.0712299383186179
+      ],
+      "stray_radii_source": [
+        0.0,
+        6.525614238496322,
+        12.414703627019914
+      ]
+    }
+  ],
+  "vertex_count": 1001,
+  "original_fit_correspondence_error_m": 1.341104507446289e-07,
+  "rest_mesh_unchanged": true,
+  "original_vertex_indices_preserved": true,
+  "indexed_correspondence_error_m": 1.341104507446289e-07,
+  "fully_cloth_weighted_vertices": 572,
+  "cloth_weighted_vertices": 853,
+  "original_persona_weights_restored": true,
+  "changed_bind_bones": [
+    "iv_cloth_sleeve_L_0_0",
+    "iv_cloth_sleeve_L_0_1",
+    "iv_cloth_sleeve_L_0_2",
+    "iv_cloth_sleeve_L_1_0",
+    "iv_cloth_sleeve_L_1_1",
+    "iv_cloth_sleeve_L_1_2",
+    "iv_cloth_sleeve_R_0_0",
+    "iv_cloth_sleeve_R_0_1",
+    "iv_cloth_sleeve_R_0_2",
+    "iv_cloth_sleeve_R_1_0",
+    "iv_cloth_sleeve_R_1_1",
+    "iv_cloth_sleeve_R_1_2"
+  ],
+  "other_geometry_and_weights_unchanged": true
+}

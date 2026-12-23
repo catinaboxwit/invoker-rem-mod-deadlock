@@ -1,0 +1,766 @@
+Will use 4 threads concurrently.
+[1/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ap_reminder_01.vsnd_c
+[2/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ap_reminder_02.vsnd_c
+[3/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ap_reminder_03.vsnd_c
+[4/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_close_call_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_close_call_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_close_call_03.vsnd"
+[5/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_congrats_01.vsnd_c
+[6/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_congrats_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_01.vsnd"
+[7/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_congrats_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ap_reminder_03.vsnd"
+[8/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_congrats_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_01.vsnd"
+[9/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_congrats_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_02.vsnd"
+[10/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_end_streak.vsnd_c
+[11/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_interrupt_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_03.vsnd"
+[12/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_high_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_congrats_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_interrupt_04.mp3"
+[13/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_high_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_interrupt_04.vsnd"
+[14/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_mid_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_high_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_high_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_end_streak.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_high_02.vsnd"
+[15/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_mid_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_high_03.vsnd"
+[16/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_mid_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_end_streak.vsnd"
+[17/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_start_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_01.vsnd"
+[18/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_start_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_02.vsnd"
+[19/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_start_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_mid_03.vsnd"
+[20/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_start_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_01.vsnd"
+[21/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_killstreak_start_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_02.vsnd"
+[22/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_03.vsnd"
+[23/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_01_alt_01.vsnd_c
+[24/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_02_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_killstreak_start_05.vsnd"
+[25/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_01_alt_01.mp3"
+[26/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_01_alt_01.vsnd"
+[27/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_03_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_03.vsnd"
+[28/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_03_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_03_alt_01.vsnd"
+[29/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_04_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_02_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_02.vsnd"
+[30/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_02_alt_01.vsnd"
+[31/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_04_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_04_alt_01.vsnd"
+[32/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05_alt_02.vsnd_c
+[33/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05_alt_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_02.vsnd"
+[34/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05_alt_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05.vsnd"
+[35/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_05_alt_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_01.vsnd"
+[36/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_06.vsnd_c
+[37/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_04.vsnd"
+[38/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_05_alt_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_06.vsnd"
+[39/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_09.vsnd_c
+[40/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_kill_anyhero_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_07.vsnd"
+[41/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_low_health_warning.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_08.vsnd"
+[42/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_chessmaster_familiar_convo01_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_low_health_warning.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_09.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_10.mp3"
+[43/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_astro_convo01_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_kill_anyhero_10.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_low_health_warning.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_chessmaster_familiar_convo01_02.mp3"
+[44/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_atlas_convo01_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_chessmaster_familiar_convo01_02.vsnd"
+[45/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_atlas_convo02_02.vsnd_c
+[46/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_astro_convo01_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_astro_convo01_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_astro_convo01_02.vsnd"
+[47/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_dynamo_convo01_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_atlas_convo02_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_atlas_convo02_02.vsnd"
+[48/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_fencer_convo03_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_dynamo_convo01_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_atlas_convo01_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_fencer_convo03_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_astro_convo01_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_dynamo_convo01_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_atlas_convo01_07.vsnd"
+[49/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_gigawatt_convo03_02.vsnd_c
+[50/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_gigawatt_convo03_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_fencer_convo03_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_astro_convo01_04.vsnd"
+[51/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_necro_convo02_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_gigawatt_convo03_04.mp3"
+[52/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_necro_convo03_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_gigawatt_convo03_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_necro_convo02_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_gigawatt_convo03_02.mp3"
+[53/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_priest_convo01_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_necro_convo02_07.vsnd"
+[54/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_unicorn_convo01_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_gigawatt_convo03_02.vsnd"
+[55/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_unicorn_convo01_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_priest_convo01_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo01_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo01_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_priest_convo01_02.vsnd"
+[56/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_unicorn_convo03_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_necro_convo03_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo01_03.vsnd"
+[57/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_familiar_wraith_convo03_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo01_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_necro_convo03_05.vsnd"
+[58/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_match_start_ratking_familiar_convo01_05.vsnd_c
+[59/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_melee_kill_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_ratking_familiar_convo01_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo03_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_wraith_convo03_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_unicorn_convo03_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_01.vsnd"
+[60/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_melee_kill_02.vsnd_c
+[61/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_melee_kill_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_familiar_wraith_convo03_03.vsnd"
+[62/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_melee_kill_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_match_start_ratking_familiar_convo01_05.vsnd"
+[63/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_melee_kill_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_03.vsnd"
+[64/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_01.vsnd_c
+[65/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_melee_kill_05.vsnd"
+[66/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_03.vsnd_c
+[67/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_01.vsnd"
+[68/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_02.vsnd"
+[69/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_04.vsnd"
+[70/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_06.vsnd"
+[71/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_big_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_05.vsnd"
+[72/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_07.mp3"
+[73/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_07.vsnd"
+[74/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_03.vsnd"
+[75/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_02.vsnd"
+[76/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_01.vsnd"
+[77/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_big_08.vsnd"
+[78/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_death_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_04.vsnd"
+[79/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_06.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_death_07.vsnd"
+[80/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_03.vsnd_c
+[81/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_02.vsnd_c
+[82/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_01.vsnd"
+[83/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_03.mp3"
+[84/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_03.vsnd"
+[85/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_06.vsnd"
+[86/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_08.vsnd_c
+[87/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pain_small_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_07.vsnd"
+[88/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_parry_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_08.vsnd"
+[89/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_parry_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_04.vsnd"
+[90/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_parry_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pain_small_09.vsnd"
+[91/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pick_up_gold_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_01.vsnd"
+[92/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pick_up_gold_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_parry_02.vsnd"
+[93/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pick_up_gold_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_02.mp3"
+[94/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pick_up_gold_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_01.vsnd"
+[95/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_pick_up_gold_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_02.vsnd"
+[96/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_ability1_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_03.vsnd"
+[97/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_ability2_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_05.vsnd"
+[98/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_ability3_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability1_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability2_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability1_not_ready.vsnd"
+[99/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_ability4_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability3_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_pick_up_gold_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability2_not_ready.vsnd"
+[100/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_affermative_01.vsnd_c
+[101/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_affermative_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability4_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability3_not_ready.vsnd"
+[102/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_attack_enemy.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_ability4_not_ready.vsnd"
+[103/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_disarm_hex_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_affermative_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_affermative_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_affermative_03.vsnd"
+[104/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_focus_lens_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_affermative_01.vsnd"
+[105/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_glitch_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_attack_enemy.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_disarm_hex_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_attack_enemy.vsnd"
+[106/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_going_in.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_glitch_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_focus_lens_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_going_in.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_glitch_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_focus_lens_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_disarm_hex_not_ready.vsnd"
+[107/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_going_in_01.vsnd_c
+[108/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_health_nova_not_ready.vsnd_c
+[109/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_item_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_going_in_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_going_in_01.vsnd"
+[110/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_kncokdown_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_going_in.vsnd"
+[111/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_negative_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_health_nova_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_health_nova_not_ready.vsnd"
+[112/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_on_way.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_negative_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_kncokdown_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_negative_01.vsnd"
+[113/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_refresher_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_kncokdown_not_ready.vsnd"
+[114/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_rescue_beam_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_on_way.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_on_way.vsnd"
+[115/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_rupture_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_refresher_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_item_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_refresher_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_rescue_beam_not_ready.mp3"
+[116/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_silence_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_item_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_rupture_not_ready.mp3"
+[117/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_slowing_hex_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_rescue_beam_not_ready.vsnd"
+[118/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_sorry_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_rupture_not_ready.vsnd"
+[119/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_stim_pack_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_silence_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_sorry_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_slowing_hex_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_sorry_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_silence_not_ready.vsnd"
+[120/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_thank_you_01.vsnd_c
+[121/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_use_warp_stone.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_stim_pack_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_stim_pack_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_slowing_hex_not_ready.vsnd"
+[122/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_vortex_web_not_ready.vsnd_c
+[123/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_wait.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_thank_you_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_use_warp_stone.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_thank_you_01.vsnd"
+[124/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_warp_stone_not_ready.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_use_warp_stone.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_vortex_web_not_ready.mp3"
+[125/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_ping_with_you.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_wait.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_vortex_web_not_ready.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_wait.vsnd"
+[126/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_revenge_kill.vsnd_c
+[127/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_with_you.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_warp_stone_not_ready.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_with_you.vsnd"
+[128/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_ping_warp_stone_not_ready.vsnd"
+[129/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_revenge_kill.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_revenge_kill.vsnd"
+[130/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_01.vsnd"
+[131/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_02.vsnd"
+[132/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_05_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_03.vsnd"
+[133/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_05_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_04.vsnd"
+[134/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_05_alt_01.vsnd"
+[135/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_05.vsnd"
+[136/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_select_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_06.vsnd"
+[137/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t1_shop_reminder_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_07.vsnd"
+[138/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t1_shop_reminder_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_08.vsnd"
+[139/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t1_shop_reminder_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_01.vsnd"
+[140/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t2_shop_reminder_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_10.mp3"
+[141/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t2_shop_reminder_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_select_10.vsnd"
+[142/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t2_shop_reminder_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t1_shop_reminder_03.vsnd"
+[143/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t3_shop_reminder_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_01.vsnd"
+[144/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t3_shop_reminder_02.vsnd_c
+[145/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t3_shop_reminder_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t2_shop_reminder_03.vsnd"
+[146/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t4_shop_reminder_01.vsnd_c
+[147/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t4_shop_reminder_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_02.vsnd"
+[148/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_t4_shop_reminder_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_01.vsnd"
+[149/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t3_shop_reminder_03.vsnd"
+[150/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04.vsnd"
+[151/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_04_alt_01.vsnd_c
+[152/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_04_alt_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_03.vsnd"
+[153/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_04_alt_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_t4_shop_reminder_03.vsnd"
+[154/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_04_alt_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_02.vsnd"
+[155/255] --- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_01.vsnd"
+C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_04.mp3"
+[156/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_08.vsnd_c
+[157/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_unselect_08_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_04_alt_04.vsnd"
+[158/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_08_alt_01.mp3"
+[159/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_05.vsnd"
+[160/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_08.vsnd"
+[161/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_unselect_08_alt_01.vsnd"
+[162/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_02.mp3"
+[163/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_04.vsnd"
+[164/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_02.vsnd"
+[165/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_07.mp3"
+[166/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_06.vsnd"
+[167/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power1_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_07.vsnd"
+[168/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_08.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_09.mp3"
+[169/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_09.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_10.mp3"
+[170/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power1_10.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_02.mp3"
+[171/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_04.vsnd_c
+[172/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_02.vsnd"
+[173/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_03.vsnd"
+[174/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_04.vsnd"
+[175/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_07.vsnd"
+[176/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_09.vsnd_c
+[177/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power2_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_08.vsnd"
+[178/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_09.vsnd"
+[179/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_10.vsnd"
+[180/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power2_06.vsnd"
+[181/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_02.vsnd"
+[182/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_06.vsnd_c
+[183/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_03.vsnd"
+[184/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_04.vsnd"
+[185/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_06.vsnd"
+[186/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_07.vsnd"
+[187/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power3_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_05.vsnd"
+[188/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_08.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_09.vsnd"
+[189/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_02.vsnd_c
+[190/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_02_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power3_10.vsnd"
+[191/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_02_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_01.vsnd"
+[192/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_02.vsnd"
+[193/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_02_alt_01.vsnd"
+[194/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_03.vsnd"
+[195/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_06.vsnd"
+[196/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_05.vsnd"
+[197/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_04.vsnd"
+[198/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_upgrade_power4_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_07.vsnd"
+[199/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_ice_blast_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_08.vsnd"
+[200/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_ice_blast_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_09.vsnd"
+[201/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_ice_blast_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_upgrade_power4_10.vsnd"
+[202/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_01.vsnd_c
+[203/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_01_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_02.vsnd"
+[204/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_01_alt_02.vsnd_c
+[205/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_ice_blast_03.vsnd"
+[206/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01_alt_01.vsnd"
+[207/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_03_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01_alt_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_03.mp3"
+[208/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_01_alt_02.vsnd"
+[209/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_04_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_03_alt_01.mp3"
+[210/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_04.vsnd"
+[211/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_03_alt_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_04_alt_01.mp3"
+[212/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_05.vsnd"
+[213/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_04_alt_01.vsnd"
+[214/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_06.vsnd"
+[215/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power1_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_08.vsnd"
+[216/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_07.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_09.vsnd"
+[217/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_01_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_10.mp3"
+[218/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power1_10.vsnd"
+[219/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_01.vsnd"
+[220/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_02.vsnd"
+[221/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_01_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_03.vsnd"
+[222/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_01_alt_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_04.vsnd"
+[223/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_07.vsnd_c
+[224/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_05.vsnd"
+[225/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_06.vsnd"
+[226/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power2_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_08.vsnd"
+[227/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_07.vsnd"
+[228/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_09.vsnd"
+[229/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power2_10.vsnd"
+[230/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_01.vsnd"
+[231/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_02.vsnd"
+[232/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_03.vsnd"
+[233/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_06.vsnd"
+[234/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_07.mp3"
+[235/255] --- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_08.mp3"
+C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power3_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_08.vsnd"
+[236/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_07.vsnd"
+[237/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_09.vsnd"
+[238/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_10.mp3"
+[239/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_03_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_02.vsnd"
+[240/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_03_alt_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power3_10.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03.mp3"
+[241/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_03_alt_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03.vsnd"
+[242/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_02.mp3"
+[243/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_04_alt_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_03_alt_02.vsnd"
+[244/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_04.vsnd"
+[245/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_06.vsnd_c
+[246/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_07.vsnd"
+[247/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_05.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_06.vsnd"
+[248/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_09.vsnd_c
+[249/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_power4_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_04_alt_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_04_alt_01.vsnd"
+[250/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_shadow_weave_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_09.vsnd"
+[251/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_shadow_weave_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_08.vsnd"
+[252/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_shadow_weave_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_power4_10.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_03.mp3"
+[253/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_silencer_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_01.mp3"
+[254/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_silencer_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_03.vsnd"
+[255/255] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\rem\familiar_use_silencer_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_shadow_weave_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\rem\familiar_use_silencer_01.vsnd"

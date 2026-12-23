@@ -1,0 +1,106 @@
+Will use 4 threads concurrently.
+[1/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_03.vsnd_c
+[2/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_01.vsnd_c
+[3/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_04.vsnd_c
+[4/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_03.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_04.vsnd"
+[5/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_05.vsnd_c
+[6/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_01.vsnd"
+[7/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_02.vsnd"
+[8/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_06.vsnd"
+[9/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_05.vsnd"
+[10/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_08.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_09.mp3"
+[11/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_11.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_07.vsnd"
+[12/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_12.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_09.vsnd"
+[13/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_13.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_10.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_11.mp3"
+[14/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_11.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_12.mp3"
+[15/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_15.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_12.vsnd"
+[16/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_16.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_13.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_13.vsnd"
+[17/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_15.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_16.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_14.vsnd"
+[18/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_01.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_15.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_16.vsnd"
+[19/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_05.vsnd_c
+[20/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_02.mp3"
+[21/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_05.mp3"
+[22/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_05.vsnd"
+[23/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_06.vsnd"
+[24/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_04.vsnd"
+[25/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_attack_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_08.vsnd"
+[26/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_03.vsnd"
+[27/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_07.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_attack_09.vsnd"
+[28/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_01.vsnd"
+[29/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_03.mp3"
+[30/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_03.vsnd"
+[31/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_06.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_05.vsnd"
+[32/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_08.vsnd_c
+[33/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_02.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_04.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_08.mp3"
+[34/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_08.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_07.vsnd"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_10.vsnd"
+[35/35] C:\dev\invoker-rem-mod\tests\voice_full_test20\reference_helper\familiar_helper_emote_scared_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_full_test20\audio\original_helper\familiar_helper_emote_scared_09.vsnd"

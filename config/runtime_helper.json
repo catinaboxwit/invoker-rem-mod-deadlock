@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "npc",
+    "source": "models/abilities/familiar/familiar_helper_npc.vmdl",
+    "override": "models/abilities/familiar/familiar_helper_npc.vmdl_c",
+    "hidden": false
+  },
+  {
+    "variant": "attached",
+    "source": "models/abilities/familiar/familiar_helper_attached.vmdl",
+    "override": "models/abilities/familiar/familiar_helper_attached.vmdl_c",
+    "hidden": true
+  },
+  {
+    "variant": "ui",
+    "source": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+    "override": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl_c",
+    "hidden": false
+  }
+]

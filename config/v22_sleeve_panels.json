@@ -1,0 +1,519 @@
+{
+  "new_frames": [
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_L_0_1",
+      "cloth_node_root_bone": "iv_cloth_sleeve_L_0_1",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_L_0_1",
+      "node_base_x1": "iv_cloth_sleeve_L_0_2",
+      "node_base_y0": "iv_cloth_sleeve_L_0_1",
+      "node_base_y1": "iv_cloth_sleeve_L_1_1",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.28,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_L_0_2",
+      "cloth_node_root_bone": "iv_cloth_sleeve_L_0_2",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_L_0_2",
+      "node_base_x1": "iv_cloth_sleeve_L_0_1",
+      "node_base_y0": "iv_cloth_sleeve_L_0_2",
+      "node_base_y1": "iv_cloth_sleeve_L_1_2",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.2,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_L_1_1",
+      "cloth_node_root_bone": "iv_cloth_sleeve_L_1_1",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_L_1_1",
+      "node_base_x1": "iv_cloth_sleeve_L_1_2",
+      "node_base_y0": "iv_cloth_sleeve_L_1_1",
+      "node_base_y1": "iv_cloth_sleeve_L_0_1",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.28,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_L_1_2",
+      "cloth_node_root_bone": "iv_cloth_sleeve_L_1_2",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_L_1_2",
+      "node_base_x1": "iv_cloth_sleeve_L_1_1",
+      "node_base_y0": "iv_cloth_sleeve_L_1_2",
+      "node_base_y1": "iv_cloth_sleeve_L_0_2",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.2,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_R_0_1",
+      "cloth_node_root_bone": "iv_cloth_sleeve_R_0_1",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_R_0_1",
+      "node_base_x1": "iv_cloth_sleeve_R_0_2",
+      "node_base_y0": "iv_cloth_sleeve_R_0_1",
+      "node_base_y1": "iv_cloth_sleeve_R_1_1",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.28,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_R_0_2",
+      "cloth_node_root_bone": "iv_cloth_sleeve_R_0_2",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_R_0_2",
+      "node_base_x1": "iv_cloth_sleeve_R_0_1",
+      "node_base_y0": "iv_cloth_sleeve_R_0_2",
+      "node_base_y1": "iv_cloth_sleeve_R_1_2",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.2,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_R_1_1",
+      "cloth_node_root_bone": "iv_cloth_sleeve_R_1_1",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_R_1_1",
+      "node_base_x1": "iv_cloth_sleeve_R_1_2",
+      "node_base_y0": "iv_cloth_sleeve_R_1_1",
+      "node_base_y1": "iv_cloth_sleeve_R_0_1",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.28,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    },
+    {
+      "_class": "ClothNode",
+      "name": "cuff_panel_frame_iv_cloth_sleeve_R_1_2",
+      "cloth_node_root_bone": "iv_cloth_sleeve_R_1_2",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transform_alignment": 3,
+      "node_base_x0": "iv_cloth_sleeve_R_1_2",
+      "node_base_x1": "iv_cloth_sleeve_R_1_1",
+      "node_base_y0": "iv_cloth_sleeve_R_1_2",
+      "node_base_y1": "iv_cloth_sleeve_R_0_2",
+      "allow_rotation": true,
+      "is_static_node": false,
+      "goal_strength": 0.2,
+      "goal_damping": 0.0,
+      "gravity_z": 1.0,
+      "mass": 1.0,
+      "has_world_collision": false,
+      "collision_radius": 0.3
+    }
+  ],
+  "new_springs": [
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_width_L_1",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.673077550395166,
+      "max_length": 2.8958340129280966
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_width_L_2",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_2",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.1797517517000085,
+      "max_length": 3.444731064341676
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_L_0_0",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_0_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 4.2057429949179,
+      "max_length": 4.465892046149936
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_L_0_1",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_L_0_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.687709902358103,
+      "max_length": 3.9158156695142745
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_span_L_0",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_0_2",
+      "stiffness": 0.65,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 7.158746315713825,
+      "max_length": 8.46033655493452
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_L_1_0",
+      "cloth_node_0": "iv_cloth_sleeve_L_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.0142881299560633,
+      "max_length": 3.200738942118294
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_L_1_1",
+      "cloth_node_0": "iv_cloth_sleeve_L_1_1",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.720307366084325,
+      "max_length": 2.888573801099851
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_span_L_1",
+      "cloth_node_0": "iv_cloth_sleeve_L_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_2",
+      "stiffness": 0.65,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 5.202278940860295,
+      "max_length": 6.148147839198531
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_L_0_a",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.803624434149118,
+      "max_length": 4.289193510849006
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_L_0_b",
+      "cloth_node_0": "iv_cloth_sleeve_L_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_L_0_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 4.564483942175323,
+      "max_length": 5.147184019899833
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_L_1_a",
+      "cloth_node_0": "iv_cloth_sleeve_L_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_L_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.942931897928912,
+      "max_length": 3.318625331707071
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_L_1_b",
+      "cloth_node_0": "iv_cloth_sleeve_L_1_1",
+      "cloth_node_1": "iv_cloth_sleeve_L_0_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 5.16917472183355,
+      "max_length": 5.829069367174005
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_width_R_1",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.67308511996343,
+      "max_length": 2.895842213293716
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_width_R_2",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_2",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.17979560638437,
+      "max_length": 3.444778573583068
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_R_0_0",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_0_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 4.205672971817367,
+      "max_length": 4.465817691723596
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_R_0_1",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_R_0_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.6876342420815864,
+      "max_length": 3.9157353292206536
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_span_R_0",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_0_2",
+      "stiffness": 0.65,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 7.158613959228657,
+      "max_length": 8.460180133633868
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_R_1_0",
+      "cloth_node_0": "iv_cloth_sleeve_R_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.0142123316024407,
+      "max_length": 3.200658455206715
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_edge_R_1_1",
+      "cloth_node_0": "iv_cloth_sleeve_R_1_1",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.7201984260532,
+      "max_length": 2.8884581225100994
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_span_R_1",
+      "cloth_node_0": "iv_cloth_sleeve_R_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_2",
+      "stiffness": 0.65,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 5.2021113941837065,
+      "max_length": 6.147949829489835
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_R_0_a",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 3.8035507349579767,
+      "max_length": 4.2891104032504845
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_R_0_b",
+      "cloth_node_0": "iv_cloth_sleeve_R_1_0",
+      "cloth_node_1": "iv_cloth_sleeve_R_0_1",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 4.5644329724012165,
+      "max_length": 5.147126543346054
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_R_1_a",
+      "cloth_node_0": "iv_cloth_sleeve_R_0_1",
+      "cloth_node_1": "iv_cloth_sleeve_R_1_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 2.942874278620902,
+      "max_length": 3.3185603567427195
+    },
+    {
+      "_class": "ClothSpring",
+      "name": "cuff_diagonal_R_1_b",
+      "cloth_node_0": "iv_cloth_sleeve_R_1_1",
+      "cloth_node_1": "iv_cloth_sleeve_R_0_2",
+      "stiffness": 0.85,
+      "enable_advanced_parameters": true,
+      "is_length_explicit": true,
+      "min_length": 5.169126647913802,
+      "max_length": 5.8290151561581185
+    }
+  ],
+  "independent_sleeve_tube_extrusion_removed": true,
+  "original_sleeve_weights_and_geometry_preserved": true,
+  "neck_and_other_garment_sources_preserved": true,
+  "effective_station_mass_preserved": true,
+  "mass_calibration_max_relative_error": 0.0005823356962000314,
+  "expected_inverse_masses": {
+    "iv_cloth_sleeve_L_0_1": 0.0010167692625104416,
+    "iv_cloth_sleeve_L_0_2": 0.000481227388949072,
+    "iv_cloth_sleeve_L_1_1": 0.0013247172360701285,
+    "iv_cloth_sleeve_L_1_2": 0.0006181779912567305,
+    "iv_cloth_sleeve_R_0_1": 0.0011399625773797684,
+    "iv_cloth_sleeve_R_0_2": 0.0005363123138046401,
+    "iv_cloth_sleeve_R_1_1": 0.001538288307674358,
+    "iv_cloth_sleeve_R_1_2": 0.000711240616540619
+  },
+  "actual_inverse_masses": {
+    "iv_cloth_sleeve_L_0_1": 0.001017,
+    "iv_cloth_sleeve_L_0_2": 0.000481,
+    "iv_cloth_sleeve_L_1_1": 0.001325,
+    "iv_cloth_sleeve_L_1_2": 0.000618,
+    "iv_cloth_sleeve_R_0_1": 0.00114,
+    "iv_cloth_sleeve_R_0_2": 0.000536,
+    "iv_cloth_sleeve_R_1_1": 0.001538,
+    "iv_cloth_sleeve_R_1_2": 0.000711
+  }
+}

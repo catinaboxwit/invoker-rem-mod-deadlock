@@ -1,0 +1,4320 @@
+{
+  "belt_end_triangles": 162,
+  "belt_end_source_positions": 198,
+  "belt_end_clearance_max_shift_m": 0.10367674492491978,
+  "belt_end_pose_fit_samples": [
+    [
+      "weapon_stand_idle",
+      0.0
+    ],
+    [
+      "weapon_stand_idle",
+      0.6333500146865845
+    ],
+    [
+      "weapon_stand_idle",
+      1.266700029373169
+    ],
+    [
+      "weapon_run_n",
+      0.0
+    ],
+    [
+      "weapon_run_n",
+      0.30000001192092896
+    ],
+    [
+      "weapon_run_n",
+      0.6000000238418579
+    ],
+    [
+      "weapon_run_s",
+      0.0
+    ],
+    [
+      "weapon_run_s",
+      0.30000001192092896
+    ],
+    [
+      "weapon_run_s",
+      0.6000000238418579
+    ],
+    [
+      "weapon_run_e",
+      0.0
+    ],
+    [
+      "weapon_run_e",
+      0.30000001192092896
+    ],
+    [
+      "weapon_run_e",
+      0.6000000238418579
+    ],
+    [
+      "weapon_run_w",
+      0.0
+    ],
+    [
+      "weapon_run_w",
+      0.30000001192092896
+    ],
+    [
+      "weapon_run_w",
+      0.6000000238418579
+    ],
+    [
+      "weapon_crouch_idle",
+      0.0
+    ],
+    [
+      "weapon_crouch_idle",
+      0.6333500146865845
+    ],
+    [
+      "weapon_crouch_idle",
+      1.266700029373169
+    ],
+    [
+      "ability_stand_cast",
+      0.0
+    ],
+    [
+      "ability_stand_cast",
+      0.31665000319480896
+    ],
+    [
+      "ability_stand_cast",
+      0.6333000063896179
+    ],
+    [
+      "out_of_combat_stand_idle",
+      0.0
+    ],
+    [
+      "out_of_combat_stand_idle",
+      0.6333500146865845
+    ],
+    [
+      "out_of_combat_stand_idle",
+      1.266700029373169
+    ]
+  ],
+  "upper_cape_constrained_to_shoulder": [
+    "iv_cape_surface49_020",
+    "iv_cape_surface49_021",
+    "iv_cape_surface49_022",
+    "iv_cape_surface49_023",
+    "iv_cape_surface49_024",
+    "iv_cape_surface49_025",
+    "iv_cape_surface49_026",
+    "iv_cape_surface49_027",
+    "iv_cape_surface49_048",
+    "iv_cape_surface49_049",
+    "iv_cape_surface49_050",
+    "iv_cape_surface49_051",
+    "iv_cape_surface49_052",
+    "iv_cape_surface49_053",
+    "iv_cape_surface49_054",
+    "iv_cape_surface49_055",
+    "iv_cape_surface49_072",
+    "iv_cape_surface49_073",
+    "iv_cape_surface49_074",
+    "iv_cape_surface49_075",
+    "iv_cape_surface49_076",
+    "iv_cape_surface49_077",
+    "iv_cape_surface49_078",
+    "iv_cape_surface49_079",
+    "iv_cape_surface49_080",
+    "iv_cape_surface49_081",
+    "iv_cape_surface49_082",
+    "iv_cape_surface49_083",
+    "iv_cape_surface49_084",
+    "iv_cape_surface49_085",
+    "iv_cape_surface49_086",
+    "iv_cape_surface49_087",
+    "iv_cape_surface49_118",
+    "iv_cape_surface49_120",
+    "iv_cape_surface49_121",
+    "iv_cape_surface49_125",
+    "iv_cape_surface49_126",
+    "iv_cape_surface49_127",
+    "iv_cape_surface49_128",
+    "iv_cape_surface49_129",
+    "iv_cape_surface49_130",
+    "iv_cape_surface49_131",
+    "iv_cape_surface49_132",
+    "iv_cape_surface49_133",
+    "iv_cape_surface49_134",
+    "iv_cape_surface49_135",
+    "iv_cape_surface49_166",
+    "iv_cape_surface49_169",
+    "iv_cape_surface49_170",
+    "iv_cape_surface49_173",
+    "iv_cape_surface49_174",
+    "iv_cape_surface49_175",
+    "iv_cape_surface49_176",
+    "iv_cape_surface49_177",
+    "iv_cape_surface49_178",
+    "iv_cape_surface49_179",
+    "iv_cape_surface49_180",
+    "iv_cape_surface49_181",
+    "iv_cape_surface49_182",
+    "iv_cape_surface49_183",
+    "iv_cape_surface49_184",
+    "iv_cape_surface49_185",
+    "iv_cape_surface49_186",
+    "iv_cape_surface49_187",
+    "iv_cape_surface49_188",
+    "iv_cape_surface49_189",
+    "iv_cape_surface49_190",
+    "iv_cape_surface49_191",
+    "iv_cape_surface49_192",
+    "iv_cape_surface49_193",
+    "iv_cape_surface49_195",
+    "iv_cape_surface49_196",
+    "iv_cape_surface49_198",
+    "iv_cape_surface49_199",
+    "iv_cape_surface49_232",
+    "iv_cape_surface49_233",
+    "iv_cape_surface49_234",
+    "iv_cape_surface49_235",
+    "iv_cape_surface49_236",
+    "iv_cape_surface49_237",
+    "iv_cape_surface49_238",
+    "iv_cape_surface49_239",
+    "iv_cape_surface49_240",
+    "iv_cape_surface49_241",
+    "iv_cape_surface49_243",
+    "iv_cape_surface49_244",
+    "iv_cape_surface49_246",
+    "iv_cape_surface49_247"
+  ],
+  "shoulder_drape_vertices_removed_from_sparse_cape_drivers": 0,
+  "guard_count": 93,
+  "guard_layer": 8,
+  "guards": [
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_00",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.6326536123176343,
+        -6.644892489086163,
+        0.5709126862445928
+      ],
+      "point1": [
+        3.6326536123176343,
+        -6.644892489086163,
+        0.5710126862445928
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_01",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.9672911260288903,
+        -6.275345187103536,
+        0.8478905803420336
+      ],
+      "point1": [
+        3.9672911260288903,
+        -6.275345187103536,
+        0.8479905803420336
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_02",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.779428380543958,
+        -5.686947323022473,
+        1.797833495857392
+      ],
+      "point1": [
+        3.779428380543958,
+        -5.686947323022473,
+        1.797933495857392
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_03",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.206168573597023,
+        -5.174195124377217,
+        2.1557733508134067
+      ],
+      "point1": [
+        3.206168573597023,
+        -5.174195124377217,
+        2.155873350813407
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_04",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.104573214122261,
+        -5.324401968784472,
+        3.0017738992328873
+      ],
+      "point1": [
+        3.104573214122261,
+        -5.324401968784472,
+        3.0018738992328875
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_05",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.6562952793482157,
+        -5.371200056134955,
+        3.307105965485914
+      ],
+      "point1": [
+        2.6562952793482157,
+        -5.371200056134955,
+        3.307205965485914
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_06",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.456871050093615,
+        -4.964195533066382,
+        0.9037109945444721
+      ],
+      "point1": [
+        3.456871050093615,
+        -4.964195533066382,
+        0.9038109945444721
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_07",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.9420110470216105,
+        -5.20040074035644,
+        0.48872699934400277
+      ],
+      "point1": [
+        2.9420110470216105,
+        -5.20040074035644,
+        0.48882699934400275
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_08",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.459873176200376,
+        -4.093399051062453,
+        0.43471506113829056
+      ],
+      "point1": [
+        2.459873176200376,
+        -4.093399051062453,
+        0.43481506113829055
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_09",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.91985210535385,
+        -3.8207011884949487,
+        0.7982349456420587
+      ],
+      "point1": [
+        2.91985210535385,
+        -3.8207011884949487,
+        0.7983349456420586
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_10",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.7566695061026916,
+        -2.509094565127993,
+        0.3745213054688609
+      ],
+      "point1": [
+        1.7566695061026916,
+        -2.509094565127993,
+        0.3746213054688609
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_11",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.724337146109713,
+        -4.479232772460613,
+        3.054059479376389
+      ],
+      "point1": [
+        2.724337146109713,
+        -4.479232772460613,
+        3.054159479376389
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_12",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.3975055645291476,
+        -4.578759665167086,
+        3.157887214608569
+      ],
+      "point1": [
+        2.3975055645291476,
+        -4.578759665167086,
+        3.157987214608569
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_13",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.0554390697839775,
+        -2.106110503845964,
+        1.143653245009715
+      ],
+      "point1": [
+        2.0554390697839775,
+        -2.106110503845964,
+        1.143753245009715
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_14",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.7421750448626536,
+        -3.5483876206110687,
+        1.8994465898689372
+      ],
+      "point1": [
+        2.7421750448626536,
+        -3.5483876206110687,
+        1.8995465898689372
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_15",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.635507334402714,
+        -6.116234015476767,
+        0.3540135164082153
+      ],
+      "point1": [
+        3.635507334402714,
+        -6.116234015476767,
+        0.3541135164082153
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_16",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.251275562785217,
+        -3.4587750013208285,
+        2.859504217737824
+      ],
+      "point1": [
+        2.251275562785217,
+        -3.4587750013208285,
+        2.8596042177378242
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_17",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.9468028518570948,
+        -3.567456088878391,
+        2.910147923421239
+      ],
+      "point1": [
+        1.9468028518570948,
+        -3.567456088878391,
+        2.910247923421239
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_18",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.589220797446739,
+        -1.9841676356712339,
+        2.5927700055923992
+      ],
+      "point1": [
+        1.589220797446739,
+        -1.9841676356712339,
+        2.5928700055923994
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_19",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.3323815168174327,
+        -2.0820740936411726,
+        2.687001422678598
+      ],
+      "point1": [
+        1.3323815168174327,
+        -2.0820740936411726,
+        2.687101422678598
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_20",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.175028988617564,
+        -5.996730624022409,
+        2.3690410897276615
+      ],
+      "point1": [
+        3.175028988617564,
+        -5.996730624022409,
+        2.3691410897276617
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_21",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.5702609331420403,
+        -3.860966848630222,
+        0.2952689239487855
+      ],
+      "point1": [
+        2.5702609331420403,
+        -3.860966848630222,
+        0.2953689239487855
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_22",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.4012152526728485,
+        -6.00372095969243,
+        1.4593460019006028
+      ],
+      "point1": [
+        3.4012152526728485,
+        -6.00372095969243,
+        1.4594460019006028
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_23",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.1250279996058317,
+        -4.004596915718645,
+        2.1604032268770537
+      ],
+      "point1": [
+        2.1250279996058317,
+        -4.004596915718645,
+        2.160503226877054
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_24",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        1.16869919757241,
+        -1.7561172707689503,
+        0.1718637745508006
+      ],
+      "point1": [
+        1.16869919757241,
+        -1.7561172707689503,
+        0.17196377455080059
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_25",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.3422864570806134,
+        -3.896480358582334,
+        1.500218252199981
+      ],
+      "point1": [
+        2.3422864570806134,
+        -3.896480358582334,
+        1.500318252199981
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_26",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        0.9335719514244505,
+        -1.8334836299428299,
+        1.6562770598414602
+      ],
+      "point1": [
+        0.9335719514244505,
+        -1.8334836299428299,
+        1.6563770598414602
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_27",
+      "parent_bone": "spine_3",
+      "point0": [
+        -9.019390690131,
+        -4.337252485915569,
+        1.5838945264725168
+      ],
+      "point1": [
+        -9.019390690131,
+        -4.337252485915569,
+        1.5839945264725168
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_28",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        0.908572302870731,
+        -4.353945286154556,
+        1.3923370217401732
+      ],
+      "point1": [
+        0.908572302870731,
+        -4.353945286154556,
+        1.3924370217401731
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_29",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.46422460897453466,
+        0.424274342419077,
+        0.40230622237461655
+      ],
+      "point1": [
+        -0.46422460897453466,
+        0.424274342419077,
+        0.40240622237461654
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_30",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.5370547678664179,
+        0.4311832473494663,
+        -0.165817188305916
+      ],
+      "point1": [
+        -0.5370547678664179,
+        0.4311832473494663,
+        -0.165717188305916
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_31",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.8037321481745208,
+        0.32438660515866313,
+        0.8470924785879929
+      ],
+      "point1": [
+        -0.8037321481745208,
+        0.32438660515866313,
+        0.8471924785879928
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_32",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        0.9007825883527603,
+        -4.349850517515074,
+        0.5180944337586478
+      ],
+      "point1": [
+        0.9007825883527603,
+        -4.349850517515074,
+        0.5181944337586478
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_33",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        1.0009292307533346,
+        -4.2584571843038646,
+        -0.31777230209834195
+      ],
+      "point1": [
+        1.0009292307533346,
+        -4.2584571843038646,
+        -0.31767230209834196
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_34",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        0.02077926783956245,
+        -2.140825257277911,
+        -0.22439319937381025
+      ],
+      "point1": [
+        0.02077926783956245,
+        -2.140825257277911,
+        -0.22429319937381026
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_35",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.141498116340869,
+        -4.068564762553076,
+        1.101795775663747
+      ],
+      "point1": [
+        -4.141498116340869,
+        -4.068564762553076,
+        1.101895775663747
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_36",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.2971555651093554,
+        -3.666574877098794,
+        1.9003100818948793
+      ],
+      "point1": [
+        2.2971555651093554,
+        -3.666574877098794,
+        1.9004100818948793
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_37",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.5270507142625558,
+        -2.1459157768310586,
+        1.637194170268215
+      ],
+      "point1": [
+        1.5270507142625558,
+        -2.1459157768310586,
+        1.6372941702682149
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_38",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        0.6710625837140795,
+        -1.8896311158272645,
+        1.0767918260992553
+      ],
+      "point1": [
+        0.6710625837140795,
+        -1.8896311158272645,
+        1.0768918260992553
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center11_39",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.061133169463827,
+        -3.695322684341785,
+        0.5387005007231035
+      ],
+      "point1": [
+        -4.061133169463827,
+        -3.695322684341785,
+        0.5388005007231035
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_00",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.606988142278002,
+        -3.7188628853352075,
+        -0.3839202611091861
+      ],
+      "point1": [
+        2.606988142278002,
+        -3.7188628853352075,
+        -0.3838202611091861
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_01",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.8867184770723657,
+        -3.8944190056103847,
+        0.1075608398588878
+      ],
+      "point1": [
+        2.8867184770723657,
+        -3.8944190056103847,
+        0.1076608398588878
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_02",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        3.0142963085734067,
+        -3.571159052150962,
+        -0.9396621902578308
+      ],
+      "point1": [
+        3.0142963085734067,
+        -3.571159052150962,
+        -0.9395621902578308
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_03",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.569279178762833,
+        -3.6893498342997035,
+        -0.9387966497655088
+      ],
+      "point1": [
+        2.569279178762833,
+        -3.6893498342997035,
+        -0.9386966497655088
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_04",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.72298097412165,
+        -3.209444855450674,
+        -1.7593692472814595
+      ],
+      "point1": [
+        2.72298097412165,
+        -3.209444855450674,
+        -1.7592692472814595
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_05",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.339695363107465,
+        -3.206452782035055,
+        -2.343152266658788
+      ],
+      "point1": [
+        2.339695363107465,
+        -3.206452782035055,
+        -2.3430522666587876
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_06",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.342469332924925,
+        -1.96049234171288,
+        -1.1106669072495985
+      ],
+      "point1": [
+        2.342469332924925,
+        -1.96049234171288,
+        -1.1105669072495985
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_07",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        4.11022788423479,
+        -5.659697462043253,
+        -0.7429978686507359
+      ],
+      "point1": [
+        4.11022788423479,
+        -5.659697462043253,
+        -0.7428978686507359
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_08",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        4.04373470404155,
+        -5.915278117379191,
+        0.441493340356927
+      ],
+      "point1": [
+        4.04373470404155,
+        -5.915278117379191,
+        0.441593340356927
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_09",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        2.255614721526479,
+        -2.257584519757213,
+        0.33929426792396994
+      ],
+      "point1": [
+        2.255614721526479,
+        -2.257584519757213,
+        0.33939426792396993
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_10",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.9983895606485396,
+        -3.846863882991306,
+        0.6688688658466759
+      ],
+      "point1": [
+        2.9983895606485396,
+        -3.846863882991306,
+        0.6689688658466759
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_11",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.7976438266656107,
+        -1.6623972620934528,
+        -2.23768243286623
+      ],
+      "point1": [
+        1.7976438266656107,
+        -1.6623972620934528,
+        -2.2375824328662297
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_12",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.7097545191840866,
+        -5.485591375040701,
+        -1.8789028088974415
+      ],
+      "point1": [
+        3.7097545191840866,
+        -5.485591375040701,
+        -1.8788028088974416
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_13",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.746588870855245,
+        -3.4730958360978774,
+        -1.6811372701550416
+      ],
+      "point1": [
+        2.746588870855245,
+        -3.4730958360978774,
+        -1.6810372701550416
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_14",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        2.9000789826810247,
+        -3.628137132329883,
+        -0.6398317607252348
+      ],
+      "point1": [
+        2.9000789826810247,
+        -3.628137132329883,
+        -0.6397317607252349
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_15",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.2633515481721735,
+        -3.6861259270965783,
+        0.2691823420820353
+      ],
+      "point1": [
+        3.2633515481721735,
+        -3.6861259270965783,
+        0.2692823420820353
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_16",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        1.60673437809647,
+        -1.5470624927191465,
+        0.5364728777285537
+      ],
+      "point1": [
+        1.60673437809647,
+        -1.5470624927191465,
+        0.5365728777285537
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_17",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.04047700359137506,
+        0.543531081948577,
+        0.5945015954799489
+      ],
+      "point1": [
+        -0.04047700359137506,
+        0.543531081948577,
+        0.5946015954799488
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_18",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        1.356782176982531,
+        -1.4299940420322532,
+        -0.5682498592020178
+      ],
+      "point1": [
+        1.356782176982531,
+        -1.4299940420322532,
+        -0.5681498592020178
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_19",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        0.08771132325257398,
+        0.7060842666901989,
+        0.30316704002365313
+      ],
+      "point1": [
+        0.08771132325257398,
+        0.7060842666901989,
+        0.3032670400236531
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_20",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        1.5968908636640369,
+        -4.197781093918645,
+        0.44819456592690027
+      ],
+      "point1": [
+        1.5968908636640369,
+        -4.197781093918645,
+        0.44829456592690026
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_21",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        1.2650743840032195,
+        -1.3508810751856293,
+        -1.4306303520812664
+      ],
+      "point1": [
+        1.2650743840032195,
+        -1.3508810751856293,
+        -1.4305303520812664
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_22",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.12801010585230094,
+        0.7008956237951369,
+        -0.5096993183147065
+      ],
+      "point1": [
+        -0.12801010585230094,
+        0.7008956237951369,
+        -0.5095993183147065
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_23",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.17829019426542306,
+        0.7561882305226366,
+        -1.3597672195605988
+      ],
+      "point1": [
+        -0.17829019426542306,
+        0.7561882305226366,
+        -1.3596672195605988
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_24",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.141418272063406,
+        -4.637422863389054,
+        0.5798679546928097
+      ],
+      "point1": [
+        -4.141418272063406,
+        -4.637422863389054,
+        0.5799679546928097
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_25",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.050594970735926,
+        -4.410782933244997,
+        -0.12758527695609886
+      ],
+      "point1": [
+        -4.050594970735926,
+        -4.410782933244997,
+        -0.12748527695609888
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_26",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        1.80349625238625,
+        -4.160491081338218,
+        -1.2105854622174987
+      ],
+      "point1": [
+        1.80349625238625,
+        -4.160491081338218,
+        -1.2104854622174988
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_27",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        1.460187676849032,
+        -4.273064110997947,
+        -1.3903616909655978
+      ],
+      "point1": [
+        1.460187676849032,
+        -4.273064110997947,
+        -1.3902616909655978
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_28",
+      "parent_bone": "iv_cloth_dota_bow_rear_0",
+      "point0": [
+        1.153553243504481,
+        -4.283806657138614,
+        -0.4541005811745283
+      ],
+      "point1": [
+        1.153553243504481,
+        -4.283806657138614,
+        -0.4540005811745283
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_29",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.184069718330412,
+        -4.7071213926154165,
+        -1.2557424794519885
+      ],
+      "point1": [
+        -4.184069718330412,
+        -4.7071213926154165,
+        -1.2556424794519885
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_30",
+      "parent_bone": "iv_cloth_dota_bow_rear_2",
+      "point0": [
+        1.897447508702458,
+        -2.0786854741045637,
+        -1.109803410978874
+      ],
+      "point1": [
+        1.897447508702458,
+        -2.0786854741045637,
+        -1.109703410978874
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_31",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        3.665209579542849,
+        -5.777888218498132,
+        -0.7421340812814248
+      ],
+      "point1": [
+        3.665209579542849,
+        -5.777888218498132,
+        -0.7420340812814248
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_center12_32",
+      "parent_bone": "iv_cloth_dota_bow_rear_1",
+      "point0": [
+        -0.5510280567105363,
+        0.5906118694072516,
+        -0.5053394775084343
+      ],
+      "point1": [
+        -0.5510280567105363,
+        0.5906118694072516,
+        -0.5052394775084343
+      ],
+      "radius0": 0.8661417322834646,
+      "radius1": 0.8661417322834646,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_00",
+      "parent_bone": "spine_3",
+      "point0": [
+        -1.7360077837322188,
+        -4.162595392763961,
+        5.47233772304528
+      ],
+      "point1": [
+        -1.7360077837322188,
+        -4.162595392763961,
+        5.47243772304528
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_01",
+      "parent_bone": "spine_3",
+      "point0": [
+        -1.55108200102363,
+        -3.6934146619242214,
+        5.447320182010139
+      ],
+      "point1": [
+        -1.55108200102363,
+        -3.6934146619242214,
+        5.447420182010139
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_02",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.296842533898164,
+        -3.7334753664036593,
+        5.554810757795112
+      ],
+      "point1": [
+        -3.296842533898164,
+        -3.7334753664036593,
+        5.554910757795112
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_03",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.2408816985113726,
+        -3.426838605818864,
+        5.59609638840311
+      ],
+      "point1": [
+        -3.2408816985113726,
+        -3.426838605818864,
+        5.59619638840311
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_04",
+      "parent_bone": "spine_3",
+      "point0": [
+        -1.374025170438001,
+        -4.369580194123958,
+        -5.354784828020779
+      ],
+      "point1": [
+        -1.374025170438001,
+        -4.369580194123958,
+        -5.354684828020779
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_05",
+      "parent_bone": "spine_3",
+      "point0": [
+        -2.8196391465120008,
+        -3.550272918478345,
+        -5.593228882882386
+      ],
+      "point1": [
+        -2.8196391465120008,
+        -3.550272918478345,
+        -5.593128882882386
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_06",
+      "parent_bone": "spine_3",
+      "point0": [
+        -2.5327102949349496,
+        -4.1099622565743426,
+        -5.537026291442324
+      ],
+      "point1": [
+        -2.5327102949349496,
+        -4.1099622565743426,
+        -5.536926291442324
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_07",
+      "parent_bone": "spine_3",
+      "point0": [
+        -1.1979791530414767,
+        -3.90052880574598,
+        -5.322144719599866
+      ],
+      "point1": [
+        -1.1979791530414767,
+        -3.90052880574598,
+        -5.322044719599866
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_08",
+      "parent_bone": "spine_3",
+      "point0": [
+        -4.535877945852234,
+        -5.14165900872629,
+        -0.14622203272889614
+      ],
+      "point1": [
+        -4.535877945852234,
+        -5.14165900872629,
+        -0.14612203272889615
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_09",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.201808218451835,
+        -4.359729156903762,
+        4.033284095132013
+      ],
+      "point1": [
+        -3.201808218451835,
+        -4.359729156903762,
+        4.033384095132012
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_10",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.1810317280085676,
+        -5.029353157352774,
+        2.5360236169607515
+      ],
+      "point1": [
+        -3.1810317280085676,
+        -5.029353157352774,
+        2.5361236169607517
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_11",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.2779191011703452,
+        -5.340432941165698,
+        1.1284322583673192
+      ],
+      "point1": [
+        -3.2779191011703452,
+        -5.340432941165698,
+        1.1285322583673192
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_12",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.5509094605041795,
+        -5.5578531093307735,
+        0.10937492094338609
+      ],
+      "point1": [
+        -3.5509094605041795,
+        -5.5578531093307735,
+        0.1094749209433861
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_13",
+      "parent_bone": "spine_3",
+      "point0": [
+        -2.768347413198499,
+        -4.64236164402308,
+        -3.970436994860476
+      ],
+      "point1": [
+        -2.768347413198499,
+        -4.64236164402308,
+        -3.970336994860476
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_14",
+      "parent_bone": "spine_3",
+      "point0": [
+        -3.0769232362288905,
+        -5.257969350505581,
+        -1.7375297012858597
+      ],
+      "point1": [
+        -3.0769232362288905,
+        -5.257969350505581,
+        -1.7374297012858597
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_15",
+      "parent_bone": "spine_3",
+      "point0": [
+        -5.583333923920511,
+        -4.65451927544328,
+        2.7734949417940333
+      ],
+      "point1": [
+        -5.583333923920511,
+        -4.65451927544328,
+        2.7735949417940335
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_16",
+      "parent_bone": "spine_3",
+      "point0": [
+        -5.811114707671036,
+        -4.955231223717713,
+        0.8013315531908022
+      ],
+      "point1": [
+        -5.811114707671036,
+        -4.955231223717713,
+        0.8014315531908022
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_17",
+      "parent_bone": "spine_3",
+      "point0": [
+        -5.661738262345778,
+        -4.755439967224069,
+        -1.8973320069231339
+      ],
+      "point1": [
+        -5.661738262345778,
+        -4.755439967224069,
+        -1.8972320069231339
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_18",
+      "parent_bone": "spine_3",
+      "point0": [
+        -5.810366261923178,
+        -4.955460610801145,
+        -0.5707665574861001
+      ],
+      "point1": [
+        -5.810366261923178,
+        -4.955460610801145,
+        -0.5706665574861001
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    },
+    {
+      "_class": "ClothShapeCapsule",
+      "name": "layer51_shoulder_19",
+      "parent_bone": "spine_3",
+      "point0": [
+        -5.498362515744459,
+        -4.55563248948115,
+        -3.1933644782873323
+      ],
+      "point1": [
+        -5.498362515744459,
+        -4.55563248948115,
+        -3.193264478287332
+      ],
+      "radius0": 1.0236220472440944,
+      "radius1": 1.0236220472440944,
+      "cloth_collision_layer0": false,
+      "cloth_collision_layer1": false,
+      "cloth_collision_layer2": false,
+      "cloth_collision_layer3": true,
+      "inverted_collision": false,
+      "planarize": false,
+      "bounciness": 0.0
+    }
+  ],
+  "center_tail_layer_offset_max_m": 0.03,
+  "center_tail_vertices": 172,
+  "surface_component_labels": {
+    "iv_cape_surface49_000": 3,
+    "iv_cape_surface49_001": 3,
+    "iv_cape_surface49_002": 3,
+    "iv_cape_surface49_003": 3,
+    "iv_cape_surface49_004": 3,
+    "iv_cape_surface49_005": 3,
+    "iv_cape_surface49_006": 3,
+    "iv_cape_surface49_007": 3,
+    "iv_cape_surface49_008": 3,
+    "iv_cape_surface49_009": 3,
+    "iv_cape_surface49_010": 3,
+    "iv_cape_surface49_011": 3,
+    "iv_cape_surface49_012": 3,
+    "iv_cape_surface49_013": 3,
+    "iv_cape_surface49_014": 3,
+    "iv_cape_surface49_015": 3,
+    "iv_cape_surface49_016": 3,
+    "iv_cape_surface49_017": 3,
+    "iv_cape_surface49_018": 3,
+    "iv_cape_surface49_019": 3,
+    "iv_cape_surface49_020": 3,
+    "iv_cape_surface49_021": 3,
+    "iv_cape_surface49_022": 3,
+    "iv_cape_surface49_023": 3,
+    "iv_cape_surface49_024": 3,
+    "iv_cape_surface49_025": 3,
+    "iv_cape_surface49_026": 3,
+    "iv_cape_surface49_027": 3,
+    "iv_cape_surface49_028": 4,
+    "iv_cape_surface49_029": 4,
+    "iv_cape_surface49_030": 4,
+    "iv_cape_surface49_031": 4,
+    "iv_cape_surface49_032": 4,
+    "iv_cape_surface49_033": 4,
+    "iv_cape_surface49_034": 4,
+    "iv_cape_surface49_035": 4,
+    "iv_cape_surface49_036": 4,
+    "iv_cape_surface49_037": 4,
+    "iv_cape_surface49_038": 4,
+    "iv_cape_surface49_039": 4,
+    "iv_cape_surface49_040": 4,
+    "iv_cape_surface49_041": 4,
+    "iv_cape_surface49_042": 4,
+    "iv_cape_surface49_043": 4,
+    "iv_cape_surface49_044": 4,
+    "iv_cape_surface49_045": 4,
+    "iv_cape_surface49_046": 4,
+    "iv_cape_surface49_047": 4,
+    "iv_cape_surface49_048": 4,
+    "iv_cape_surface49_049": 4,
+    "iv_cape_surface49_050": 4,
+    "iv_cape_surface49_051": 4,
+    "iv_cape_surface49_052": 4,
+    "iv_cape_surface49_053": 4,
+    "iv_cape_surface49_054": 4,
+    "iv_cape_surface49_055": 4,
+    "iv_cape_surface49_056": 3,
+    "iv_cape_surface49_057": 3,
+    "iv_cape_surface49_058": 3,
+    "iv_cape_surface49_059": 3,
+    "iv_cape_surface49_060": 3,
+    "iv_cape_surface49_061": 3,
+    "iv_cape_surface49_062": 3,
+    "iv_cape_surface49_063": 3,
+    "iv_cape_surface49_064": 4,
+    "iv_cape_surface49_065": 4,
+    "iv_cape_surface49_066": 4,
+    "iv_cape_surface49_067": 4,
+    "iv_cape_surface49_068": 4,
+    "iv_cape_surface49_069": 4,
+    "iv_cape_surface49_070": 4,
+    "iv_cape_surface49_071": 4,
+    "iv_cape_surface49_072": 3,
+    "iv_cape_surface49_073": 3,
+    "iv_cape_surface49_074": 3,
+    "iv_cape_surface49_075": 3,
+    "iv_cape_surface49_076": 3,
+    "iv_cape_surface49_077": 3,
+    "iv_cape_surface49_078": 3,
+    "iv_cape_surface49_079": 3,
+    "iv_cape_surface49_080": 4,
+    "iv_cape_surface49_081": 4,
+    "iv_cape_surface49_082": 4,
+    "iv_cape_surface49_083": 4,
+    "iv_cape_surface49_084": 4,
+    "iv_cape_surface49_085": 4,
+    "iv_cape_surface49_086": 4,
+    "iv_cape_surface49_087": 4,
+    "iv_cape_surface49_088": 3,
+    "iv_cape_surface49_089": 3,
+    "iv_cape_surface49_090": 3,
+    "iv_cape_surface49_091": 3,
+    "iv_cape_surface49_092": 3,
+    "iv_cape_surface49_093": 3,
+    "iv_cape_surface49_094": 3,
+    "iv_cape_surface49_095": 3,
+    "iv_cape_surface49_096": 3,
+    "iv_cape_surface49_097": 3,
+    "iv_cape_surface49_098": 3,
+    "iv_cape_surface49_099": 3,
+    "iv_cape_surface49_100": 3,
+    "iv_cape_surface49_101": 3,
+    "iv_cape_surface49_102": 3,
+    "iv_cape_surface49_103": 3,
+    "iv_cape_surface49_104": 3,
+    "iv_cape_surface49_105": 3,
+    "iv_cape_surface49_106": 3,
+    "iv_cape_surface49_107": 3,
+    "iv_cape_surface49_108": 3,
+    "iv_cape_surface49_109": 3,
+    "iv_cape_surface49_110": 3,
+    "iv_cape_surface49_111": 3,
+    "iv_cape_surface49_112": 3,
+    "iv_cape_surface49_113": 3,
+    "iv_cape_surface49_114": 3,
+    "iv_cape_surface49_115": 3,
+    "iv_cape_surface49_116": 3,
+    "iv_cape_surface49_117": 3,
+    "iv_cape_surface49_118": 3,
+    "iv_cape_surface49_119": 3,
+    "iv_cape_surface49_120": 3,
+    "iv_cape_surface49_121": 3,
+    "iv_cape_surface49_122": 3,
+    "iv_cape_surface49_123": 3,
+    "iv_cape_surface49_124": 3,
+    "iv_cape_surface49_125": 3,
+    "iv_cape_surface49_126": 3,
+    "iv_cape_surface49_127": 3,
+    "iv_cape_surface49_128": 3,
+    "iv_cape_surface49_129": 3,
+    "iv_cape_surface49_130": 3,
+    "iv_cape_surface49_131": 3,
+    "iv_cape_surface49_132": 3,
+    "iv_cape_surface49_133": 3,
+    "iv_cape_surface49_134": 3,
+    "iv_cape_surface49_135": 3,
+    "iv_cape_surface49_136": 4,
+    "iv_cape_surface49_137": 4,
+    "iv_cape_surface49_138": 4,
+    "iv_cape_surface49_139": 4,
+    "iv_cape_surface49_140": 4,
+    "iv_cape_surface49_141": 4,
+    "iv_cape_surface49_142": 4,
+    "iv_cape_surface49_143": 4,
+    "iv_cape_surface49_144": 4,
+    "iv_cape_surface49_145": 4,
+    "iv_cape_surface49_146": 4,
+    "iv_cape_surface49_147": 4,
+    "iv_cape_surface49_148": 4,
+    "iv_cape_surface49_149": 4,
+    "iv_cape_surface49_150": 4,
+    "iv_cape_surface49_151": 4,
+    "iv_cape_surface49_152": 4,
+    "iv_cape_surface49_153": 4,
+    "iv_cape_surface49_154": 4,
+    "iv_cape_surface49_155": 4,
+    "iv_cape_surface49_156": 4,
+    "iv_cape_surface49_157": 4,
+    "iv_cape_surface49_158": 4,
+    "iv_cape_surface49_159": 4,
+    "iv_cape_surface49_160": 4,
+    "iv_cape_surface49_161": 4,
+    "iv_cape_surface49_162": 4,
+    "iv_cape_surface49_163": 4,
+    "iv_cape_surface49_164": 4,
+    "iv_cape_surface49_165": 4,
+    "iv_cape_surface49_166": 4,
+    "iv_cape_surface49_167": 4,
+    "iv_cape_surface49_168": 4,
+    "iv_cape_surface49_169": 4,
+    "iv_cape_surface49_170": 4,
+    "iv_cape_surface49_171": 4,
+    "iv_cape_surface49_172": 4,
+    "iv_cape_surface49_173": 4,
+    "iv_cape_surface49_174": 4,
+    "iv_cape_surface49_175": 4,
+    "iv_cape_surface49_176": 4,
+    "iv_cape_surface49_177": 4,
+    "iv_cape_surface49_178": 4,
+    "iv_cape_surface49_179": 4,
+    "iv_cape_surface49_180": 4,
+    "iv_cape_surface49_181": 4,
+    "iv_cape_surface49_182": 4,
+    "iv_cape_surface49_183": 4,
+    "iv_cape_surface49_184": 3,
+    "iv_cape_surface49_185": 3,
+    "iv_cape_surface49_186": 3,
+    "iv_cape_surface49_187": 3,
+    "iv_cape_surface49_188": 3,
+    "iv_cape_surface49_189": 3,
+    "iv_cape_surface49_190": 3,
+    "iv_cape_surface49_191": 3,
+    "iv_cape_surface49_192": 3,
+    "iv_cape_surface49_193": 3,
+    "iv_cape_surface49_194": 3,
+    "iv_cape_surface49_195": 3,
+    "iv_cape_surface49_196": 3,
+    "iv_cape_surface49_197": 3,
+    "iv_cape_surface49_198": 3,
+    "iv_cape_surface49_199": 3,
+    "iv_cape_surface49_200": 3,
+    "iv_cape_surface49_201": 3,
+    "iv_cape_surface49_202": 3,
+    "iv_cape_surface49_203": 3,
+    "iv_cape_surface49_204": 3,
+    "iv_cape_surface49_205": 3,
+    "iv_cape_surface49_206": 3,
+    "iv_cape_surface49_207": 3,
+    "iv_cape_surface49_208": 3,
+    "iv_cape_surface49_209": 3,
+    "iv_cape_surface49_210": 3,
+    "iv_cape_surface49_211": 3,
+    "iv_cape_surface49_212": 3,
+    "iv_cape_surface49_213": 3,
+    "iv_cape_surface49_214": 3,
+    "iv_cape_surface49_215": 3,
+    "iv_cape_surface49_216": 3,
+    "iv_cape_surface49_217": 3,
+    "iv_cape_surface49_218": 3,
+    "iv_cape_surface49_219": 3,
+    "iv_cape_surface49_220": 3,
+    "iv_cape_surface49_221": 3,
+    "iv_cape_surface49_222": 3,
+    "iv_cape_surface49_223": 3,
+    "iv_cape_surface49_224": 3,
+    "iv_cape_surface49_225": 3,
+    "iv_cape_surface49_226": 3,
+    "iv_cape_surface49_227": 3,
+    "iv_cape_surface49_228": 3,
+    "iv_cape_surface49_229": 3,
+    "iv_cape_surface49_230": 3,
+    "iv_cape_surface49_231": 3,
+    "iv_cape_surface49_232": 4,
+    "iv_cape_surface49_233": 4,
+    "iv_cape_surface49_234": 4,
+    "iv_cape_surface49_235": 4,
+    "iv_cape_surface49_236": 4,
+    "iv_cape_surface49_237": 4,
+    "iv_cape_surface49_238": 4,
+    "iv_cape_surface49_239": 4,
+    "iv_cape_surface49_240": 4,
+    "iv_cape_surface49_241": 4,
+    "iv_cape_surface49_242": 4,
+    "iv_cape_surface49_243": 4,
+    "iv_cape_surface49_244": 4,
+    "iv_cape_surface49_245": 4,
+    "iv_cape_surface49_246": 4,
+    "iv_cape_surface49_247": 4,
+    "iv_cape_surface49_248": 4,
+    "iv_cape_surface49_249": 4,
+    "iv_cape_surface49_250": 4,
+    "iv_cape_surface49_251": 4,
+    "iv_cape_surface49_252": 4,
+    "iv_cape_surface49_253": 4,
+    "iv_cape_surface49_254": 4,
+    "iv_cape_surface49_255": 4,
+    "iv_cape_surface49_256": 4,
+    "iv_cape_surface49_257": 4,
+    "iv_cape_surface49_258": 4,
+    "iv_cape_surface49_259": 4,
+    "iv_cape_surface49_260": 4,
+    "iv_cape_surface49_261": 4,
+    "iv_cape_surface49_262": 4,
+    "iv_cape_surface49_263": 4,
+    "iv_cape_surface49_264": 4,
+    "iv_cape_surface49_265": 4,
+    "iv_cape_surface49_266": 4,
+    "iv_cape_surface49_267": 4,
+    "iv_cape_surface49_268": 4,
+    "iv_cape_surface49_269": 4,
+    "iv_cape_surface49_270": 4,
+    "iv_cape_surface49_271": 4,
+    "iv_cape_surface49_272": 4,
+    "iv_cape_surface49_273": 4,
+    "iv_cape_surface49_274": 4,
+    "iv_cape_surface49_275": 4,
+    "iv_cape_surface49_276": 4,
+    "iv_cape_surface49_277": 4,
+    "iv_cape_surface49_278": 4,
+    "iv_cape_surface49_279": 4
+  },
+  "cloth_dimension_fit": {
+    "edge_count": 828,
+    "edge_ratio_min": 0.9537701640760881,
+    "edge_ratio_max": 1.0337594652684015,
+    "target_fit_error_max_m": 0.11785830972920525,
+    "method": "45 ARAP iterations then 1000 original-edge length projections"
+  },
+  "center_goal_back_fit_m": {
+    "iv_cape_surface49_000": 0.0,
+    "iv_cape_surface49_001": 0.0,
+    "iv_cape_surface49_002": 0.0,
+    "iv_cape_surface49_003": 0.0,
+    "iv_cape_surface49_004": 0.0,
+    "iv_cape_surface49_005": 0.0,
+    "iv_cape_surface49_006": 0.0,
+    "iv_cape_surface49_007": 0.0,
+    "iv_cape_surface49_008": 0.0,
+    "iv_cape_surface49_009": 0.0,
+    "iv_cape_surface49_010": -0.0,
+    "iv_cape_surface49_011": -0.0,
+    "iv_cape_surface49_012": -0.0,
+    "iv_cape_surface49_013": -0.0,
+    "iv_cape_surface49_014": -0.00697369815454367,
+    "iv_cape_surface49_015": -0.0,
+    "iv_cape_surface49_016": -0.03602599510715766,
+    "iv_cape_surface49_017": -0.05073545686250444,
+    "iv_cape_surface49_018": -0.057684638068081356,
+    "iv_cape_surface49_019": -0.042859421862740874,
+    "iv_cape_surface49_028": 0.0,
+    "iv_cape_surface49_029": 0.0,
+    "iv_cape_surface49_030": 0.0,
+    "iv_cape_surface49_031": 0.0,
+    "iv_cape_surface49_032": 0.0,
+    "iv_cape_surface49_033": 0.0,
+    "iv_cape_surface49_034": 0.0,
+    "iv_cape_surface49_035": 0.0,
+    "iv_cape_surface49_036": 0.0,
+    "iv_cape_surface49_037": 0.0,
+    "iv_cape_surface49_038": -0.0,
+    "iv_cape_surface49_039": -0.0,
+    "iv_cape_surface49_040": -0.0,
+    "iv_cape_surface49_041": -0.0,
+    "iv_cape_surface49_042": -0.0,
+    "iv_cape_surface49_043": -0.0,
+    "iv_cape_surface49_044": -0.0,
+    "iv_cape_surface49_045": -0.01098020505001636,
+    "iv_cape_surface49_046": -0.017929344308876896,
+    "iv_cape_surface49_047": -0.0031040896116883016,
+    "iv_cape_surface49_056": 0.0,
+    "iv_cape_surface49_057": 0.0,
+    "iv_cape_surface49_058": 0.0,
+    "iv_cape_surface49_059": 0.0,
+    "iv_cape_surface49_060": 0.0,
+    "iv_cape_surface49_061": 0.0,
+    "iv_cape_surface49_062": 0.0,
+    "iv_cape_surface49_063": 0.0,
+    "iv_cape_surface49_064": 0.0,
+    "iv_cape_surface49_065": 0.0,
+    "iv_cape_surface49_066": 0.0,
+    "iv_cape_surface49_067": 0.0,
+    "iv_cape_surface49_068": 0.0,
+    "iv_cape_surface49_069": 0.0,
+    "iv_cape_surface49_070": 0.0,
+    "iv_cape_surface49_071": 0.0,
+    "iv_cape_surface49_088": 0.0,
+    "iv_cape_surface49_089": 0.0,
+    "iv_cape_surface49_090": 0.0,
+    "iv_cape_surface49_091": 0.0,
+    "iv_cape_surface49_092": 0.0,
+    "iv_cape_surface49_093": 0.0,
+    "iv_cape_surface49_094": 0.0,
+    "iv_cape_surface49_095": 0.0,
+    "iv_cape_surface49_096": 0.0,
+    "iv_cape_surface49_097": 0.0,
+    "iv_cape_surface49_098": 0.0,
+    "iv_cape_surface49_099": 0.0,
+    "iv_cape_surface49_100": 0.0,
+    "iv_cape_surface49_101": 0.0,
+    "iv_cape_surface49_102": -0.05671413985330385,
+    "iv_cape_surface49_103": -0.06586765751098339,
+    "iv_cape_surface49_104": 0.0,
+    "iv_cape_surface49_105": -0.016912539878561398,
+    "iv_cape_surface49_106": 0.0,
+    "iv_cape_surface49_107": -0.0,
+    "iv_cape_surface49_108": -0.11417802647536418,
+    "iv_cape_surface49_109": -0.03259498549428126,
+    "iv_cape_surface49_110": -0.10020892400841287,
+    "iv_cape_surface49_111": -0.13841923808066448,
+    "iv_cape_surface49_112": -0.14027773757411163,
+    "iv_cape_surface49_113": -0.15,
+    "iv_cape_surface49_114": -0.15,
+    "iv_cape_surface49_115": -0.15,
+    "iv_cape_surface49_116": -0.15,
+    "iv_cape_surface49_117": -0.15,
+    "iv_cape_surface49_119": -0.15,
+    "iv_cape_surface49_122": -0.13412417749277264,
+    "iv_cape_surface49_123": -0.15,
+    "iv_cape_surface49_124": -0.1441146347617543,
+    "iv_cape_surface49_136": 0.0,
+    "iv_cape_surface49_137": 0.0,
+    "iv_cape_surface49_138": 0.0,
+    "iv_cape_surface49_139": 0.0,
+    "iv_cape_surface49_140": 0.0,
+    "iv_cape_surface49_141": 0.0,
+    "iv_cape_surface49_142": 0.0,
+    "iv_cape_surface49_143": 0.0,
+    "iv_cape_surface49_144": 0.0,
+    "iv_cape_surface49_145": 0.0,
+    "iv_cape_surface49_146": 0.0,
+    "iv_cape_surface49_147": 0.0,
+    "iv_cape_surface49_148": 0.0,
+    "iv_cape_surface49_149": 0.0,
+    "iv_cape_surface49_150": 0.0,
+    "iv_cape_surface49_151": 0.0,
+    "iv_cape_surface49_152": -0.004480427666376183,
+    "iv_cape_surface49_153": -0.04090465541231743,
+    "iv_cape_surface49_154": -0.06586672297349966,
+    "iv_cape_surface49_155": -0.0,
+    "iv_cape_surface49_156": -0.13841837148617664,
+    "iv_cape_surface49_157": -0.1402771444978367,
+    "iv_cape_surface49_158": -0.07947052078849452,
+    "iv_cape_surface49_159": -0.15,
+    "iv_cape_surface49_160": -0.15,
+    "iv_cape_surface49_161": -0.0014559075544016776,
+    "iv_cape_surface49_162": -0.060453078376962524,
+    "iv_cape_surface49_163": -0.15,
+    "iv_cape_surface49_164": -0.15,
+    "iv_cape_surface49_165": -0.14828139607150065,
+    "iv_cape_surface49_167": -0.15,
+    "iv_cape_surface49_168": -0.09436903829060071,
+    "iv_cape_surface49_171": -0.15,
+    "iv_cape_surface49_172": -0.10435965337622223,
+    "iv_cape_surface49_194": -0.12926644016731675,
+    "iv_cape_surface49_197": -0.15,
+    "iv_cape_surface49_200": -0.11991775832803889,
+    "iv_cape_surface49_201": -0.15,
+    "iv_cape_surface49_202": -0.08833675572912418,
+    "iv_cape_surface49_203": -0.15,
+    "iv_cape_surface49_204": -0.15,
+    "iv_cape_surface49_205": -0.15,
+    "iv_cape_surface49_206": -0.15,
+    "iv_cape_surface49_207": -0.15,
+    "iv_cape_surface49_208": -0.13112031840396923,
+    "iv_cape_surface49_209": -0.09877964546890484,
+    "iv_cape_surface49_210": -0.023571026935459954,
+    "iv_cape_surface49_211": -0.12929985404230468,
+    "iv_cape_surface49_212": -0.06021400541611488,
+    "iv_cape_surface49_213": -0.0,
+    "iv_cape_surface49_214": -0.04933125224542777,
+    "iv_cape_surface49_215": 0.0,
+    "iv_cape_surface49_216": -0.013244642780229132,
+    "iv_cape_surface49_217": 0.0,
+    "iv_cape_surface49_218": 0.0,
+    "iv_cape_surface49_219": 0.0,
+    "iv_cape_surface49_220": 0.0,
+    "iv_cape_surface49_221": 0.0,
+    "iv_cape_surface49_222": 0.0,
+    "iv_cape_surface49_223": 0.0,
+    "iv_cape_surface49_224": 0.0,
+    "iv_cape_surface49_225": 0.0,
+    "iv_cape_surface49_226": 0.0,
+    "iv_cape_surface49_227": 0.0,
+    "iv_cape_surface49_228": 0.0,
+    "iv_cape_surface49_229": 0.0,
+    "iv_cape_surface49_230": 0.0,
+    "iv_cape_surface49_231": 0.0,
+    "iv_cape_surface49_242": -0.08951147712088024,
+    "iv_cape_surface49_245": -0.15,
+    "iv_cape_surface49_248": -0.08016261242437099,
+    "iv_cape_surface49_249": -0.15,
+    "iv_cape_surface49_250": -0.15,
+    "iv_cape_surface49_251": -0.15,
+    "iv_cape_surface49_252": -0.15,
+    "iv_cape_surface49_253": -0.04858080926213974,
+    "iv_cape_surface49_254": -0.13679431267333256,
+    "iv_cape_surface49_255": -0.15,
+    "iv_cape_surface49_256": -0.13111973851996425,
+    "iv_cape_surface49_257": -0.0667114712340338,
+    "iv_cape_surface49_258": -0.0,
+    "iv_cape_surface49_259": -0.1292990211782929,
+    "iv_cape_surface49_260": -0.06021300583317751,
+    "iv_cape_surface49_261": -0.0,
+    "iv_cape_surface49_262": -0.035069467565748885,
+    "iv_cape_surface49_263": 0.0,
+    "iv_cape_surface49_264": -0.002402641329753474,
+    "iv_cape_surface49_265": 0.0,
+    "iv_cape_surface49_266": 0.0,
+    "iv_cape_surface49_267": 0.0,
+    "iv_cape_surface49_268": 0.0,
+    "iv_cape_surface49_269": 0.0,
+    "iv_cape_surface49_270": 0.0,
+    "iv_cape_surface49_271": 0.0,
+    "iv_cape_surface49_272": 0.0,
+    "iv_cape_surface49_273": 0.0,
+    "iv_cape_surface49_274": 0.0,
+    "iv_cape_surface49_275": 0.0,
+    "iv_cape_surface49_276": 0.0,
+    "iv_cape_surface49_277": 0.0,
+    "iv_cape_surface49_278": 0.0,
+    "iv_cape_surface49_279": 0.0
+  },
+  "upper_root_tuck_down_m": 0.032,
+  "upper_root_tuck_forward_m": 0.03,
+  "surface_rest_centers_source": {
+    "iv_cape_surface49_000": [
+      -27.51041429826888,
+      25.9691238939404,
+      13.028574152167097
+    ],
+    "iv_cape_surface49_001": [
+      -26.201344917137188,
+      25.09974968111851,
+      12.819904109235221
+    ],
+    "iv_cape_surface49_002": [
+      -26.479786430774407,
+      25.237968440642803,
+      12.411801249567949
+    ],
+    "iv_cape_surface49_003": [
+      -27.765139598358683,
+      26.159591071318413,
+      12.64322708544341
+    ],
+    "iv_cape_surface49_004": [
+      -23.017436513462155,
+      22.826521590608827,
+      12.354840549317112
+    ],
+    "iv_cape_surface49_005": [
+      -23.216578251236623,
+      22.920144301098716,
+      11.934654330176906
+    ],
+    "iv_cape_surface49_006": [
+      -19.67957362080161,
+      20.458308888553454,
+      12.1728754933075
+    ],
+    "iv_cape_surface49_007": [
+      -19.7029927338625,
+      20.423671471646145,
+      11.751263443806176
+    ],
+    "iv_cape_surface49_008": [
+      -16.189198432478655,
+      18.04199940300517,
+      12.47096033852517
+    ],
+    "iv_cape_surface49_009": [
+      -16.26420335605658,
+      17.863662617706716,
+      12.10560808271592
+    ],
+    "iv_cape_surface49_010": [
+      -12.929526086375963,
+      15.733724708039302,
+      12.334931640835162
+    ],
+    "iv_cape_surface49_011": [
+      -12.972521610420133,
+      15.319726370230113,
+      12.145387782579105
+    ],
+    "iv_cape_surface49_012": [
+      -10.670816103226505,
+      12.798538483071292,
+      14.342813368091162
+    ],
+    "iv_cape_surface49_013": [
+      -10.750119709699897,
+      13.341006140275297,
+      14.429065657343852
+    ],
+    "iv_cape_surface49_014": [
+      -8.50225940830934,
+      10.381006773789046,
+      16.018491365761868
+    ],
+    "iv_cape_surface49_015": [
+      -8.63763872485427,
+      10.971026483042403,
+      15.81380431545544
+    ],
+    "iv_cape_surface49_016": [
+      -8.828807343114613,
+      10.241051640057773,
+      18.935111795178614
+    ],
+    "iv_cape_surface49_017": [
+      -9.007567107628565,
+      9.54678779413955,
+      19.09361892551536
+    ],
+    "iv_cape_surface49_018": [
+      -6.838225317746761,
+      9.072753926578443,
+      20.493791507063513
+    ],
+    "iv_cape_surface49_019": [
+      -7.082915861279857,
+      9.803354818106238,
+      20.69948598125983
+    ],
+    "iv_cape_surface49_020": [
+      -5.104434148533919,
+      9.81586825500579,
+      23.584568192745447
+    ],
+    "iv_cape_surface49_021": [
+      -5.494270503868135,
+      10.27206020081571,
+      23.65528043790853
+    ],
+    "iv_cape_surface49_022": [
+      -5.196330415032563,
+      10.035756909542908,
+      28.00850045211671
+    ],
+    "iv_cape_surface49_023": [
+      -4.801711500633808,
+      9.817358682310099,
+      27.957917566374523
+    ],
+    "iv_cape_surface49_024": [
+      -4.9724068266836206,
+      9.75454498101416,
+      30.241006250456554
+    ],
+    "iv_cape_surface49_025": [
+      -4.565439722461553,
+      9.57996522343377,
+      30.125035638884288
+    ],
+    "iv_cape_surface49_026": [
+      -4.963777514871536,
+      9.724175219498614,
+      30.827411050871593
+    ],
+    "iv_cape_surface49_027": [
+      -4.577747378697071,
+      9.54335176322813,
+      30.74499833114503
+    ],
+    "iv_cape_surface49_028": [
+      -27.51935992012543,
+      -25.885581200635542,
+      13.016968586921896
+    ],
+    "iv_cape_surface49_029": [
+      -27.761797362732544,
+      -26.075834686955645,
+      12.623669382338807
+    ],
+    "iv_cape_surface49_030": [
+      -26.489821427865763,
+      -25.13557530031828,
+      12.392866512720651
+    ],
+    "iv_cape_surface49_031": [
+      -26.202379029016132,
+      -25.029191207979387,
+      12.804204797951948
+    ],
+    "iv_cape_surface49_032": [
+      -22.997279476531826,
+      -22.771982034910785,
+      12.386503500620883
+    ],
+    "iv_cape_surface49_033": [
+      -23.202757814302803,
+      -22.832015629709826,
+      11.96326791300102
+    ],
+    "iv_cape_surface49_034": [
+      -19.64555258296578,
+      -20.39967862265087,
+      12.236641378757104
+    ],
+    "iv_cape_surface49_035": [
+      -19.722607686387594,
+      -20.401859467656475,
+      11.82002443517401
+    ],
+    "iv_cape_surface49_036": [
+      -16.249012550007475,
+      -18.010598913111632,
+      12.584533922664829
+    ],
+    "iv_cape_surface49_037": [
+      -16.257683787332972,
+      -17.908758557038954,
+      12.184024752189705
+    ],
+    "iv_cape_surface49_038": [
+      -13.004165589781147,
+      -15.7102473370845,
+      12.723833355233587
+    ],
+    "iv_cape_surface49_039": [
+      -13.010810333767495,
+      -15.324623350099353,
+      12.470940077958948
+    ],
+    "iv_cape_surface49_040": [
+      -10.513100931760647,
+      -12.80629513226663,
+      14.446583998628078
+    ],
+    "iv_cape_surface49_041": [
+      -10.779887217031092,
+      -13.208693446471214,
+      14.672178845188805
+    ],
+    "iv_cape_surface49_042": [
+      -8.22293496005043,
+      -10.237079938600894,
+      15.656748931289028
+    ],
+    "iv_cape_surface49_043": [
+      -8.49894395515288,
+      -10.792014441883309,
+      15.50228571993531
+    ],
+    "iv_cape_surface49_044": [
+      -8.04414130143593,
+      -9.993375480515803,
+      18.577708911753504
+    ],
+    "iv_cape_surface49_045": [
+      -8.268232359089385,
+      -9.355648418767684,
+      18.87022663495081
+    ],
+    "iv_cape_surface49_046": [
+      -6.082910312297561,
+      -8.92455312670413,
+      20.253578335602633
+    ],
+    "iv_cape_surface49_047": [
+      -6.4453254499401105,
+      -9.593477855829653,
+      20.48521653959198
+    ],
+    "iv_cape_surface49_048": [
+      -4.852546253698671,
+      -9.674027138405188,
+      23.57734703808569
+    ],
+    "iv_cape_surface49_049": [
+      -5.278909413693295,
+      -10.114078648139468,
+      23.621605015535316
+    ],
+    "iv_cape_surface49_050": [
+      -5.1963557792929445,
+      -10.03576484948288,
+      28.00858819015382
+    ],
+    "iv_cape_surface49_051": [
+      -4.801735287105408,
+      -9.817364981013073,
+      27.957993860319835
+    ],
+    "iv_cape_surface49_052": [
+      -4.972430570791642,
+      -9.754535905819761,
+      30.241093988493663
+    ],
+    "iv_cape_surface49_053": [
+      -4.565463348841237,
+      -9.579954515328879,
+      30.1251176548755
+    ],
+    "iv_cape_surface49_054": [
+      -4.963805530034469,
+      -9.724167103796265,
+      30.827502603605968
+    ],
+    "iv_cape_surface49_055": [
+      -4.577774795083745,
+      -9.543341046822299,
+      30.74509369857667
+    ],
+    "iv_cape_surface49_056": [
+      -27.335164467148953,
+      23.18280570539657,
+      11.963739227009604
+    ],
+    "iv_cape_surface49_057": [
+      -27.107628229920028,
+      23.012125925664662,
+      12.365773130114835
+    ],
+    "iv_cape_surface49_058": [
+      -26.763368415028697,
+      20.10062514561358,
+      12.383253255316356
+    ],
+    "iv_cape_surface49_059": [
+      -27.012306717094052,
+      20.290510866022306,
+      11.973789505014564
+    ],
+    "iv_cape_surface49_060": [
+      -26.591234296183355,
+      17.34474684629616,
+      12.281163572819077
+    ],
+    "iv_cape_surface49_061": [
+      -26.326195937256795,
+      17.129797834429716,
+      12.679878594716808
+    ],
+    "iv_cape_surface49_062": [
+      -26.2423633690739,
+      14.269727835585371,
+      13.134951341629598
+    ],
+    "iv_cape_surface49_063": [
+      -26.017991375200022,
+      14.03741481274741,
+      13.536664318460918
+    ],
+    "iv_cape_surface49_064": [
+      -27.08946923679649,
+      -22.933227266775607,
+      12.350615416538048
+    ],
+    "iv_cape_surface49_065": [
+      -27.295922358153774,
+      -23.1051452960025,
+      11.923114758845985
+    ],
+    "iv_cape_surface49_066": [
+      -26.710833835462704,
+      -20.02763700007435,
+      12.396983805056212
+    ],
+    "iv_cape_surface49_067": [
+      -26.95453225017494,
+      -20.173785356943316,
+      11.972244144864835
+    ],
+    "iv_cape_surface49_068": [
+      -26.499476741571023,
+      -17.23011424696212,
+      12.23967757916582
+    ],
+    "iv_cape_surface49_069": [
+      -26.265841042805686,
+      -17.054943095036794,
+      12.6618312609232
+    ],
+    "iv_cape_surface49_070": [
+      -26.159928446659137,
+      -14.19223971064027,
+      13.115508418328057
+    ],
+    "iv_cape_surface49_071": [
+      -25.964483197740527,
+      -13.937779422784038,
+      13.518921546303758
+    ],
+    "iv_cape_surface49_072": [
+      -8.286124371651955,
+      3.564723186099652,
+      31.735961313322765
+    ],
+    "iv_cape_surface49_073": [
+      -7.923738699520825,
+      3.334321071114473,
+      31.586871500090343
+    ],
+    "iv_cape_surface49_074": [
+      -7.45740867245849,
+      4.676287781326717,
+      31.868956918791515
+    ],
+    "iv_cape_surface49_075": [
+      -7.800829576028864,
+      4.909966238031468,
+      31.975543375090343
+    ],
+    "iv_cape_surface49_076": [
+      -6.095211746977711,
+      6.099928050025157,
+      31.152327890471202
+    ],
+    "iv_cape_surface49_077": [
+      -6.430890242246554,
+      6.3435828911432885,
+      31.130145425871593
+    ],
+    "iv_cape_surface49_078": [
+      -5.736897128494661,
+      7.823544529247217,
+      30.975726480559093
+    ],
+    "iv_cape_surface49_079": [
+      -6.120924053554643,
+      8.05838409812352,
+      31.046569223479015
+    ],
+    "iv_cape_surface49_080": [
+      -8.286122960807946,
+      -3.564674683011335,
+      31.73599183090089
+    ],
+    "iv_cape_surface49_081": [
+      -7.8008319333731375,
+      -4.909921400060335,
+      31.975577707365733
+    ],
+    "iv_cape_surface49_082": [
+      -7.457410872222031,
+      -4.67624365177854,
+      31.86898743636964
+    ],
+    "iv_cape_surface49_083": [
+      -7.9237380869793235,
+      -3.3342718587261992,
+      31.586898202971202
+    ],
+    "iv_cape_surface49_084": [
+      -6.095221582495899,
+      -6.099893422140187,
+      31.15238129623292
+    ],
+    "iv_cape_surface49_085": [
+      -6.430900242073047,
+      -6.34354756005645,
+      31.130195016936046
+    ],
+    "iv_cape_surface49_086": [
+      -5.736913848382911,
+      -7.823522063918197,
+      30.97579895980714
+    ],
+    "iv_cape_surface49_087": [
+      -6.120941408643127,
+      -8.058358989640096,
+      31.04664170272706
+    ],
+    "iv_cape_surface49_088": [
+      -26.046435420255637,
+      22.299129985236117,
+      11.712386008234727
+    ],
+    "iv_cape_surface49_089": [
+      -25.735466677975026,
+      19.430989216710206,
+      11.735408342857202
+    ],
+    "iv_cape_surface49_090": [
+      -22.830080318227548,
+      20.03757729410274,
+      11.246564339098864
+    ],
+    "iv_cape_surface49_091": [
+      -19.42600299910543,
+      17.602357408567503,
+      11.093109963494262
+    ],
+    "iv_cape_surface49_092": [
+      -25.04944621072415,
+      13.369529485363737,
+      12.942429988169048
+    ],
+    "iv_cape_surface49_093": [
+      -25.37369989309158,
+      16.481652461453187,
+      11.942730524986157
+    ],
+    "iv_cape_surface49_094": [
+      -22.13166487089813,
+      11.225314043586321,
+      12.080823300223233
+    ],
+    "iv_cape_surface49_095": [
+      -22.385959475795854,
+      14.25391716029699,
+      11.140186329080043
+    ],
+    "iv_cape_surface49_096": [
+      -18.765391609794204,
+      8.89969667991412,
+      11.787241504040411
+    ],
+    "iv_cape_surface49_097": [
+      -22.59900885907499,
+      17.247595500167556,
+      11.115533308622096
+    ],
+    "iv_cape_surface49_098": [
+      -18.968918329970332,
+      11.877025011710678,
+      11.239462285562889
+    ],
+    "iv_cape_surface49_099": [
+      -15.478463354848925,
+      6.1823750494646506,
+      12.403459959618939
+    ],
+    "iv_cape_surface49_100": [
+      -19.262464398457798,
+      14.73785659077158,
+      11.0327177110813
+    ],
+    "iv_cape_surface49_101": [
+      -15.681178276286579,
+      9.2275463981851,
+      11.94539389713381
+    ],
+    "iv_cape_surface49_102": [
+      -12.534072445335624,
+      6.792273292630266,
+      12.975718640378977
+    ],
+    "iv_cape_surface49_103": [
+      -12.270913653482292,
+      3.9501821722350523,
+      14.11701294442977
+    ],
+    "iv_cape_surface49_104": [
+      -16.00505856725395,
+      12.10437979848641,
+      11.700640975648316
+    ],
+    "iv_cape_surface49_105": [
+      -12.751466395684142,
+      9.64162376635823,
+      12.267903331707696
+    ],
+    "iv_cape_surface49_106": [
+      -16.157021429390184,
+      14.930272809760579,
+      11.632266215690423
+    ],
+    "iv_cape_surface49_107": [
+      -12.885541123021646,
+      12.405816842534529,
+      11.794785169901745
+    ],
+    "iv_cape_surface49_108": [
+      -12.01976216136947,
+      7.415749176275982,
+      16.326310386815354
+    ],
+    "iv_cape_surface49_109": [
+      -11.396192924458429,
+      9.889213881338952,
+      15.132792532993099
+    ],
+    "iv_cape_surface49_110": [
+      -9.205928325381166,
+      7.390581410408912,
+      16.57140629156106
+    ],
+    "iv_cape_surface49_111": [
+      -12.894063725558045,
+      4.8534778066728625,
+      16.91297583635036
+    ],
+    "iv_cape_surface49_112": [
+      -13.609060421750526,
+      2.301139670816485,
+      17.301727662837298
+    ],
+    "iv_cape_surface49_113": [
+      -10.792943400973268,
+      2.315318798650328,
+      17.906395775881776
+    ],
+    "iv_cape_surface49_114": [
+      -11.758152833316874,
+      0.19022180588076681,
+      19.031624428092048
+    ],
+    "iv_cape_surface49_115": [
+      -9.884415096186565,
+      4.674563863131634,
+      17.298325509012724
+    ],
+    "iv_cape_surface49_116": [
+      -10.412546156177134,
+      2.0075282200789766,
+      20.98203020989442
+    ],
+    "iv_cape_surface49_117": [
+      -10.541008386346117,
+      -0.32140592950819763,
+      21.44502490136078
+    ],
+    "iv_cape_surface49_118": [
+      -8.354505452640074,
+      -0.41861858004227037,
+      22.741251343315835
+    ],
+    "iv_cape_surface49_119": [
+      -10.011332804591316,
+      4.430328284090821,
+      20.426000064352795
+    ],
+    "iv_cape_surface49_120": [
+      -7.974809919665006,
+      1.5422499726522954,
+      21.893685071940922
+    ],
+    "iv_cape_surface49_121": [
+      -8.108459387185063,
+      2.0503046188348377,
+      25.57307344629692
+    ],
+    "iv_cape_surface49_122": [
+      -9.547385719722765,
+      6.963665835117455,
+      19.824792536338364
+    ],
+    "iv_cape_surface49_123": [
+      -7.589517943146245,
+      3.7916979028837106,
+      21.34778125290175
+    ],
+    "iv_cape_surface49_124": [
+      -7.358878039748696,
+      6.372072689168152,
+      21.12243360833599
+    ],
+    "iv_cape_surface49_125": [
+      -6.874338154542739,
+      3.5784269363603363,
+      25.089319726801907
+    ],
+    "iv_cape_surface49_126": [
+      -5.6196572198418915,
+      2.3689545400018086,
+      27.742942777373326
+    ],
+    "iv_cape_surface49_127": [
+      -5.698232243972296,
+      4.826559397147156,
+      24.237892451803514
+    ],
+    "iv_cape_surface49_128": [
+      -5.212139533339726,
+      7.2070739336679495,
+      24.016615612904637
+    ],
+    "iv_cape_surface49_129": [
+      -5.323591914429218,
+      3.916205354895987,
+      27.863961062179065
+    ],
+    "iv_cape_surface49_130": [
+      -7.675014745022192,
+      3.2475232730176216,
+      30.371587152556163
+    ],
+    "iv_cape_surface49_131": [
+      -5.701959620302014,
+      8.198567405650786,
+      27.773816461638194
+    ],
+    "iv_cape_surface49_132": [
+      -5.281960264161115,
+      6.314034090754475,
+      27.652608505441368
+    ],
+    "iv_cape_surface49_133": [
+      -7.57996527693971,
+      4.919248275683176,
+      30.81043564803956
+    ],
+    "iv_cape_surface49_134": [
+      -6.085284892840268,
+      6.272473479722515,
+      30.164592142180187
+    ],
+    "iv_cape_surface49_135": [
+      -5.812042791925229,
+      7.9955769108466574,
+      30.290580148771983
+    ],
+    "iv_cape_surface49_136": [
+      -26.013303981787395,
+      -22.19552375579598,
+      11.743126352149861
+    ],
+    "iv_cape_surface49_137": [
+      -25.67491314952189,
+      -19.3296557888815,
+      11.696831143301424
+    ],
+    "iv_cape_surface49_138": [
+      -22.78065087114115,
+      -19.961611511229112,
+      11.25817985579313
+    ],
+    "iv_cape_surface49_139": [
+      -25.25278076074903,
+      -16.397314565206873,
+      11.932977763622377
+    ],
+    "iv_cape_surface49_140": [
+      -24.963858785937894,
+      -13.289577890269555,
+      12.95691224900815
+    ],
+    "iv_cape_surface49_141": [
+      -22.105467724541036,
+      -11.084824416170338,
+      12.110211910190184
+    ],
+    "iv_cape_surface49_142": [
+      -22.24328975257189,
+      -14.190109884373873,
+      11.26630679484545
+    ],
+    "iv_cape_surface49_143": [
+      -18.610298179877795,
+      -8.863638447389082,
+      12.084025533291289
+    ],
+    "iv_cape_surface49_144": [
+      -22.503464086583897,
+      -17.17538850544363,
+      11.158477404832874
+    ],
+    "iv_cape_surface49_145": [
+      -18.790019441662682,
+      -11.864803724449176,
+      11.310107203639276
+    ],
+    "iv_cape_surface49_146": [
+      -15.211707004945573,
+      -6.211077491830559,
+      12.217767292587357
+    ],
+    "iv_cape_surface49_147": [
+      -19.091852842853942,
+      -14.728483863852079,
+      11.13641532449747
+    ],
+    "iv_cape_surface49_148": [
+      -19.376269455566593,
+      -17.52416480320895,
+      11.150775139465427
+    ],
+    "iv_cape_surface49_149": [
+      -15.471292053047298,
+      -9.284618478838572,
+      12.11877241651317
+    ],
+    "iv_cape_surface49_150": [
+      -15.766689247460208,
+      -12.168303915012768,
+      11.7530834560553
+    ],
+    "iv_cape_surface49_151": [
+      -15.9905445332666,
+      -14.995169476524845,
+      11.655832816272563
+    ],
+    "iv_cape_surface49_152": [
+      -12.52250373181071,
+      -9.674337736205201,
+      12.229909612694417
+    ],
+    "iv_cape_surface49_153": [
+      -12.276072052716195,
+      -6.812957201912165,
+      12.87994131356201
+    ],
+    "iv_cape_surface49_154": [
+      -12.088736821911896,
+      -3.982784887772406,
+      14.06445139372833
+    ],
+    "iv_cape_surface49_155": [
+      -12.737075484578826,
+      -12.454630186119225,
+      11.909353323234189
+    ],
+    "iv_cape_surface49_156": [
+      -12.641920693192718,
+      -4.9443541907804045,
+      16.850518908191667
+    ],
+    "iv_cape_surface49_157": [
+      -13.375628630384211,
+      -2.4156396712829773,
+      17.311113431404998
+    ],
+    "iv_cape_surface49_158": [
+      -11.572037942964444,
+      -7.422504448621895,
+      16.22864713017368
+    ],
+    "iv_cape_surface49_159": [
+      -10.565589415728759,
+      -2.3164461039810655,
+      17.936547717313235
+    ],
+    "iv_cape_surface49_160": [
+      -11.636680848902618,
+      -0.2692577979482411,
+      19.112870383828664
+    ],
+    "iv_cape_surface49_161": [
+      -10.86866354743956,
+      -9.842589510455344,
+      14.972190441023526
+    ],
+    "iv_cape_surface49_162": [
+      -8.756097213184407,
+      -7.236621418264926,
+      16.33302924901267
+    ],
+    "iv_cape_surface49_163": [
+      -9.888431815635178,
+      -2.0237212651897956,
+      20.963964691259143
+    ],
+    "iv_cape_surface49_164": [
+      -10.288610647373062,
+      0.3393403924141612,
+      21.431423819949107
+    ],
+    "iv_cape_surface49_165": [
+      -9.552581627357736,
+      -4.590442879846557,
+      17.187773400229553
+    ],
+    "iv_cape_surface49_166": [
+      -8.139884608658258,
+      0.5590744492790489,
+      22.829952779942563
+    ],
+    "iv_cape_surface49_167": [
+      -9.311022176983808,
+      -4.386407219815764,
+      20.31226493313583
+    ],
+    "iv_cape_surface49_168": [
+      -8.71226188834321,
+      -6.8650707943002045,
+      19.61353967873795
+    ],
+    "iv_cape_surface49_169": [
+      -7.547758899570429,
+      -1.4804803536613869,
+      22.06681965081778
+    ],
+    "iv_cape_surface49_170": [
+      -8.266013281348876,
+      -1.8848383600099172,
+      25.69285082615295
+    ],
+    "iv_cape_surface49_171": [
+      -6.962115200758695,
+      -3.6999942757458393,
+      21.372438656468283
+    ],
+    "iv_cape_surface49_172": [
+      -6.440736515834632,
+      -6.15778881293366,
+      20.69055078620442
+    ],
+    "iv_cape_surface49_173": [
+      -7.536927811132508,
+      -3.7000318155234684,
+      25.180734178062682
+    ],
+    "iv_cape_surface49_174": [
+      -5.78214629789135,
+      -2.3411371145515822,
+      27.632829699591372
+    ],
+    "iv_cape_surface49_175": [
+      -6.850405317186145,
+      -5.326195634221878,
+      24.429221421565394
+    ],
+    "iv_cape_surface49_176": [
+      -5.219943051122948,
+      -7.09666498448543,
+      24.053097973456016
+    ],
+    "iv_cape_surface49_177": [
+      -5.499711239962235,
+      -3.912607567693694,
+      27.634723664045545
+    ],
+    "iv_cape_surface49_178": [
+      -7.675015027626541,
+      -3.2474847187734226,
+      30.371610040739757
+    ],
+    "iv_cape_surface49_179": [
+      -5.264405740119757,
+      -6.31506125490378,
+      27.67009064702763
+    ],
+    "iv_cape_surface49_180": [
+      -5.70197850044234,
+      -8.198565467878934,
+      27.773885126188976
+    ],
+    "iv_cape_surface49_181": [
+      -7.579968594220743,
+      -4.919212646557473,
+      30.810477609709483
+    ],
+    "iv_cape_surface49_182": [
+      -6.08529484471697,
+      -6.272446487926207,
+      30.164639825896007
+    ],
+    "iv_cape_surface49_183": [
+      -5.812059150987556,
+      -7.995558209540577,
+      30.290650720671398
+    ],
+    "iv_cape_surface49_184": [
+      -7.907145103874727,
+      5.1619041400893355,
+      30.882987375334483
+    ],
+    "iv_cape_surface49_185": [
+      -8.053525137320014,
+      3.4932738278878928,
+      30.480788583830577
+    ],
+    "iv_cape_surface49_186": [
+      -6.501082988949426,
+      6.542798326950417,
+      30.258511896208507
+    ],
+    "iv_cape_surface49_187": [
+      -5.592500142998022,
+      4.284083855187477,
+      27.897858624765792
+    ],
+    "iv_cape_surface49_188": [
+      -5.600252791807955,
+      2.6592406701236264,
+      27.646906821703578
+    ],
+    "iv_cape_surface49_189": [
+      -5.628880388107642,
+      6.644086680482462,
+      27.641916882850165
+    ],
+    "iv_cape_surface49_190": [
+      -6.253802318781737,
+      8.171977244428192,
+      30.456591959074718
+    ],
+    "iv_cape_surface49_191": [
+      -6.089753077792494,
+      8.446107056668652,
+      27.821214075163585
+    ],
+    "iv_cape_surface49_192": [
+      -5.460851210797663,
+      7.649194432454326,
+      23.991804206542835
+    ],
+    "iv_cape_surface49_193": [
+      -6.202064293499264,
+      5.2045775276239485,
+      24.113294891102196
+    ],
+    "iv_cape_surface49_194": [
+      -7.853585755541284,
+      7.182869786505462,
+      21.394852345717663
+    ],
+    "iv_cape_surface49_195": [
+      -7.3020221261653155,
+      3.852961624479392,
+      25.000844500339074
+    ],
+    "iv_cape_surface49_196": [
+      -8.282842033245505,
+      2.2555110035445054,
+      25.799298124585015
+    ],
+    "iv_cape_surface49_197": [
+      -7.994477017109011,
+      4.564302680239418,
+      21.542905701841033
+    ],
+    "iv_cape_surface49_198": [
+      -8.416964153255257,
+      2.2877271955420935,
+      22.145395515807905
+    ],
+    "iv_cape_surface49_199": [
+      -8.489894214551496,
+      0.05411067561875166,
+      22.676109283501717
+    ],
+    "iv_cape_surface49_200": [
+      -9.534205459681422,
+      7.66187131427786,
+      19.58493647076306
+    ],
+    "iv_cape_surface49_201": [
+      -10.07577325124139,
+      5.129828593624556,
+      20.244100827001315
+    ],
+    "iv_cape_surface49_202": [
+      -9.384343370504107,
+      7.992422716387248,
+      16.44048767649314
+    ],
+    "iv_cape_surface49_203": [
+      -10.455199399430477,
+      2.728729403557935,
+      20.871592828186323
+    ],
+    "iv_cape_surface49_204": [
+      -10.492619261386595,
+      0.19986913140210227,
+      21.247234302735837
+    ],
+    "iv_cape_surface49_205": [
+      -11.7560309499207,
+      0.9035301344373743,
+      18.96049162842792
+    ],
+    "iv_cape_surface49_206": [
+      -10.800787233897312,
+      2.8728129181351503,
+      17.90212826878189
+    ],
+    "iv_cape_surface49_207": [
+      -9.963543817516285,
+      5.257194126418263,
+      17.233291373490484
+    ],
+    "iv_cape_surface49_208": [
+      -13.371015338710487,
+      2.504564591353765,
+      16.901876054670513
+    ],
+    "iv_cape_surface49_209": [
+      -12.074267456070263,
+      7.730803080249132,
+      16.140630162214627
+    ],
+    "iv_cape_surface49_210": [
+      -11.54260843417493,
+      10.494067672553316,
+      15.429262028284041
+    ],
+    "iv_cape_surface49_211": [
+      -12.81941959613049,
+      5.100417295577639,
+      16.584968671798713
+    ],
+    "iv_cape_surface49_212": [
+      -12.430155206479771,
+      4.171032815795752,
+      13.804975751773565
+    ],
+    "iv_cape_surface49_213": [
+      -12.969358164025177,
+      12.800128982921754,
+      12.092392052771062
+    ],
+    "iv_cape_surface49_214": [
+      -12.604968688768164,
+      7.099976349279072,
+      12.868118315526125
+    ],
+    "iv_cape_surface49_215": [
+      -15.460794423469117,
+      6.433770852754303,
+      12.733108503431062
+    ],
+    "iv_cape_surface49_216": [
+      -12.886210315762533,
+      9.989268445433225,
+      12.303026807249102
+    ],
+    "iv_cape_surface49_217": [
+      -16.143610809478098,
+      15.151556470014466,
+      11.92264332836583
+    ],
+    "iv_cape_surface49_218": [
+      -15.680848058417538,
+      9.50272393522752,
+      12.47285924180116
+    ],
+    "iv_cape_surface49_219": [
+      -16.045647521333677,
+      12.327649246365613,
+      12.098736774582715
+    ],
+    "iv_cape_surface49_220": [
+      -19.371029707060284,
+      17.61849389514778,
+      11.538330607425124
+    ],
+    "iv_cape_surface49_221": [
+      -22.66933291211258,
+      19.95005009392345,
+      11.638041789868069
+    ],
+    "iv_cape_surface49_222": [
+      -19.209490865229085,
+      14.736294676438337,
+      11.271007076398304
+    ],
+    "iv_cape_surface49_223": [
+      -18.976733489260027,
+      11.737602805726691,
+      11.513498583309554
+    ],
+    "iv_cape_surface49_224": [
+      -18.868514260178937,
+      8.656882683005627,
+      12.18227183689799
+    ],
+    "iv_cape_surface49_225": [
+      -22.45794090684674,
+      17.069909777510865,
+      11.465901034616321
+    ],
+    "iv_cape_surface49_226": [
+      -22.246226276816166,
+      14.027116344518966,
+      11.567691826349002
+    ],
+    "iv_cape_surface49_227": [
+      -22.054781046036034,
+      10.927417039592338,
+      12.50155654804666
+    ],
+    "iv_cape_surface49_228": [
+      -25.48564471841283,
+      19.247585556496297,
+      12.163347866045983
+    ],
+    "iv_cape_surface49_229": [
+      -25.812722669452054,
+      22.14477146975765,
+      12.158218429463599
+    ],
+    "iv_cape_surface49_230": [
+      -25.125276421340427,
+      16.262563318685057,
+      12.297145169174554
+    ],
+    "iv_cape_surface49_231": [
+      -24.80453197758361,
+      13.150939852578336,
+      13.372891176524014
+    ],
+    "iv_cape_surface49_232": [
+      -7.907148584790088,
+      -5.161866859818522,
+      30.883021707609874
+    ],
+    "iv_cape_surface49_233": [
+      -8.053527492995256,
+      -3.493236687324721,
+      30.480805749968273
+    ],
+    "iv_cape_surface49_234": [
+      -6.50109359995632,
+      -6.542770101086297,
+      30.25856720931886
+    ],
+    "iv_cape_surface49_235": [
+      -5.608532979458386,
+      -4.220987645169745,
+      27.925207318042467
+    ],
+    "iv_cape_surface49_236": [
+      -5.6568338937497895,
+      -2.606856225405124,
+      27.61440182629074
+    ],
+    "iv_cape_surface49_237": [
+      -5.561426399698354,
+      -6.57853937173134,
+      27.658738795167963
+    ],
+    "iv_cape_surface49_238": [
+      -6.253816412612217,
+      -8.171953953688098,
+      30.456658716276866
+    ],
+    "iv_cape_surface49_239": [
+      -6.089773078535311,
+      -8.446104857388063,
+      27.821286554411632
+    ],
+    "iv_cape_surface49_240": [
+      -5.376351531242253,
+      -7.504908937125306,
+      24.039746100589213
+    ],
+    "iv_cape_surface49_241": [
+      -6.314094552379355,
+      -5.138193540305985,
+      24.164352331166366
+    ],
+    "iv_cape_surface49_242": [
+      -7.034630852845748,
+      -6.877095805127725,
+      20.952597687314746
+    ],
+    "iv_cape_surface49_243": [
+      -7.48013469101028,
+      -3.8708974781135828,
+      25.09051946420289
+    ],
+    "iv_cape_surface49_244": [
+      -8.364648079811596,
+      -2.1925027495769287,
+      25.831812415761696
+    ],
+    "iv_cape_surface49_245": [
+      -7.551671111536932,
+      -4.335735573787853,
+      21.36990631585849
+    ],
+    "iv_cape_surface49_246": [
+      -8.030528988025491,
+      -2.119709755942757,
+      22.173611553738503
+    ],
+    "iv_cape_surface49_247": [
+      -8.279407934664608,
+      0.08814228204133617,
+      22.76059893034782
+    ],
+    "iv_cape_surface49_248": [
+      -8.892295100055863,
+      -7.500525483311072,
+      19.376670252349026
+    ],
+    "iv_cape_surface49_249": [
+      -9.576560406131893,
+      -5.036823753821704,
+      20.13124812338665
+    ],
+    "iv_cape_surface49_250": [
+      -10.002334291522573,
+      -2.6655490376635016,
+      20.8356131084116
+    ],
+    "iv_cape_surface49_251": [
+      -10.162204141975552,
+      -0.13688361508613917,
+      21.167410021342405
+    ],
+    "iv_cape_surface49_252": [
+      -11.672710266111654,
+      -0.98434935282328,
+      19.08951150650635
+    ],
+    "iv_cape_surface49_253": [
+      -8.973041535662196,
+      -7.778404209542972,
+      16.225222924723205
+    ],
+    "iv_cape_surface49_254": [
+      -9.66240861198461,
+      -5.100534004396062,
+      17.119765334407514
+    ],
+    "iv_cape_surface49_255": [
+      -10.595267298215486,
+      -2.7887041206504537,
+      17.903807678554966
+    ],
+    "iv_cape_surface49_256": [
+      -13.166136292649707,
+      -2.5338466358989744,
+      16.87104010447238
+    ],
+    "iv_cape_surface49_257": [
+      -11.685220503637598,
+      -7.665290262249813,
+      16.06966563314591
+    ],
+    "iv_cape_surface49_258": [
+      -11.090424455888408,
+      -10.255036250556627,
+      15.075461772704701
+    ],
+    "iv_cape_surface49_259": [
+      -12.583631733606204,
+      -5.086947788784178,
+      16.535102477363207
+    ],
+    "iv_cape_surface49_260": [
+      -12.27273769963192,
+      -4.166768207606122,
+      13.74221091728734
+    ],
+    "iv_cape_surface49_261": [
+      -12.87395663745594,
+      -12.82110996244715,
+      12.173958135588373
+    ],
+    "iv_cape_surface49_262": [
+      -12.432163155189315,
+      -7.107595650486219,
+      12.826268248488867
+    ],
+    "iv_cape_surface49_263": [
+      -15.273401662276111,
+      -6.417372104941819,
+      12.565263076600079
+    ],
+    "iv_cape_surface49_264": [
+      -12.72600468442986,
+      -10.010289690635041,
+      12.340740241099228
+    ],
+    "iv_cape_surface49_265": [
+      -16.100950541696452,
+      -15.098625387856137,
+      11.987523588278675
+    ],
+    "iv_cape_surface49_266": [
+      -15.517487549607344,
+      -9.511692068829484,
+      12.523676635282328
+    ],
+    "iv_cape_surface49_267": [
+      -15.888128496061496,
+      -12.344940654681933,
+      12.133431304067281
+    ],
+    "iv_cape_surface49_268": [
+      -19.309461639148253,
+      -17.583441454152688,
+      11.567077880252455
+    ],
+    "iv_cape_surface49_269": [
+      -22.624788881766378,
+      -19.906731578684102,
+      11.637604188343952
+    ],
+    "iv_cape_surface49_270": [
+      -19.093124800147354,
+      -14.733176805765183,
+      11.41146503482906
+    ],
+    "iv_cape_surface49_271": [
+      -18.849004538544975,
+      -11.736846766575077,
+      11.61742527732318
+    ],
+    "iv_cape_surface49_272": [
+      -18.659465888414854,
+      -8.725118572088835,
+      12.5357319713971
+    ],
+    "iv_cape_surface49_273": [
+      -22.376001064091767,
+      -17.023734839652448,
+      11.522871583043573
+    ],
+    "iv_cape_surface49_274": [
+      -22.150118872911754,
+      -13.981213205750224,
+      11.598957331835823
+    ],
+    "iv_cape_surface49_275": [
+      -21.937736540765933,
+      -10.892692833485503,
+      12.564751866578554
+    ],
+    "iv_cape_surface49_276": [
+      -25.437892058769187,
+      -19.177040809785744,
+      12.142686382025893
+    ],
+    "iv_cape_surface49_277": [
+      -25.786585335660117,
+      -22.071559478640303,
+      12.171455713232286
+    ],
+    "iv_cape_surface49_278": [
+      -25.05122253196263,
+      -16.19485671437152,
+      12.307076296008928
+    ],
+    "iv_cape_surface49_279": [
+      -24.716821837338614,
+      -13.092059796269892,
+      13.403930803848384
+    ]
+  },
+  "no_new_bones": true
+}

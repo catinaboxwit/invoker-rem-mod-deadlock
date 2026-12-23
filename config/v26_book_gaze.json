@@ -1,0 +1,888 @@
+{
+  "eye_origin_head_local_m": [
+    0.08100000023841858,
+    0.08500000089406967,
+    0.0
+  ],
+  "eye_origin_is_geometric_approximation": true,
+  "head_forward_local": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "turn_in_seconds": [
+    0.8,
+    1.2
+  ],
+  "only_head_orientation_changed_from_test25": true,
+  "clips": [
+    {
+      "clip": "weapon_to_occ_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.46920156478881836,
+            0.5427820086479187,
+            0.17161612212657928
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 119.81851155267864
+        },
+        {
+          "time": 0.0333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.5684455633163452,
+            0.4401756227016449,
+            0.14307373762130737
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 107.5324150849839
+        },
+        {
+          "time": 0.0666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.5974130630493164,
+            0.2875502407550812,
+            0.11616513133049011
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 85.58327433806777
+        },
+        {
+          "time": 0.1,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.5974796414375305,
+            0.1580856442451477,
+            0.13648007810115814
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 68.06303998485217
+        },
+        {
+          "time": 0.1333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.6366255879402161,
+            0.042458560317754745,
+            0.18917642533779144
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 59.02083941061743
+        },
+        {
+          "time": 0.1666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.7927360534667969,
+            -0.15476615726947784,
+            0.31013616919517517
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 51.153547486840765
+        },
+        {
+          "time": 0.2,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.8941136002540588,
+            -0.31783586740493774,
+            0.49389976263046265
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 48.7935941851963
+        },
+        {
+          "time": 0.2333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.9942579865455627,
+            -0.06864796578884125,
+            0.9797160029411316
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 57.23683156545053
+        },
+        {
+          "time": 0.2666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.9646880030632019,
+            -0.26573216915130615,
+            1.491191029548645
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 43.93207043965632
+        },
+        {
+          "time": 0.3,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.8617951273918152,
+            -0.4887961149215698,
+            1.7831755876541138
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 33.56014131704682
+        },
+        {
+          "time": 0.3333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.7372303009033203,
+            -0.5031359791755676,
+            2.002370834350586
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 35.0351821400136
+        },
+        {
+          "time": 0.3666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.6175881028175354,
+            -0.45132124423980713,
+            2.1759159564971924
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 39.70326809806965
+        },
+        {
+          "time": 0.4,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.5232475399971008,
+            -0.3655601739883423,
+            2.28328537940979
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 44.652167038567015
+        },
+        {
+          "time": 0.4333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.4705989956855774,
+            -0.27873605489730835,
+            2.335719585418701
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 48.463614086014644
+        },
+        {
+          "time": 0.4666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.420003741979599,
+            -0.21086397767066956,
+            2.342280387878418
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 51.05470440426693
+        },
+        {
+          "time": 0.5,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.34646856784820557,
+            -0.16314120590686798,
+            2.3121838569641113
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 53.052124925145456
+        },
+        {
+          "time": 0.5333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.28777891397476196,
+            -0.13298749923706055,
+            2.2681884765625
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 54.42860953348354
+        },
+        {
+          "time": 0.5666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.23983629047870636,
+            -0.11057089269161224,
+            2.1878204345703125
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 55.3249386733589
+        },
+        {
+          "time": 0.6,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.22606009244918823,
+            -0.1361599564552307,
+            2.079941749572754
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 53.19719131292736
+        },
+        {
+          "time": 0.6333,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.23555074632167816,
+            -0.1308986246585846,
+            1.9495720863342285
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 51.83393678101159
+        },
+        {
+          "time": 0.6666,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.26778510212898254,
+            -0.1339995563030243,
+            1.8108822107315063
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 49.48976804653902
+        },
+        {
+          "time": 0.7,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.30845582485198975,
+            -0.1263131946325302,
+            1.672428846359253
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 48.211183954669316
+        },
+        {
+          "time": 0.7332,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.38248851895332336,
+            -0.08874349296092987,
+            1.5180952548980713
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 54.20741044211809
+        },
+        {
+          "time": 0.7665,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.42542657256126404,
+            -0.06495185941457748,
+            1.2968178987503052
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 64.89295111556332
+        },
+        {
+          "time": 0.8,
+          "blend": 0.0,
+          "book_center_world_m": [
+            0.41117432713508606,
+            -0.16787151992321014,
+            1.158948540687561
+          ],
+          "head_turn_degrees": 0.0,
+          "gaze_error_degrees": 62.558447098766315
+        },
+        {
+          "time": 0.8333,
+          "blend": 0.019637748843749993,
+          "book_center_world_m": [
+            0.466225266456604,
+            -0.10018660128116608,
+            1.001960277557373
+          ],
+          "head_turn_degrees": 1.4274332508820715,
+          "gaze_error_degrees": 82.06761887791129
+        },
+        {
+          "time": 0.8666,
+          "blend": 0.07393524074999998,
+          "book_center_world_m": [
+            0.48991858959198,
+            -0.13463757932186127,
+            0.9393348693847656
+          ],
+          "head_turn_degrees": 5.72622236991867,
+          "gaze_error_degrees": 81.88579924220555
+        },
+        {
+          "time": 0.9,
+          "blend": 0.15624999999999994,
+          "book_center_world_m": [
+            0.4882621169090271,
+            -0.14813147485256195,
+            0.9081661701202393
+          ],
+          "head_turn_degrees": 12.571222501153512,
+          "gaze_error_degrees": 77.6068359913543
+        },
+        {
+          "time": 0.9333,
+          "blend": 0.2591481550937499,
+          "book_center_world_m": [
+            0.47845643758773804,
+            -0.16635312139987946,
+            0.8875673413276672
+          ],
+          "head_turn_degrees": 20.861393287478844,
+          "gaze_error_degrees": 68.76700709203787
+        },
+        {
+          "time": 0.9666,
+          "blend": 0.3759143657499999,
+          "book_center_world_m": [
+            0.4650460481643677,
+            -0.18978457152843475,
+            0.8796804547309875
+          ],
+          "head_turn_degrees": 29.484680178244734,
+          "gaze_error_degrees": 57.11768916066341
+        },
+        {
+          "time": 1.0,
+          "blend": 0.4999999999999998,
+          "book_center_world_m": [
+            0.4458819627761841,
+            -0.21917478740215302,
+            0.8817718029022217
+          ],
+          "head_turn_degrees": 37.45307935148186,
+          "gaze_error_degrees": 44.21512372414541
+        },
+        {
+          "time": 1.0333,
+          "blend": 0.6237210613437502,
+          "book_center_world_m": [
+            0.4241800010204315,
+            -0.24916420876979828,
+            0.8873794078826904
+          ],
+          "head_turn_degrees": 44.31440447966051,
+          "gaze_error_degrees": 31.813071134911354
+        },
+        {
+          "time": 1.0666,
+          "blend": 0.7405184907499998,
+          "book_center_world_m": [
+            0.4015082120895386,
+            -0.276773601770401,
+            0.8939526677131653
+          ],
+          "head_turn_degrees": 49.82726316353089,
+          "gaze_error_degrees": 20.8619351404956
+        },
+        {
+          "time": 1.1,
+          "blend": 0.8437500000000002,
+          "book_center_world_m": [
+            0.3799406588077545,
+            -0.3027963936328888,
+            0.8971190452575684
+          ],
+          "head_turn_degrees": 53.8210765865288,
+          "gaze_error_degrees": 11.911647568148076
+        },
+        {
+          "time": 1.1333,
+          "blend": 0.92585646759375,
+          "book_center_world_m": [
+            0.3766367733478546,
+            -0.3041817247867584,
+            0.8983511924743652
+          ],
+          "head_turn_degrees": 58.847189266000555,
+          "gaze_error_degrees": 5.638298107957077
+        },
+        {
+          "time": 1.1666,
+          "blend": 0.9802476157500001,
+          "book_center_world_m": [
+            0.3726702928543091,
+            -0.30580660700798035,
+            0.8966044187545776
+          ],
+          "head_turn_degrees": 62.011585370516684,
+          "gaze_error_degrees": 1.497240431873206
+        },
+        {
+          "time": 1.2,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3689182698726654,
+            -0.30727219581604004,
+            0.8934618234634399
+          ],
+          "head_turn_degrees": 62.96228203344332,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.2333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3660571575164795,
+            -0.3083578050136566,
+            0.8904651999473572
+          ],
+          "head_turn_degrees": 62.72282243133184,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.2666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3649785816669464,
+            -0.3087359666824341,
+            0.8890595436096191
+          ],
+          "head_turn_degrees": 62.627513971653485,
+          "gaze_error_degrees": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "out_of_combat_stand_idle",
+      "samples": [
+        {
+          "time": 0.0,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3652573823928833,
+            -0.3118502199649811,
+            0.8875821232795715
+          ],
+          "head_turn_degrees": 60.041857068885946,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.0333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3524664342403412,
+            -0.31931522488594055,
+            0.891896665096283
+          ],
+          "head_turn_degrees": 60.08371929830896,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.0666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.33770161867141724,
+            -0.329537034034729,
+            0.8935427665710449
+          ],
+          "head_turn_degrees": 59.84722399829727,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.1,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3230145573616028,
+            -0.33989784121513367,
+            0.8934482336044312
+          ],
+          "head_turn_degrees": 59.55367612814846,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.1333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.31069624423980713,
+            -0.3480793535709381,
+            0.8925831317901611
+          ],
+          "head_turn_degrees": 59.413650419974026,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.1666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.30144035816192627,
+            -0.35320180654525757,
+            0.8926132917404175
+          ],
+          "head_turn_degrees": 59.44903763006386,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.2,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.2949472963809967,
+            -0.35598278045654297,
+            0.8938337564468384
+          ],
+          "head_turn_degrees": 59.550950882669625,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.2333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.29094260931015015,
+            -0.35710009932518005,
+            0.8954534530639648
+          ],
+          "head_turn_degrees": 59.7380912357388,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.2666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.28949329257011414,
+            -0.3567545413970947,
+            0.8974959850311279
+          ],
+          "head_turn_degrees": 60.016653670848605,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.3,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.2910017967224121,
+            -0.3547707498073578,
+            0.899957001209259
+          ],
+          "head_turn_degrees": 60.366318375218235,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.3333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.2967618405818939,
+            -0.35082581639289856,
+            0.9015410542488098
+          ],
+          "head_turn_degrees": 60.9729006452179,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.3666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3078150451183319,
+            -0.34458044171333313,
+            0.9010046124458313
+          ],
+          "head_turn_degrees": 61.96161150871227,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.4,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3226577639579773,
+            -0.33669188618659973,
+            0.8983238339424133
+          ],
+          "head_turn_degrees": 63.11272378010202,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.4333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.34004029631614685,
+            -0.32764172554016113,
+            0.8934875130653381
+          ],
+          "head_turn_degrees": 64.3046464317826,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.4666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3593830466270447,
+            -0.3173478841781616,
+            0.8863435387611389
+          ],
+          "head_turn_degrees": 65.52587059500254,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.5,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3799333870410919,
+            -0.3057548701763153,
+            0.8772715330123901
+          ],
+          "head_turn_degrees": 66.75814600429956,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.5333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.40093597769737244,
+            -0.293125718832016,
+            0.8664352297782898
+          ],
+          "head_turn_degrees": 67.98881631914163,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.5666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4218142628669739,
+            -0.27983102202415466,
+            0.8544650077819824
+          ],
+          "head_turn_degrees": 69.1655281395406,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.6,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4412660002708435,
+            -0.2668508291244507,
+            0.842126727104187
+          ],
+          "head_turn_degrees": 70.19546602486517,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.6333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.45906156301498413,
+            -0.25446805357933044,
+            0.8296425938606262
+          ],
+          "head_turn_degrees": 71.08229095651045,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.6666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.47324877977371216,
+            -0.24522852897644043,
+            0.8164761066436768
+          ],
+          "head_turn_degrees": 71.54280280092021,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.7,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.48270827531814575,
+            -0.24096958339214325,
+            0.8020347356796265
+          ],
+          "head_turn_degrees": 71.47217181471312,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.7332,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.48868757486343384,
+            -0.24050186574459076,
+            0.7983760237693787
+          ],
+          "head_turn_degrees": 71.07550174847546,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.7665,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.49204668402671814,
+            -0.24202318489551544,
+            0.7967211008071899
+          ],
+          "head_turn_degrees": 70.52683265244833,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.8,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.49372780323028564,
+            -0.2441447526216507,
+            0.7976564168930054
+          ],
+          "head_turn_degrees": 69.94653295037487,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.8333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4940658211708069,
+            -0.24637410044670105,
+            0.8009147644042969
+          ],
+          "head_turn_degrees": 69.32469203776941,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.8666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.49284061789512634,
+            -0.24861373007297516,
+            0.8072794079780579
+          ],
+          "head_turn_degrees": 68.64456229078705,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.9,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.48995688557624817,
+            -0.2511463463306427,
+            0.8159730434417725
+          ],
+          "head_turn_degrees": 67.88848084023415,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.9333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.48483437299728394,
+            -0.2547037899494171,
+            0.8260915875434875
+          ],
+          "head_turn_degrees": 67.01634081530439,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 0.9666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.47732871770858765,
+            -0.2596439719200134,
+            0.836578369140625
+          ],
+          "head_turn_degrees": 66.00952312032032,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.0,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4677239656448364,
+            -0.2656797170639038,
+            0.8470853567123413
+          ],
+          "head_turn_degrees": 64.92860470303079,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.0333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4566916525363922,
+            -0.2719474136829376,
+            0.8577550649642944
+          ],
+          "head_turn_degrees": 63.87117530629692,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.0666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.44438663125038147,
+            -0.2784150540828705,
+            0.8677365779876709
+          ],
+          "head_turn_degrees": 62.875893800821,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.1,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4312404692173004,
+            -0.28461185097694397,
+            0.876610517501831
+          ],
+          "head_turn_degrees": 61.970005811202206,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.1333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.4175482392311096,
+            -0.29047301411628723,
+            0.8837372064590454
+          ],
+          "head_turn_degrees": 61.179384094016555,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.1666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.40364721417427063,
+            -0.2961220145225525,
+            0.8886898756027222
+          ],
+          "head_turn_degrees": 60.553909520772635,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.2,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.39010366797447205,
+            -0.3014206290245056,
+            0.8913101553916931
+          ],
+          "head_turn_degrees": 60.11832103664424,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.2333,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.37705662846565247,
+            -0.30671754479408264,
+            0.8910219669342041
+          ],
+          "head_turn_degrees": 59.94036045781956,
+          "gaze_error_degrees": 0.0
+        },
+        {
+          "time": 1.2666,
+          "blend": 1.0,
+          "book_center_world_m": [
+            0.3652697503566742,
+            -0.31184500455856323,
+            0.887585461139679
+          ],
+          "head_turn_degrees": 60.04181608775093,
+          "gaze_error_degrees": 0.0
+        }
+      ]
+    }
+  ]
+}

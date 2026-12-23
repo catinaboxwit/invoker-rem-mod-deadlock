@@ -1,0 +1,13 @@
+# Build 68: separate the short and long cape layers
+
+November 15, 2026. Based on Build 67. Short tendrils move 2 cm farther from the body; long tendrils move another 1 cm toward it. Both offsets blend through original cloth-bone skin influences to retain shoulder attachments. Nominal angles remain 25 degrees. Matching proxy cages receive the same changes and the six short-layer collision patches are refitted. The upper roof, selective masks and body/floor guards remain.
+
+All Build 67 integrators and inverse masses are preserved, including the heavier long strands. UVs, topology, textures, skin weights, skeleton binds/order and other features remain. Source checks verify the exact weighted displacement of both components and unchanged weights. 189 finite raw animation poses and protected non-cape surfaces match the baseline with zero measured error.
+
+The closer long layer increases raw rear-torso crossing observations from 279 to 318 across 105 exported skeletal poses and the same 552 long triangles. These are not native cloth contacts. Existing torso guards remain; their live response needs testing. Inner raw small-edge stretch/compression remains, and the previews still show folds, exposed lining and crouch/melee flaring. The viewer does not simulate cloth. No guarantee of zero clipping, layer crossing or shoulder slipping is made. The floor remains flat and root-relative, not terrain tracing.
+
+Only the hero model changes; 2,294 resources remain byte identical to Build 67. Package checks parse all 2,295 resources and verify dependencies, staged/VPK bytes, CRC, ZIP integrity and DMM critical paths. Nine opaque compiled views are inspected. No native game test, installation, manager change or publication occurs.
+
+ZIP: `dist/mod-site/Young_Invoker_for_Rem_0.1.0_Build68.zip`. Runtime artifacts: `dist/young_invoker_rem_0.1.0-runtime-test.68-cape-spacing.*`. Preview: `assets/rigged/previews/v68_side.png`. Disable older builds before importing, then check body clearance, rear layer order, shoulder joins and movement in Deadlock.
+
+Rebuild scripts: `author_cape_spacing68.py`, `compile_cape_spacing68.py`, `stage_cape_spacing68.py`, `export_cape_spacing68.py`, `audit_cape_spacing68.py`, `review_cape_spacing68.py` (isolated Blender 5.2 profile), optional `measure_cape_spacing68.py` (raw Blender triangle crossings), full parse into `reports/v68_full_parse.log`, and `package_cape_spacing68.py`. Configuration: `config/runtime_v68_plan.json`. Evidence: `reports/build68/authoring.json`, `reports/v68_{staging,physics,content_audit,visual_review,contacts,package_audit}.json`.

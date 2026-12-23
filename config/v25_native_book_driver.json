@@ -1,0 +1,54 @@
+{
+  "_class": "DriverBone",
+  "m_boneName": "tail_8",
+  "m_controls": [
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_01",
+      "m_flMin": 40.0,
+      "m_flMax": 41.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_02",
+      "m_flMin": 41.0,
+      "m_flMax": 42.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_03",
+      "m_flMin": 42.0,
+      "m_flMax": 43.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_04",
+      "m_flMin": 43.0,
+      "m_flMax": 44.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_05",
+      "m_flMin": 44.0,
+      "m_flMax": 45.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_06",
+      "m_flMin": 45.0,
+      "m_flMax": 46.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_07",
+      "m_flMin": 46.0,
+      "m_flMax": 47.0
+    },
+    {
+      "m_nBoneComponent": "MODEL_BONE_FLEX_TZ",
+      "m_flexController": "iv_book_open_08",
+      "m_flMin": 47.0,
+      "m_flMax": 48.0
+    }
+  ]
+}

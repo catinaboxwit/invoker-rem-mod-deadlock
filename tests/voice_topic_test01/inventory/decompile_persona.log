@@ -1,0 +1,286 @@
+Will use 4 threads concurrently.
+[1/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_invoke_01.vsnd_c
+[2/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_forgespirit_09.vsnd_c
+[3/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_forgespirit_05.vsnd_c
+[4/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_forgespirit_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_09.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_06.txt"
+[5/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_invoke_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_forgespirit_05.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_01.mp3"
+[6/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_invoke_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_01.txt"
+[7/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_attack_04.vsnd_c
+[8/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_ability_invoke_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_04.txt"
+[9/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_attack_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_07.txt"
+[10/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_attack_16.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_04.txt"
+[11/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_attack_17.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_14.txt"
+[12/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_attack_19.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_17.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_ability_invoke_03.txt"
+[13/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_death_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_17.txt"
+[14/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_death_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_19.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_16.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_19.txt"
+[15/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_death_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_attack_16.txt"
+[16/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_deny_07.vsnd_c
+[17/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_failure_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_02.txt"
+[18/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_intro_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_deny_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_deny_07.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_failure_03.mp3"
+[19/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_intro_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_death_14.txt"
+[20/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_invis_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_intro_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_intro_07.txt"
+[21/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_failure_03.txt"
+[22/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_invis_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_intro_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_invis_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_01.mp3"
+[23/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_09.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_intro_10.txt"
+[24/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_11.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_01.txt"
+[25/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_12.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_08.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_09.mp3"
+[26/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_13.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_09.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_11.mp3"
+[27/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_17.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_12.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_11.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_12.txt"
+[28/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_19.vsnd_c
+[29/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_20.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_17.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_20.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_19.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_13.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_17.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_20.txt"
+[30/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_23.vsnd_c
+[31/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_kill_25_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_19.txt"
+[32/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_level_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_13.txt"
+[33/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_level_06_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_06_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_23.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_25_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_06_02.txt"
+[34/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_level_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_01.txt"
+[35/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_move_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_23.txt"
+[36/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_move_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_kill_25_02.txt"
+[37/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_move_12.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_12.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_12.txt"
+[38/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_move_16.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_03.txt"
+[39/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_move_24.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_04.txt"
+[40/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_notyet_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_16.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_24.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_16.txt"
+[41/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_notyet_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_move_24.txt"
+[42/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_notyet_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_06.txt"
+[43/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_notyet_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_level_14.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_04.txt"
+[44/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_notyet_12.vsnd_c
+[45/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_no_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_05.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_10.txt"
+[46/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_12.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_notyet_12.txt"
+[47/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_02.vsnd_c
+[48/95] --- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_01.txt"
+C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_no_02.vsnd_c
+[49/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_no_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_03.txt"
+[50/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_02.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_no_02.txt"
+[51/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_05.vsnd_c
+[52/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_no_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_no_01.txt"
+[53/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_04.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_06.txt"
+[54/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_09.vsnd_c
+[55/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_05.txt"
+[56/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_10.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_09.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_09.txt"
+[57/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_pain_11.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_10.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_07.txt"
+[58/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_purch_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_11.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_10.txt"
+[59/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_respawn_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_purch_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_08.txt"
+[60/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_spawn_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_purch_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_respawn_03.mp3"
+[61/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_spawn_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_pain_11.txt"
+[62/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_spawn_15_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_respawn_03.txt"
+[63/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_thanks_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_15_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_15_02.txt"
+[64/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_win_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_14.txt"
+[65/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_yes_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_thanks_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_spawn_03.txt"
+[66/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvoker_yes_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_thanks_01.txt"
+[67/95] --- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_win_01.mp3"
+C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_coldsnap_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_yes_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_win_01.txt"
+[68/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_deafeningblast_06_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_yes_01.txt"
+[69/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_forgespirit_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_yes_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvoker_yes_02.txt"
+[70/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_forgespirit_06_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_coldsnap_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_coldsnap_01.txt"
+[71/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_ghostwalk_05.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_deafeningblast_06_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_forgespirit_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_forgespirit_06_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_deafeningblast_06_02.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_forgespirit_01.txt"
+[72/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_ability_invoke_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_forgespirit_06_02.txt"
+[73/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_attack_11.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_invoke_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_invoke_03.txt"
+[74/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_blink_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_attack_11.mp3"
+[75/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_attack_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_ghostwalk_05.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_attack_11.txt"
+[76/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_bounty_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_ability_ghostwalk_05.txt"
+[77/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_bounty_02_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_blink_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_attack_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_blink_01.txt"
+[78/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_death_11.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_bounty_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_attack_01.txt"
+[79/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_invis_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_bounty_01.txt"
+[80/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_kill_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_bounty_02_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_invis_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_invis_01.txt"
+[81/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_kill_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_death_11.mp3"
+[82/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_kill_13.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_bounty_02_02.txt"
+[83/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_kill_14.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_death_11.txt"
+[84/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_lasthit_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_02.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_13.mp3"
+[85/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_level_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_14.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_13.txt"
+[86/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_level_08.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_kill_14.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_level_07.mp3"
+[87/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_notyet_04.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_level_07.txt"
+[88/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_notyet_07.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_lasthit_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_lasthit_07.txt"
+[89/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_pain_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_level_08.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_notyet_04.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_notyet_07.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_level_08.txt"
+[90/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_pain_02.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_notyet_07.txt"
+[91/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_pain_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_notyet_04.txt"
+[92/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_purch_03.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_02.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_03.txt"
+[93/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_thanks_01.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_pain_02.txt"
+[94/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_win_01.vsnd_c
+[95/95] C:\dev\invoker-rem-mod\tests\voice_topic_test01\reference_compiled\persona\kidvo_la_spawn_06.vsnd_c
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_purch_03.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_purch_03.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_win_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_thanks_01.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_win_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_thanks_01.txt"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_spawn_06.mp3"
+--- Dump written to "C:\dev\invoker-rem-mod\tests\voice_topic_test01\audio\persona\kidvo_la_spawn_06.txt"

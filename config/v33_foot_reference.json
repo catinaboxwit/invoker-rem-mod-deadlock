@@ -1,0 +1,28 @@
+{
+  "L": {
+    "ankle_rotation_offset": [
+      8.326672684688674e-17,
+      -0.20362446234418913,
+      0.2952822793781723,
+      0.9334588656284062
+    ],
+    "toe_clearance_m": 0.030568508782320026,
+    "toe_clearance_source": 1.2034845977291349,
+    "foot_vertices": 133,
+    "rigid_flattening_minimum_height_before_clearance_m": -0.025568508782320025,
+    "no_mesh_or_bone_scaling": true
+  },
+  "R": {
+    "ankle_rotation_offset": [
+      -1.3877787807814457e-17,
+      -0.04302210604913452,
+      0.3315997924743242,
+      0.9424386855504618
+    ],
+    "toe_clearance_m": 0.02427897157530869,
+    "toe_clearance_source": 0.9558650226499484,
+    "foot_vertices": 133,
+    "rigid_flattening_minimum_height_before_clearance_m": -0.01927897157530869,
+    "no_mesh_or_bone_scaling": true
+  }
+}

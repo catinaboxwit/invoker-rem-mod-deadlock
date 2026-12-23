@@ -1,0 +1,42 @@
+{
+  "runtime_meshes": [
+    "Runtime_Orb_Quas",
+    "Runtime_Orb_Wex",
+    "Runtime_Orb_Exort"
+  ],
+  "mapping": {
+    "Quas": {
+      "root_ice": "balloon_scale",
+      "jaw": "balloon_top",
+      "l_up": "balloon_offset_a",
+      "l_lo": "balloon_a_0",
+      "r_up": "balloon_a_1",
+      "r_lo": "balloon_a_2"
+    },
+    "Wex": {
+      "root_electricity": "balloon_offset_b",
+      "jaw": "balloon_b_0",
+      "l_up": "balloon_b_1",
+      "l_lo": "balloon_b_2",
+      "r_up": "balloon_offset_c",
+      "r_lo": "balloon_c_0"
+    },
+    "Exort": {
+      "root_fire": "balloon_c_1",
+      "jaw": "balloon_c_2",
+      "l_lo": "balloon_offset_d",
+      "r_up": "balloon_d_0",
+      "r_lo": "balloon_d_1",
+      "l_up": "balloon_d_2"
+    }
+  },
+  "root": "balloon_attach",
+  "follow_target": "hand_R",
+  "frames": 697,
+  "rem_bones": 283,
+  "maximum_deformation_error": 2.0248040856674945e-06,
+  "maximum_scale_error": 2.288818359375e-05,
+  "note": "Original authoring rigs retained separately. Runtime reuses only previously unweighted Rem balloon bones.",
+  "on_hero": false,
+  "replacement_target": "Lil Helper (NPC and hero-select); attached helper hidden for empty claw"
+}

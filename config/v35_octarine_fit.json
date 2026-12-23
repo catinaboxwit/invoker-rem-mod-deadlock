@@ -1,0 +1,51 @@
+{
+  "source_model": "models/items/courier/hermit_crab/hermit_crab_octarine.vmdl_c",
+  "source_material": "materials/models/items/courier/hermit_crab/hermit_crab_octarine.vmat",
+  "actual_dota_geometry_not_icon_reconstruction": true,
+  "source_component_vertices": 3120,
+  "source_component_triangles": 4464,
+  "uniform_scale": 0.15371281664891773,
+  "source_center": [
+    -5.484123229980469,
+    -4.873697280883789,
+    -68.52408695220947
+  ],
+  "target_center": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "native_bounds_source": [
+    [
+      -6.339240074157715,
+      -6.339240074157715,
+      -6.339481830596924
+    ],
+    [
+      6.339240074157715,
+      6.339240074157715,
+      6.339481830596924
+    ]
+  ],
+  "fitted_bounds_source": [
+    [
+      -6.328807296864757,
+      -6.339481830596924,
+      -6.319405914351572
+    ],
+    [
+      6.328807296864757,
+      6.339481830596924,
+      6.319405914351572
+    ]
+  ],
+  "four_native_lod_slots_use_complete_core_mesh": true,
+  "native_joint1_pivot_bind_and_physics_source_preserved": true,
+  "shared_model_affects_all_heroes": true,
+  "gameplay_tables_and_server_code_unchanged": true,
+  "textures": [
+    "materials/models/invoker_rem/octarine35/hermit_crab_octarine_color_png_a0d48f2d.png",
+    "materials/models/invoker_rem/octarine35/hermit_crab_octarine_normal_png_ba326d0.png"
+  ],
+  "live_growth_unverified": true
+}

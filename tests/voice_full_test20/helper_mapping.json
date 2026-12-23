@@ -1,0 +1,317 @@
+[
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_01.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.552336,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_02.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.419365,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_03.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.415283,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_04.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.503492,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_05.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.507619,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_06.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.426757,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_07.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.44576,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_08.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.402336,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_09.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.451088,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_10.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.497483,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_11.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.497029,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_12.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.499274,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_13.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.582698,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_14.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.592268,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_15.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.501406,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_16.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.552336,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_01.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.419365,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_02.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.415283,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_03.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.503492,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_04.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.507619,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_05.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.426757,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_06.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.451088,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_07.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.497483,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_08.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.477052,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_attack_09.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.528753,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_01.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.436168,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_02.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.521383,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_03.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.527574,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_04.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.629274,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_05.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.624558,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_06.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.646576,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_07.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_06.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.802472,
+    "replacement_duration": 0.7074603174603175,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 63733
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_08.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.625351,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_09.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_pain_03.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.551519,
+    "replacement_duration": 0.3982766439909297,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 36463
+  },
+  {
+    "target": "sounds/abilities/familiar/familiar_helper_emote_scared_10.vsnd_c",
+    "source": "sounds/vo/invoker/kidvoker_anger_04.vsnd_c",
+    "source_processing": "Trim boundary silence; short fade; crop only when necessary to fit original helper slot; no pitch/speed changes.",
+    "original_duration": 0.512132,
+    "replacement_duration": 0.5070068027210884,
+    "source_voice": "Young Invoker Persona",
+    "compiled_bytes": 46053
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "frames": [
+    {
+      "bone": "iv_cape_frame49",
+      "weight": 1.0,
+      "target_quaternion": [
+        0.6026321306270428,
+        0.36991157692149496,
+        0.3699116226237952,
+        -0.6026320036665781
+      ]
+    }
+  ],
+  "reference": "Actual runtime idle root basis; desired world orientation equals original bind spine frame"
+}

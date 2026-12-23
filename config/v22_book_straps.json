@@ -1,0 +1,77 @@
+{
+  "reference": "Rem & Relaxation",
+  "reference_source": "assets/v18_reference/rem_relaxation/source/familiar_wip_pillow4.dmx",
+  "components": [
+    {
+      "source_component": 1,
+      "role": "held_strap",
+      "source_vertices": 1318,
+      "triangles": 1690,
+      "output_vertex_start": 192,
+      "output_vertex_count": 5070
+    },
+    {
+      "source_component": 2,
+      "role": "closure_belt",
+      "source_vertices": 823,
+      "triangles": 810,
+      "output_vertex_start": 5262,
+      "output_vertex_count": 2430
+    },
+    {
+      "source_component": 3,
+      "role": "closure_belt",
+      "source_vertices": 815,
+      "triangles": 802,
+      "output_vertex_start": 7692,
+      "output_vertex_count": 2406
+    },
+    {
+      "source_component": 7,
+      "role": "buckle",
+      "source_vertices": 140,
+      "triangles": 168,
+      "output_vertex_start": 10098,
+      "output_vertex_count": 504
+    },
+    {
+      "source_component": 8,
+      "role": "buckle",
+      "source_vertices": 140,
+      "triangles": 168,
+      "output_vertex_start": 10602,
+      "output_vertex_count": 504
+    },
+    {
+      "source_component": 11,
+      "role": "buckle",
+      "source_vertices": 36,
+      "triangles": 40,
+      "output_vertex_start": 11106,
+      "output_vertex_count": 120
+    },
+    {
+      "source_component": 12,
+      "role": "buckle",
+      "source_vertices": 36,
+      "triangles": 40,
+      "output_vertex_start": 11226,
+      "output_vertex_count": 120
+    }
+  ],
+  "full_held_strap_extracted": true,
+  "closure_belts_extracted": 2,
+  "buckle_and_pin_components": 4,
+  "leather_color_linear": [
+    0.085,
+    0.032,
+    0.012
+  ],
+  "body_vertices_preserved": 192,
+  "body_triangles_preserved": 112,
+  "strap_and_hardware_triangles": 3718,
+  "native_binding_preserved": true,
+  "held_hand_contact_vertices_preserved": true,
+  "closure_belts_fit_rectangular_tome_surface": true,
+  "detached_prop_updated": true
+}

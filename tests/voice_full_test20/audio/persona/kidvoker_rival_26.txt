@@ -1,0 +1,21 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD snɔɹ 0.048 0.928
+	{
+		115 s 0.048 0.192 1
+		110 n 0.192 0.672 1
+		596 ɔ 0.672 0.704 1
+		633 ɹ 0.704 0.928 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

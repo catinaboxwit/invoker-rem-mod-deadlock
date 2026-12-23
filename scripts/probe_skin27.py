@@ -1,0 +1,4 @@
+import bpy,json,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];exec((ROOT/'scripts/review_skeletal_book_v27.py').read_text().split('checks=[]')[0],globals())
+print('RIGS',[(o.name,len(o.data.bones)) for o in bpy.data.objects if o.type=='ARMATURE']);print('BOOKMOD',[(m.type,m.object.name if m.type=='ARMATURE' and m.object else None) for m in book.modifiers]);print('CHOSENRIG',rig.name);print('GROUPS',[(v.name,v.index) for v in book.vertex_groups if v.name.startswith('iv_book27')]);print('BONES',[(n,rig.data.bones[n].use_deform) for n in names]);rig.animation_data.action,rig.animation_data.action_slot=actions['out_of_combat_stand_idle'];scene.frame_set(0);p0=geometry();print('APPLY',apply()[0]);p1=geometry();print('MAXDELTA',max(np.linalg.norm(p1-p0,axis=1)));print('POSE',native_pose(names[0]));print('PARENT',native_pose('pillow_1'))

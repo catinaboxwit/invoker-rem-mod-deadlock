@@ -1,0 +1,21 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD ətæk 0.048 0.560
+	{
+		601 ə 0.048 0.288 1
+		116 t 0.288 0.304 1
+		230 æ 0.304 0.432 1
+		107 k 0.432 0.560 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

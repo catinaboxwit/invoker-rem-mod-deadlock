@@ -1,0 +1,174 @@
+{
+  "bank": [
+    {
+      "name": "dragon_idle_00",
+      "state": "idle",
+      "phase": 0,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "hat_flop_0",
+      "target_bone": "hat"
+    },
+    {
+      "name": "dragon_idle_01",
+      "state": "idle",
+      "phase": 1,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "hat_flop_1",
+      "target_bone": "hat_flop_0"
+    },
+    {
+      "name": "dragon_idle_02",
+      "state": "idle",
+      "phase": 2,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "ear_1_L",
+      "target_bone": "ear_0_L"
+    },
+    {
+      "name": "dragon_idle_03",
+      "state": "idle",
+      "phase": 3,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "ear_2_L",
+      "target_bone": "ear_1_L"
+    },
+    {
+      "name": "dragon_idle_04",
+      "state": "idle",
+      "phase": 4,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "ear_1_R",
+      "target_bone": "ear_0_R"
+    },
+    {
+      "name": "dragon_idle_05",
+      "state": "idle",
+      "phase": 5,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "ear_2_R",
+      "target_bone": "ear_1_R"
+    },
+    {
+      "name": "dragon_idle_06",
+      "state": "idle",
+      "phase": 6,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "tail_finger_4",
+      "target_bone": "tail_finger_3"
+    },
+    {
+      "name": "dragon_idle_07",
+      "state": "idle",
+      "phase": 7,
+      "source": "forge_spirit_idle",
+      "intensity": 0.25,
+      "guide_bone": "pillow_w_tassel_0",
+      "target_bone": "pillow_w_1"
+    },
+    {
+      "name": "dragon_move_00",
+      "state": "move",
+      "phase": 0,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "pillow_s_tassel_0",
+      "target_bone": "pillow_s_1"
+    },
+    {
+      "name": "dragon_move_01",
+      "state": "move",
+      "phase": 1,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "pillow_e_tassel_0",
+      "target_bone": "pillow_e_1"
+    },
+    {
+      "name": "dragon_move_02",
+      "state": "move",
+      "phase": 2,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "tail_finger_5",
+      "target_bone": "tail_finger_4"
+    },
+    {
+      "name": "dragon_move_03",
+      "state": "move",
+      "phase": 3,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "pillow_n_tassel_1",
+      "target_bone": "pillow_n_tassel_0"
+    },
+    {
+      "name": "dragon_move_04",
+      "state": "move",
+      "phase": 4,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "tail_finger_0",
+      "target_bone": "tail_8"
+    },
+    {
+      "name": "dragon_move_05",
+      "state": "move",
+      "phase": 5,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "tail_finger_1",
+      "target_bone": "tail_finger_0"
+    },
+    {
+      "name": "dragon_move_06",
+      "state": "move",
+      "phase": 6,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "tail_finger_2",
+      "target_bone": "tail_finger_1"
+    },
+    {
+      "name": "dragon_move_07",
+      "state": "move",
+      "phase": 7,
+      "source": "forge_spirit_run",
+      "intensity": 0.15,
+      "guide_bone": "tail_finger_3",
+      "target_bone": "tail_finger_2"
+    }
+  ],
+  "guides": [
+    "hat_flop_0",
+    "hat_flop_1",
+    "ear_1_L",
+    "ear_2_L",
+    "ear_1_R",
+    "ear_2_R",
+    "tail_finger_4",
+    "pillow_w_tassel_0",
+    "pillow_s_tassel_0",
+    "pillow_e_tassel_0",
+    "tail_finger_5",
+    "pillow_n_tassel_1",
+    "tail_finger_0",
+    "tail_finger_1",
+    "tail_finger_2",
+    "tail_finger_3"
+  ],
+  "cycles": {
+    "idle": 190,
+    "move": 59
+  },
+  "driver": "Native CBoneConstraintDotToMorph; guides masked to unweighted bones.",
+  "body_root_motion_removed": true,
+  "tail_morphs_locked": true,
+  "game_tested": false
+}

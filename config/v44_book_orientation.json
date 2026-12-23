@@ -1,0 +1,24 @@
+{
+  "degrees": 180,
+  "axis": "reading-page plane normal",
+  "full_open_normal_pillow_local": [
+    -0.7664870692805095,
+    0.6198565847510742,
+    -0.16815286785098157
+  ],
+  "normal_in_book_root_frame": [
+    0.772922976052321,
+    0.09196053292917673,
+    0.6278003930181991
+  ],
+  "full_open_center_pillow_units": [
+    7.886035801144687,
+    3.349261291361198,
+    -9.874113084167998
+  ],
+  "closed_carry_unchanged": true,
+  "same_half_second_delay": true,
+  "smooth_flip_during_existing_opening": true,
+  "opening_keys": 67,
+  "source_plan": "config/runtime_v42_plan.json"
+}

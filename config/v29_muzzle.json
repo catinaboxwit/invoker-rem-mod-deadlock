@@ -1,0 +1,49 @@
+{
+  "radius_multiplier": 0.25,
+  "center_on_casting_palm": true,
+  "attachments": [
+    {
+      "before": {
+        "_class": "Attachment",
+        "name": "muzzle_fx",
+        "ignore_rotation": false,
+        "parent_bone": "weapon",
+        "relative_origin": [
+          -0.058719,
+          8.340133,
+          7.016755
+        ],
+        "relative_angles": [
+          -89.999969,
+          -90.000008,
+          0.0
+        ],
+        "weight": 1.0
+      },
+      "after": {
+        "_class": "Attachment",
+        "name": "muzzle_fx",
+        "ignore_rotation": false,
+        "parent_bone": "hand_R",
+        "relative_origin": [
+          -1.8665855433644103,
+          -0.23875332203682184,
+          -0.12611012355587958
+        ],
+        "relative_angles": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "weight": 1.0
+      }
+    }
+  ],
+  "particles": [
+    "particles/invoker_rem/quas_attack/quas_launch_bloom_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_embers_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flakes_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flash_muzzle.vpcf"
+  ],
+  "travel_and_impact_unchanged": true
+}

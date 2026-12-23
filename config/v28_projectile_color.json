@@ -1,0 +1,96 @@
+{
+  "source": "Original Persona Quas colors, gradients and textures retained",
+  "additive_and_emissive_explicit": true,
+  "opaque_black_DXT1_background_confirmed": true,
+  "original_color_initializers_preserved": true,
+  "particles": [
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_embers_impact.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_flakes_impact.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_flash_impact.vpcf",
+      "renderers": 2
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_impact.vpcf",
+      "renderers": 2
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_sparks_b_impact.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_explode_sparks_impact.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_flakes.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_flakes_c.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_glow.vpcf",
+      "renderers": 2
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_launch_bloom_muzzle.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_launch_embers_muzzle.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_launch_flakes_muzzle.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_launch_flash_muzzle.vpcf",
+      "renderers": 2
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_shimmer.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_smoke.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_steam.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/invoker_rem/quas_attack/quas_trail.vpcf",
+      "renderers": 1
+    },
+    {
+      "particle": "particles/weapon_fx/familiar/familiar_tracer_bullet.vpcf",
+      "renderers": 0
+    },
+    {
+      "particle": "particles/weapon_fx/familiar/familiar_tracer_trail.vpcf",
+      "renderers": 0
+    },
+    {
+      "particle": "particles/weapon_fx/familiar/familiar_tracer_smoke.vpcf",
+      "renderers": 0
+    },
+    {
+      "particle": "particles/weapon_fx/familiar/familiar_muzzle_flash.vpcf",
+      "renderers": 0
+    },
+    {
+      "particle": "particles/weapon_fx/familiar/familiar_tracer_impact.vpcf",
+      "renderers": 0
+    }
+  ]
+}

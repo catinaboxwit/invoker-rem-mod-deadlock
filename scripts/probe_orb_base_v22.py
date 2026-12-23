@@ -1,0 +1,2 @@
+exec(open('scripts/probe_orb_bind_v22.py').read().split("visit(m")[0])
+print('joint parent',[(e.name,[c.name for c in e.get('children',[]) if c.name=='hand_R']) for e in d.elements if 'children' in e and any(c.name=='hand_R' for c in e['children'])]);print('base',[(b.name,list(b.keys()),len(b.get('transforms',[]))) for b in m['baseStates']]);print('handbs',dict(m['baseStates'][0]['transforms'][184]));print('dag',[(e.name,list(e.keys()),dict(e['transform'])) for e in d.elements if e.type=='DmeDag' and 'Orb' in e.name])

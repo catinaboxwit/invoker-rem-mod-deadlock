@@ -1,0 +1,109 @@
+{
+  "offset_source": [
+    -1.8214883594107487,
+    -6.83158455602231,
+    0.9762812342169632
+  ],
+  "palm_center_hand_local_source": [
+    -1.60367265,
+    -0.035779923750000005,
+    -0.13657125125000003
+  ],
+  "palm_hover_height_m": 0.17500000000000004,
+  "orb_bound_radius_m": 0.042656412802927327,
+  "orbit_radius_m": 0.0624,
+  "samples": [
+    {
+      "clip": "weapon_stand_idle",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.050035457885970636
+    },
+    {
+      "clip": "weapon_stand_idle",
+      "time": 0.6333500146865845,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.04864893719520627
+    },
+    {
+      "clip": "weapon_stand_idle",
+      "time": 1.266700029373169,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.050035457885970414
+    },
+    {
+      "clip": "weapon_run_n",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.05092413751215563
+    },
+    {
+      "clip": "weapon_run_n",
+      "time": 0.30000001192092896,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.052831641057213594
+    },
+    {
+      "clip": "weapon_run_n",
+      "time": 0.6000000238418579,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.05092413751215594
+    },
+    {
+      "clip": "weapon_run_s",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.04345389209410294
+    },
+    {
+      "clip": "weapon_run_s",
+      "time": 0.30000001192092896,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.04513944059029805
+    },
+    {
+      "clip": "weapon_run_s",
+      "time": 0.6000000238418579,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.04345389209410294
+    },
+    {
+      "clip": "weapon_run_e",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.027284160200776925
+    },
+    {
+      "clip": "weapon_run_e",
+      "time": 0.30000001192092896,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.030924597156013423
+    },
+    {
+      "clip": "weapon_run_e",
+      "time": 0.6000000238418579,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.027284160200776925
+    },
+    {
+      "clip": "weapon_run_w",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.06546048083163913
+    },
+    {
+      "clip": "weapon_run_w",
+      "time": 0.30000001192092896,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.06342157940270833
+    },
+    {
+      "clip": "weapon_run_w",
+      "time": 0.6000000238418579,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.06546048083163913
+    },
+    {
+      "clip": "ability_stand_cast",
+      "time": 0.0,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.02255762141149363
+    },
+    {
+      "clip": "ability_stand_cast",
+      "time": 0.31665000319480896,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.015562804263821124
+    },
+    {
+      "clip": "ability_stand_cast",
+      "time": 0.6333000063896179,
+      "minimum_orb_bound_to_hand_vertex_clearance_m": 0.01567443563442253
+    }
+  ],
+  "minimum_sampled_vertex_clearance_m": 0.015562804263821124,
+  "native_game_tested": false
+}

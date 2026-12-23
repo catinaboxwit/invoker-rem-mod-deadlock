@@ -1,0 +1,19 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD ow 0.048 0.976
+	{
+		111 o 0.048 0.960 1
+		119 w 0.960 0.976 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

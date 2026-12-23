@@ -1,0 +1,22 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD bɑnti 0.000 0.576
+	{
+		98 b 0.000 0.032 1
+		593 ɑ 0.032 0.192 1
+		110 n 0.192 0.320 1
+		116 t 0.320 0.384 1
+		105 i 0.384 0.576 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}

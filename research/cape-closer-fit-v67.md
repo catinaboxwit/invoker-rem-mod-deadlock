@@ -1,0 +1,13 @@
+# Build 67: another 10 degrees counterclockwise and a closer fit
+
+November 15, 2026. Based on Build 66. User requested another 10 degrees counterclockwise on the long strands and a slightly closer position to the model. The long strands now have a nominal released-panel pitch of 25 degrees, with a 2 cm bodyward offset. Original anatomical skin weights blend out both changes at the shoulder attachments. Matching long proxy points receive the same fit. Short geometry/weights remain exactly Build 66; all Build 66 integrators and inverse masses remain, including the heavier long strands. No additional mass or damping change is applied.
+
+The source reconstruction uses Build 63 as its geometric reference: a minus-10-degree transform from its 35-degree long-panel fit gives the requested new nominal angle. The short reconstruction is deterministic and identical to Builds 65/66. Skeleton binds/order, other model geometry, UVs, topology, materials, layer masks, shoulder roof and floor behavior remain. Compiled offset/constraint geometry is regenerated and mass/integrator values restored by name.
+
+189 raw animation samples remain finite, protected non-cape surfaces match Build 66 exactly, and short-panel strain statistics remain identical. The closer fit increases raw long-panel/rear-torso crossing observations from 103 to 279 over the same 105 skeletal pose samples and 552 triangles. This is a body-clearance tradeoff, not an in-game collision measurement. Existing torso guards remain; their live response needs testing. Raw folds, lining exposure and crouch/melee flaring also remain. The viewer does not simulate cloth, mass or guards.
+
+Only the hero compiled model changes; 2,294 resources remain byte identical to Build 66. Full parsing of 2,295 resources, dependency closure, VPK bytes/CRC, ZIP integrity and DMM critical-path checks pass. Nine opaque compiled views are inspected. No native-game test, installation, manager modification or publication occurs.
+
+Import ZIP: `dist/mod-site/Young_Invoker_for_Rem_0.1.0_Build67.zip`. Runtime artifacts: `dist/young_invoker_rem_0.1.0-runtime-test.67-cape-fit.*`. Preview: `assets/rigged/previews/v67_side.png`. Disable older builds before importing and test body clearance, layer order, shoulder joins, settling and movement in Deadlock.
+
+Rebuild scripts: `author_cape_fit67.py`, `compile_cape_fit67.py`, `stage_cape_fit67.py`, `export_cape_fit67.py`, `audit_cape_fit67.py`, `review_cape_fit67.py` (isolated Blender 5.2 profile), optional `measure_cape_fit67.py` (Blender raw triangle crossings), full parse into `reports/v67_full_parse.log`, and `package_cape_fit67.py`. Evidence: `reports/build67/authoring.json`, `reports/v67_{staging,physics,content_audit,visual_review,contacts,package_audit}.json`.

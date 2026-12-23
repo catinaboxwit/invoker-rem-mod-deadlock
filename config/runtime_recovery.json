@@ -1,0 +1,7 @@
+{
+  "version": 7,
+  "purpose": "Diagnose remaining in-game idle-pose override; retain only masked dragon-guide and claw states, removing the global facial and unused orb overlays.",
+  "global_facial_overlay": false,
+  "hero_orb_layer": false,
+  "game_tested": false
+}

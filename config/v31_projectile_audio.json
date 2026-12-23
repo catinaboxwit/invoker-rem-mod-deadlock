@@ -1,0 +1,149 @@
+{
+  "muzzle_before": {
+    "_class": "Attachment",
+    "name": "muzzle_fx",
+    "ignore_rotation": false,
+    "parent_bone": "hand_R",
+    "relative_origin": [
+      -1.8665855433644103,
+      -0.23875332203682184,
+      -0.12611012355587958
+    ],
+    "relative_angles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "weight": 1.0
+  },
+  "muzzle_after": {
+    "_class": "Attachment",
+    "name": "muzzle_fx",
+    "ignore_rotation": false,
+    "parent_bone": "hand_R",
+    "relative_origin": [
+      -10.875988960266113,
+      -3.307765245437622,
+      -2.709132671356201
+    ],
+    "relative_angles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "weight": 1.0
+  },
+  "orb_cluster_attachment": {
+    "_class": "Attachment",
+    "name": "iv_orb_cluster22",
+    "parent_bone": "hand_R",
+    "relative_origin": [
+      -10.875988960266113,
+      -3.307765245437622,
+      -2.709132671356201
+    ],
+    "relative_angles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ignore_rotation": false,
+    "weight": 1.0
+  },
+  "firing_flash_removed": true,
+  "instant_projectile_seed_at_tracker_cp3": true,
+  "firing_pcm_amplitude_multiplier": 1.3,
+  "fire_event_no_longer_inherits_pistol_graph": true,
+  "impact_source": "Hero_Invoker.ProjectileImpact",
+  "audio_mapping": [
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_01.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_01.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_02.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_02.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_03.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_03.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_04.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_04.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_05.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_05.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_fire_06.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_fire_06.wav"
+    },
+    {
+      "target": "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c",
+      "wav": "sounds/weapons/familiar/familiar_wpn_last_shot_01.wav",
+      "gain_relative_test30": 1.3,
+      "source_wav": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book30\\sounds\\weapons\\familiar\\familiar_wpn_last_shot_01.wav"
+    },
+    {
+      "target": "sounds/invoker_rem/projectile31/invoker_projectile_impact.vsnd_c",
+      "wav": "sounds/invoker_rem/projectile31/invoker_projectile_impact.wav",
+      "source_event": "Hero_Invoker.ProjectileImpact",
+      "source_resource": "sounds/weapons/hero/witch_doctor/projectile_impact.vsnd_c",
+      "source_event_gain": 0.5
+    },
+    {
+      "target": "sounds/invoker_rem/projectile31/silent_whiz.vsnd_c",
+      "wav": "sounds/invoker_rem/projectile31/silent_whiz.wav",
+      "silence": true
+    }
+  ],
+  "native_ability_patch": {
+    "fields": [
+      {
+        "path": [
+          "ability_familiar_primary_weapon_bubblegun",
+          "m_mapWeaponInfos",
+          "primary",
+          "m_strBulletWhizSound"
+        ],
+        "before": "Base.Bullet.Whizby",
+        "after": "Familiar.Wpn.Whiz"
+      },
+      {
+        "path": [
+          "ability_familiar_primary_weapon_bubblegun",
+          "m_mapWeaponInfos",
+          "primary",
+          "m_strLocalPlayerBulletImpactSound"
+        ],
+        "before": "Player.Bullet.Impact.Hero",
+        "after": "Familiar.Wpn.HeroImpact"
+      },
+      {
+        "path": [
+          "ability_familiar_primary_weapon_bubblegun",
+          "m_mapWeaponInfos",
+          "primary",
+          "m_strLocalPlayerBulletImpactHeavySound"
+        ],
+        "before": "Player.Bullet.Impact.Hero.Large",
+        "after": "Familiar.Wpn.HeroImpact.Heavy"
+      }
+    ],
+    "all_other_node_bytes_flags_and_values_preserved": true
+  }
+}

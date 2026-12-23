@@ -1,0 +1,148 @@
+{
+  "version": "0.1.0-runtime-test.23-persona-claw-movement",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_claw23",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_claw23",
+  "hero_model": "models/heroes_wip/familiar/familiar_wip.vmdl",
+  "hero_dmx": "models/invoker_rem/claw23/body_independent_fingers.dmx",
+  "helper_model": "models/abilities/familiar/familiar_helper_npc.vmdl",
+  "helper_ui": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+  "helper_dmx": "models/invoker_rem/book18/dragon_helper.dmx",
+  "helper_skeleton": "models/invoker_rem/book18/dragon_helper.vnmskel",
+  "helper_graph": "animgraphs/invoker_rem/book18/dragon_helper.vnmgraph",
+  "helper_idle": "models/invoker_rem/book18/dragon_idle.vnmclip",
+  "helper_run": "models/invoker_rem/book18/dragon_run.vnmclip",
+  "helper_idle_dmx": "models/invoker_rem/book18/anims/dragon_idle.dmx",
+  "helper_run_dmx": "models/invoker_rem/book18/anims/dragon_run.dmx",
+  "source_animations": [
+    "forge_spirit_idle",
+    "forge_spirit_run"
+  ],
+  "base": "staging/v22_compiled",
+  "live_game_tested": false,
+  "loose_book_model": "models/heroes_wip/familiar/familiar_pillow.vmdl",
+  "loose_book_dmx": "models/invoker_rem/book22/closed_book_loose.dmx",
+  "native_case_dmx": "models/invoker_rem/book22/closed_book_carry.dmx",
+  "hero_source_before": "models/invoker_rem/hand22/body_no_static_orbs.dmx",
+  "clips": [
+    {
+      "name": "weapon_run_n",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_n.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_n.dmx"
+    },
+    {
+      "name": "weapon_run_ne",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_ne.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_ne.dmx"
+    },
+    {
+      "name": "weapon_run_e",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_e.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_e.dmx"
+    },
+    {
+      "name": "weapon_run_se",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_se.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_se.dmx"
+    },
+    {
+      "name": "weapon_run_s",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_s.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_s.dmx"
+    },
+    {
+      "name": "weapon_run_sw",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_sw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_sw.dmx"
+    },
+    {
+      "name": "weapon_run_w",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_w.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_w.dmx"
+    },
+    {
+      "name": "weapon_run_nw",
+      "override": "models/heroes_wip/familiar/clips/weapon_run_nw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/weapon_run_nw.dmx"
+    },
+    {
+      "name": "ability_run_n",
+      "override": "models/heroes_wip/familiar/clips/ability_run_n.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_n.dmx"
+    },
+    {
+      "name": "ability_run_ne",
+      "override": "models/heroes_wip/familiar/clips/ability_run_ne.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_ne.dmx"
+    },
+    {
+      "name": "ability_run_e",
+      "override": "models/heroes_wip/familiar/clips/ability_run_e.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_e.dmx"
+    },
+    {
+      "name": "ability_run_se",
+      "override": "models/heroes_wip/familiar/clips/ability_run_se.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_se.dmx"
+    },
+    {
+      "name": "ability_run_s",
+      "override": "models/heroes_wip/familiar/clips/ability_run_s.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_s.dmx"
+    },
+    {
+      "name": "ability_run_sw",
+      "override": "models/heroes_wip/familiar/clips/ability_run_sw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_sw.dmx"
+    },
+    {
+      "name": "ability_run_w",
+      "override": "models/heroes_wip/familiar/clips/ability_run_w.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_w.dmx"
+    },
+    {
+      "name": "ability_run_nw",
+      "override": "models/heroes_wip/familiar/clips/ability_run_nw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/ability_run_nw.dmx"
+    },
+    {
+      "name": "item_run_n",
+      "override": "models/heroes_wip/familiar/clips/item_run_n.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_n.dmx"
+    },
+    {
+      "name": "item_run_ne",
+      "override": "models/heroes_wip/familiar/clips/item_run_ne.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_ne.dmx"
+    },
+    {
+      "name": "item_run_e",
+      "override": "models/heroes_wip/familiar/clips/item_run_e.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_e.dmx"
+    },
+    {
+      "name": "item_run_se",
+      "override": "models/heroes_wip/familiar/clips/item_run_se.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_se.dmx"
+    },
+    {
+      "name": "item_run_s",
+      "override": "models/heroes_wip/familiar/clips/item_run_s.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_s.dmx"
+    },
+    {
+      "name": "item_run_sw",
+      "override": "models/heroes_wip/familiar/clips/item_run_sw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_sw.dmx"
+    },
+    {
+      "name": "item_run_w",
+      "override": "models/heroes_wip/familiar/clips/item_run_w.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_w.dmx"
+    },
+    {
+      "name": "item_run_nw",
+      "override": "models/heroes_wip/familiar/clips/item_run_nw.vnmclip",
+      "dmx": "models/invoker_rem/claw23/item_run_nw.dmx"
+    }
+  ]
+}

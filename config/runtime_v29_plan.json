@@ -1,0 +1,65 @@
+{
+  "version": "0.1.0-runtime-test.29-hand-gaze-audio",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_book29",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_book29",
+  "hero_model": "models/heroes_wip/familiar/familiar_wip.vmdl",
+  "hero_dmx": "models/invoker_rem/claw23/body_independent_fingers.dmx",
+  "helper_model": "models/abilities/familiar/familiar_helper_npc.vmdl",
+  "helper_ui": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+  "helper_dmx": "models/invoker_rem/book18/dragon_helper.dmx",
+  "helper_skeleton": "models/invoker_rem/book18/dragon_helper.vnmskel",
+  "helper_graph": "animgraphs/invoker_rem/book18/dragon_helper.vnmgraph",
+  "helper_idle": "models/invoker_rem/book18/dragon_idle.vnmclip",
+  "helper_run": "models/invoker_rem/book18/dragon_run.vnmclip",
+  "helper_idle_dmx": "models/invoker_rem/book18/anims/dragon_idle.dmx",
+  "helper_run_dmx": "models/invoker_rem/book18/anims/dragon_run.dmx",
+  "source_animations": [
+    "forge_spirit_idle",
+    "forge_spirit_run"
+  ],
+  "base": "staging/v28_compiled",
+  "live_game_tested": false,
+  "loose_book_model": "models/heroes_wip/familiar/familiar_pillow.vmdl",
+  "loose_book_dmx": "models/invoker_rem/book22/closed_book_loose.dmx",
+  "native_case_dmx": "models/invoker_rem/book27/skeletal_book.dmx",
+  "hero_source_before": "models/invoker_rem/hand22/body_no_static_orbs.dmx",
+  "clips": [
+    {
+      "name": "weapon_to_occ_idle",
+      "override": "models/heroes_wip/familiar/clips/weapon_to_occ_idle.vnmclip",
+      "dmx": "models/invoker_rem/book29/weapon_to_occ_idle.dmx"
+    },
+    {
+      "name": "out_of_combat_stand_idle",
+      "override": "models/heroes_wip/familiar/clips/out_of_combat_stand_idle.vnmclip",
+      "dmx": "models/invoker_rem/book29/out_of_combat_stand_idle.dmx"
+    }
+  ],
+  "guide_bone": "tail_8",
+  "guide_target": "tail_7",
+  "opening_delay_seconds": 0.5,
+  "source_book_frames": [
+    57,
+    75
+  ],
+  "opening_duration_seconds": 0.6,
+  "morph_steps": 8,
+  "particle_sources": [
+    "particles/invoker_rem/quas_attack/quas_launch_bloom_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_embers_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flakes_muzzle.vpcf",
+    "particles/invoker_rem/quas_attack/quas_launch_flash_muzzle.vpcf"
+  ],
+  "audio_targets": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c"
+  ],
+  "soundevents": [
+    "soundevents/hero/familiar.vsndevts"
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "rules": [
+    {
+      "pattern": "^pain_small_",
+      "topic": "pain / small hit",
+      "pool": [
+        "kidvoker_pain_03",
+        "kidvoker_pain_04",
+        "kidvoker_pain_05",
+        "kidvoker_pain_06",
+        "kidvoker_pain_07",
+        "kidvoker_pain_08",
+        "kidvoker_pain_09",
+        "kidvoker_pain_10",
+        "kidvoker_pain_11",
+        "kidvoker_pain_12"
+      ],
+      "tier": "core",
+      "reason": "Short pain vocalizations replace short hit reactions."
+    },
+    {
+      "pattern": "^pain_big_",
+      "topic": "pain / heavy hit",
+      "pool": [
+        "kidvoker_pain_01",
+        "kidvoker_pain_02",
+        "kidvo_la_pain_01",
+        "kidvo_la_pain_02",
+        "kidvo_la_pain_03"
+      ],
+      "tier": "core",
+      "reason": "Pain vocalizations remain pain reactions."
+    },
+    {
+      "pattern": "^pain_death_",
+      "topic": "death",
+      "pool": [
+        "kidvoker_death_01",
+        "kidvoker_death_02",
+        "kidvoker_death_08",
+        "kidvoker_death_14",
+        "kidvo_la_death_08",
+        "kidvo_la_death_11"
+      ],
+      "tier": "core",
+      "reason": "Death reactions use death dialogue; the original timing budget is retained."
+    },
+    {
+      "pattern": "^low_health_warning$",
+      "topic": "low health",
+      "pool": [
+        "kidvoker_death_14"
+      ],
+      "tier": "core",
+      "reason": "Direct illness/low-health wording match; the source line is originally a death response."
+    },
+    {
+      "pattern": "^(kill_anyhero_|melee_kill_)",
+      "topic": "kill / taunt",
+      "pool": [
+        "kidvoker_kill_08",
+        "kidvoker_kill_09",
+        "kidvoker_kill_11",
+        "kidvoker_kill_12",
+        "kidvoker_kill_13",
+        "kidvoker_kill_20",
+        "kidvoker_kill_25_02",
+        "kidvo_la_kill_01",
+        "kidvo_la_kill_02",
+        "kidvo_la_kill_13",
+        "kidvo_la_kill_14"
+      ],
+      "tier": "core",
+      "reason": "Generic kill reactions only; avoids naming a Dota hero or Ancient."
+    },
+    {
+      "pattern": "^revenge_kill$",
+      "topic": "revenge",
+      "pool": [
+        "kidvoker_attack_14"
+      ],
+      "tier": "core",
+      "reason": "A retaliation line about being bothered matches the revenge topic."
+    },
+    {
+      "pattern": "^end_streak$",
+      "topic": "ending enemy streak",
+      "pool": [
+        "kidvoker_kill_20",
+        "kidvoker_kill_08"
+      ],
+      "tier": "core",
+      "reason": "A short post-kill taunt fits ending an enemy streak."
+    },
+    {
+      "pattern": "^killstreak_(start|mid|high)_",
+      "topic": "kill streak / confidence",
+      "pool": [
+        "kidvoker_kill_01",
+        "kidvoker_kill_08",
+        "kidvoker_kill_19",
+        "kidvoker_kill_23",
+        "kidvo_la_kill_11_02",
+        "kidvoker_level_01"
+      ],
+      "tier": "core",
+      "reason": "Success and boastful confidence match streak responses; no numerical streak claims."
+    },
+    {
+      "pattern": "^pick_up_gold_",
+      "topic": "money / pickup",
+      "pool": [
+        "kidvo_la_bounty_01",
+        "kidvo_la_bounty_02_02",
+        "kidvo_la_lasthit_07"
+      ],
+      "tier": "core",
+      "reason": "Currency/reward lines match the souls pickup topic without naming another game currency."
+    },
+    {
+      "pattern": "^congrats_",
+      "topic": "congratulations",
+      "pool": [
+        "kidvoker_yes_02",
+        "kidvo_la_win_01",
+        "kidvoker_win_01"
+      ],
+      "tier": "core",
+      "reason": "Brief celebratory agreement; does not claim an entire match has ended."
+    },
+    {
+      "pattern": "^use_power3_",
+      "topic": "summon / friendly helper",
+      "pool": [
+        "kidvoker_ability_forgespirit_05",
+        "kidvoker_ability_forgespirit_06",
+        "kidvoker_ability_forgespirit_09",
+        "kidvo_la_ability_forgespirit_06_02",
+        "kidvo_la_ability_forgespirit_01"
+      ],
+      "tier": "core",
+      "reason": "Friend/helper summoning matches Rem; also matches the experimental dragon summon."
+    },
+    {
+      "pattern": "^ping_affermative_",
+      "topic": "yes / acknowledgement",
+      "pool": [
+        "kidvoker_yes_01",
+        "kidvoker_move_03",
+        "kidvoker_move_04"
+      ],
+      "tier": "core",
+      "reason": "Affirmation remains an affirmation."
+    },
+    {
+      "pattern": "^ping_negative_",
+      "topic": "no / refusal",
+      "pool": [
+        "kidvoker_no_01"
+      ],
+      "tier": "core",
+      "reason": "Negative reply remains negative."
+    },
+    {
+      "pattern": "^ping_thank_you_",
+      "topic": "thanks",
+      "pool": [
+        "kidvo_la_thanks_01",
+        "kidvoker_thanks_01"
+      ],
+      "tier": "core",
+      "reason": "Direct thanks-to-thanks replacement."
+    },
+    {
+      "pattern": "^ping_sorry_",
+      "topic": "apology",
+      "pool": [
+        "kidvoker_deny_07"
+      ],
+      "tier": "core",
+      "reason": "Explicit apology to a friend; source context is a Dota deny."
+    },
+    {
+      "pattern": "^ping_on_way$",
+      "topic": "on my way",
+      "pool": [
+        "kidvoker_move_16"
+      ],
+      "tier": "core",
+      "reason": "Direct on-my-way wording match."
+    },
+    {
+      "pattern": "^ping_going_in(?:_\\d+)?$",
+      "topic": "engage / moving in",
+      "pool": [
+        "kidvoker_attack_16",
+        "kidvoker_move_12",
+        "kidvoker_attack_17"
+      ],
+      "tier": "core",
+      "reason": "Brief commitment to engage or move in."
+    },
+    {
+      "pattern": "^ping_attack_enemy$",
+      "topic": "attack",
+      "pool": [
+        "kidvo_la_attack_01",
+        "kidvoker_attack_01"
+      ],
+      "tier": "core",
+      "reason": "Direct attack command."
+    },
+    {
+      "pattern": "^ping_wait$",
+      "topic": "wait",
+      "pool": [
+        "kidvoker_failure_03"
+      ],
+      "tier": "core",
+      "reason": "Hang-on request matches wait."
+    },
+    {
+      "pattern": "^ping_(?:ability\\d|item|health_nova|warp_stone|silence|refresher|rupture|stim_pack|glitch|kncokdown|rescue_beam|focus_lens|disarm_hex|slowing_hex|vortex_web)_not_ready(?:_alt)?$",
+      "topic": "cooldown / not ready",
+      "pool": [
+        "kidvoker_notyet_04",
+        "kidvoker_notyet_05",
+        "kidvoker_notyet_06",
+        "kidvo_la_notyet_04",
+        "kidvo_la_notyet_07"
+      ],
+      "tier": "core",
+      "reason": "Not-ready status remains correct; the spoken ability/item name is less specific."
+    },
+    {
+      "pattern": "^ping_use_warp_stone$",
+      "topic": "mobility item / blink",
+      "pool": [
+        "kidvo_la_blink_01",
+        "kidvoker_blink_01_02"
+      ],
+      "tier": "adaptation",
+      "reason": "Blink mobility analogy; Invoker names a different mobility item or effect."
+    },
+    {
+      "pattern": "^use_shadow_weave_",
+      "topic": "invisibility",
+      "pool": [
+        "kidvo_la_ability_ghostwalk_05",
+        "kidvoker_invis_01",
+        "kidvo_la_invis_01"
+      ],
+      "tier": "core",
+      "reason": "Invisibility topic; Ghost Walk source says he slips from sight."
+    },
+    {
+      "pattern": "^use_ice_blast_",
+      "topic": "ice / freeze",
+      "pool": [
+        "kidvo_la_ability_coldsnap_01",
+        "kidvo_la_ability_coldsnap_05"
+      ],
+      "tier": "adaptation",
+      "reason": "Same ice/control theme, but Cold Snap is not the name of the Deadlock item."
+    },
+    {
+      "pattern": "^use_silencer_",
+      "topic": "silence",
+      "pool": [
+        "kidvoker_notyet_12",
+        "kidvo_la_attack_11"
+      ],
+      "tier": "adaptation",
+      "reason": "Interruption theme; not a literal silence-item announcement."
+    },
+    {
+      "pattern": "^select_",
+      "topic": "hero selected / identity",
+      "pool": [
+        "kidvoker_spawn_14",
+        "kidvoker_spawn_15_02",
+        "kidvoker_spawn_03",
+        "kidvoker_intro_07",
+        "kidvoker_intro_10",
+        "kidvo_la_spawn_06"
+      ],
+      "tier": "adaptation",
+      "reason": "Recasts Rem selection dialogue as an Invoker introduction, rather than matching the original sleep/home topic."
+    },
+    {
+      "pattern": "^unselect_",
+      "topic": "rest / leaving selection",
+      "pool": [
+        "kidvoker_respawn_03"
+      ],
+      "tier": "adaptation",
+      "reason": "Five-more-minutes line matches sleep; it originated on respawn and may not fit every unselect context."
+    },
+    {
+      "pattern": "^use_power1_",
+      "topic": "hostile cast / repel",
+      "pool": [
+        "kidvoker_attack_04",
+        "kidvoker_attack_14",
+        "kidvo_la_ability_deafeningblast_06_02",
+        "kidvoker_attack_19"
+      ],
+      "tier": "adaptation",
+      "reason": "Hostile/repelling spell adaptation for the book throw; no exact pillow/book projectile line exists."
+    },
+    {
+      "pattern": "^use_power2_",
+      "topic": "tag along / ally / rest",
+      "pool": [
+        "kidvoker_ability_forgespirit_06",
+        "kidvoker_move_12",
+        "kidvoker_respawn_03"
+      ],
+      "tier": "adaptation",
+      "reason": "Friendship, joining or rest analogy; source spell is not Tag Along."
+    },
+    {
+      "pattern": "^use_power4_",
+      "topic": "sleep / ultimate cast",
+      "pool": [
+        "kidvoker_ability_invoke_01",
+        "kidvoker_ability_invoke_03",
+        "kidvo_la_ability_invoke_03"
+      ],
+      "tier": "adaptation",
+      "reason": "Generic spell-cast alternative only. Persona has no enemy-sleep command equivalent, so this is not in core."
+    },
+    {
+      "pattern": "^upgrade_power[1-4]_",
+      "topic": "ability upgraded / learning",
+      "pool": [
+        "kidvoker_level_06_02",
+        "kidvoker_level_14",
+        "kidvoker_ability_invoke_04",
+        "kidvoker_ability_invoke_07",
+        "kidvo_la_level_08",
+        "kidvo_la_level_07"
+      ],
+      "tier": "adaptation",
+      "reason": "Matches the upgrade event, but trades Rem ability-specific pillow/sleep/helper wording for magical learning."
+    },
+    {
+      "pattern": "^ap_reminder_",
+      "topic": "ability points / learning",
+      "pool": [
+        "kidvoker_level_14",
+        "kidvoker_kill_17"
+      ],
+      "tier": "adaptation",
+      "reason": "Learning/mastery topic; does not explicitly tell the player to spend points."
+    },
+    {
+      "pattern": "^t[1-4]_shop_reminder_",
+      "topic": "shop / purchasing",
+      "pool": [
+        "kidvoker_purch_01",
+        "kidvo_la_purch_03"
+      ],
+      "tier": "adaptation",
+      "reason": "Shopping topic, but purchase dialogue is not a literal reminder that souls are unspent."
+    }
+  ],
+  "exact": {
+    "familiar_ping_with_you": [
+      "kidvoker_ability_forgespirit_06",
+      "friendship / ally attachment",
+      "adaptation",
+      "Friendship analogy; a summoned friend is a different subject from an allied hero."
+    ],
+    "familiar_select_01": [
+      "kidvoker_respawn_03",
+      "sleepiness",
+      "core",
+      "Aw, just five more minutes matches reluctance to be awake."
+    ],
+    "familiar_select_09": [
+      "kidvoker_intro_14",
+      "pillow / orbs",
+      "adaptation",
+      "Persona actually mentions a pillow fort, but its full clip exceeds this short slot; retained as a candidate only if it fits."
+    ],
+    "familiar_parry_01": [
+      "kidvoker_notyet_10",
+      "leave me alone / defense",
+      "core",
+      "Direct request to leave it alone."
+    ],
+    "familiar_parry_02": [
+      "kidvoker_attack_14",
+      "retaliation / defense",
+      "core",
+      "A rebuke for being bothered fits a successful defensive parry."
+    ],
+    "familiar_parry_03": [
+      "kidvoker_notyet_12",
+      "leave me alone / defense",
+      "core",
+      "Leave-it-alone command matches do-not-touch intent."
+    ],
+    "familiar_interrupt_04": [
+      "kidvoker_no_02",
+      "interruption / refusal",
+      "core",
+      "Nu-uh becomes an emphatic no."
+    ],
+    "familiar_close_call_03": [
+      "kidvoker_death_14",
+      "close call / feeling unwell",
+      "core",
+      "Poor physical condition after a narrow escape; the source does not claim he has died."
+    ],
+    "familiar_use_power3_03": [
+      "kidvoker_ability_forgespirit_06",
+      "summon / friendly helper",
+      "core",
+      "Admiration/affection for the helper."
+    ],
+    "familiar_use_power3_04": [
+      "kidvoker_ability_forgespirit_05",
+      "summon / friendly helper",
+      "core",
+      "Friendship theme when creating a helper."
+    ],
+    "familiar_use_power3_08": [
+      "kidvoker_ability_forgespirit_09",
+      "summon / friendly helper",
+      "core",
+      "A friendly battle buddy replaces greeting helpers."
+    ],
+    "familiar_use_power3_09": [
+      "kidvo_la_ability_forgespirit_01",
+      "summon / friendly helper",
+      "core",
+      "Summons the dragon instead of asking the helper to come."
+    ],
+    "familiar_match_start_familiar_astro_convo01_02": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Identifies the replacement character as Carl. The other hero still addresses Rem."
+    ],
+    "familiar_match_start_familiar_astro_convo01_04": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Repeated name reply remains a repeated name reply."
+    ],
+    "familiar_match_start_familiar_dynamo_convo01_02": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Short character introduction; partner audio is unchanged."
+    ],
+    "familiar_match_start_familiar_gigawatt_convo03_02": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Short character-name reply; partner audio is unchanged."
+    ],
+    "familiar_match_start_familiar_unicorn_convo01_03": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Name reply in conversation."
+    ],
+    "familiar_match_start_familiar_unicorn_convo01_05": [
+      "kidvoker_spawn_14",
+      "conversation / name",
+      "core",
+      "Repeated name reply in conversation."
+    ],
+    "familiar_match_start_chessmaster_familiar_convo01_02": [
+      "kidvoker_no_01",
+      "conversation / no",
+      "core",
+      "Preserves the negative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_atlas_convo01_07": [
+      "kidvoker_yes_02",
+      "conversation / celebration",
+      "core",
+      "Preserves the positive celebratory response."
+    ],
+    "familiar_match_start_familiar_atlas_convo02_02": [
+      "kidvoker_yes_01",
+      "conversation / yes",
+      "core",
+      "Preserves an affirmative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_fencer_convo03_03": [
+      "kidvoker_no_01",
+      "conversation / no",
+      "core",
+      "Preserves the negative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_gigawatt_convo03_04": [
+      "kidvoker_move_24",
+      "conversation / why",
+      "core",
+      "Preserves the same question and existing scene timing."
+    ],
+    "familiar_match_start_familiar_necro_convo02_07": [
+      "kidvoker_yes_01",
+      "conversation / yes",
+      "core",
+      "Preserves an affirmative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_necro_convo03_05": [
+      "kidvoker_yes_01",
+      "conversation / yes",
+      "core",
+      "Preserves an affirmative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_priest_convo01_02": [
+      "kidvoker_yes_01",
+      "conversation / yes",
+      "core",
+      "Preserves an affirmative reply and existing scene timing."
+    ],
+    "familiar_match_start_familiar_unicorn_convo03_04": [
+      "kidvoker_thanks_01",
+      "conversation / thanks",
+      "core",
+      "Preserves gratitude and existing scene timing."
+    ],
+    "familiar_match_start_familiar_wraith_convo03_03": [
+      "kidvoker_move_24",
+      "conversation / why",
+      "core",
+      "Preserves the same question and existing scene timing."
+    ],
+    "familiar_match_start_ratking_familiar_convo01_05": [
+      "kidvoker_yes_01",
+      "conversation / yes",
+      "core",
+      "Preserves an affirmative reply and existing scene timing."
+    ]
+  },
+  "duration_policy": "replacement <= original duration; no audio manipulation"
+}

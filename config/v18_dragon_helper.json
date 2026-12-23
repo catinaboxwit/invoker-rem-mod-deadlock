@@ -1,0 +1,106 @@
+{
+  "source_bones": 47,
+  "helper_bones": 49,
+  "mapping": {
+    "pelvis": "pelvis",
+    "spine_0": "spine_0",
+    "spine_1": "spine_1",
+    "spine_2": "spine_2",
+    "clavicle_l": "clavicle_l",
+    "arm_upper_l": "arm_upper_l",
+    "arm_lower_l": "arm_lower_l",
+    "hand_l": "hand_l",
+    "finger_thumb_0_L": "finger_thumb_0_L",
+    "finger_thumb_1_L": "finger_thumb_1_L",
+    "finger_index_0_L": "finger_index_0_L",
+    "finger_index_1_L": "finger_index_1_L",
+    "finger_pinky_meta_L": "finger_pinky_meta_L",
+    "finger_pinky_0_L": "finger_pinky_0_L",
+    "finger_pinky_1_L": "finger_pinky_1_L",
+    "wing_0_L": "wing_0_L",
+    "wing_1_L": "wing_1_L",
+    "clavicle_r": "clavicle_r",
+    "arm_upper_r": "arm_upper_r",
+    "arm_lower_r": "arm_lower_r",
+    "hand_r": "hand_r",
+    "finger_thumb_0_R": "finger_thumb_0_R",
+    "finger_thumb_1_R": "finger_thumb_1_R",
+    "finger_pinky_meta_R": "finger_pinky_meta_R",
+    "finger_pinky_0_R": "finger_pinky_0_R",
+    "finger_pinky_1_R": "finger_pinky_1_R",
+    "finger_index_0_R": "finger_index_0_R",
+    "finger_index_1_R": "finger_index_1_R",
+    "wing_0_R": "wing_0_R",
+    "wing_1_R": "wing_1_R",
+    "neck_0": "neck_0",
+    "head": "head",
+    "jaw_0": "jaw_0",
+    "tummy_0": "tummy_0",
+    "leg_upper_R": "leg_upper_R",
+    "leg_lower_R": "leg_lower_R",
+    "ankle_R": "ankle_R",
+    "ball_R": "ball_R",
+    "leg_upper_L": "leg_upper_L",
+    "leg_lower_L": "leg_lower_L",
+    "ankle_L": "ankle_L",
+    "ball_L": "ball_L",
+    "tail_0": "tail_0",
+    "tail_1": "tail_1",
+    "tail_2": "tail_2",
+    "tail_3": "tail_3",
+    "tail_4": "tail_4"
+  },
+  "uniform_scale": 0.14475149085127484,
+  "fit_offset_m": [
+    -1.2941791638354516e-08,
+    -0.08408710360527039,
+    -0.08281077444553375
+  ],
+  "source_rig_world": [
+    [
+      0.9999999403953552,
+      1.2129436630507512e-15,
+      1.2129439806881064e-15,
+      0.0
+    ],
+    [
+      -1.2129436630507512e-15,
+      0.9999999403953552,
+      1.5957225105961794e-15,
+      0.0
+    ],
+    [
+      -1.2129439806881064e-15,
+      -1.5957225105961794e-15,
+      0.9999999403953552,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "normal_tail_unchanged_proportions": true,
+  "original_skin_and_bind_frames_preserved": true,
+  "height_m": 0.45,
+  "mesh_vertices": 3486,
+  "clips": [
+    {
+      "source": "forge_spirit_idle",
+      "action": "dragon_idle",
+      "frames": 191,
+      "fps": 30,
+      "duration": 6.333333333333333
+    },
+    {
+      "source": "forge_spirit_run",
+      "action": "dragon_run",
+      "frames": 60,
+      "fps": 30,
+      "duration": 1.9666666666666666
+    }
+  ],
+  "object_transform_tracks_removed": true
+}

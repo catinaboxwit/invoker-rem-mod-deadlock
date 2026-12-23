@@ -1,0 +1,101 @@
+{
+  "version": "0.1.0-runtime-test.36-reading-orbs-book-fit",
+  "content": "C:\\dev\\tools\\Reduced_CSDK_13\\content\\citadel_addons\\invoker_rem_reading36",
+  "game": "C:\\dev\\tools\\Reduced_CSDK_13\\game\\citadel_addons\\invoker_rem_reading36",
+  "hero_model": "models/heroes_wip/familiar/familiar_wip.vmdl",
+  "hero_dmx": "models/invoker_rem/reading36/body_orb_state.dmx",
+  "helper_model": "models/abilities/familiar/familiar_helper_npc.vmdl",
+  "helper_ui": "models/heroes_wip/familiar/helper/familiar_helper_hero_select.vmdl",
+  "helper_dmx": "models/invoker_rem/book18/dragon_helper.dmx",
+  "helper_skeleton": "models/invoker_rem/book18/dragon_helper.vnmskel",
+  "helper_graph": "animgraphs/invoker_rem/book18/dragon_helper.vnmgraph",
+  "helper_idle": "models/invoker_rem/book18/dragon_idle.vnmclip",
+  "helper_run": "models/invoker_rem/book18/dragon_run.vnmclip",
+  "helper_idle_dmx": "models/invoker_rem/book18/anims/dragon_idle.dmx",
+  "helper_run_dmx": "models/invoker_rem/book18/anims/dragon_run.dmx",
+  "source_animations": [
+    "forge_spirit_idle",
+    "forge_spirit_run"
+  ],
+  "base": "staging/v35_compiled",
+  "live_game_tested": false,
+  "loose_book_model": "models/heroes_wip/familiar/familiar_pillow.vmdl",
+  "loose_book_dmx": "models/invoker_rem/book22/closed_book_loose.dmx",
+  "native_case_dmx": "models/invoker_rem/reading36/book_fitted_straps.dmx",
+  "hero_source_before": "models/invoker_rem/hand22/body_no_static_orbs.dmx",
+  "clips": [],
+  "guide_bone": "tail_8",
+  "guide_target": "tail_7",
+  "opening_delay_seconds": 0.5,
+  "source_book_frames": [
+    57,
+    75
+  ],
+  "opening_duration_seconds": 0.6,
+  "morph_steps": 8,
+  "particle_sources": [
+    "particles/weapon_fx/familiar/familiar_muzzle_flash.vpcf",
+    "particles/invoker_rem/quas_attack/quas_glow.vpcf"
+  ],
+  "audio_targets": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.vsnd_c",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.vsnd_c",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.vsnd_c",
+    "sounds/invoker_rem/projectile31/silent_whiz.vsnd_c"
+  ],
+  "soundevents": [
+    "soundevents/hero/familiar.vsndevts"
+  ],
+  "audio_sources": [
+    "sounds/weapons/familiar/familiar_wpn_fire_01.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_02.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_03.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_04.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_05.wav",
+    "sounds/weapons/familiar/familiar_wpn_fire_06.wav",
+    "sounds/weapons/familiar/familiar_wpn_last_shot_01.wav",
+    "sounds/invoker_rem/projectile31/invoker_projectile_impact.wav",
+    "sounds/invoker_rem/projectile31/silent_whiz.wav"
+  ],
+  "native_patches": [
+    "scripts/abilities.vdata_c"
+  ],
+  "seeds": [
+    "models/heroes_wip/familiar/familiar_wip.vmdl",
+    "particles/invoker_rem/reading36/guide_0.vpcf",
+    "particles/invoker_rem/reading36/guide_1.vpcf",
+    "particles/invoker_rem/reading36/guide_2.vpcf",
+    "particles/invoker_rem/reading36/guide_3.vpcf",
+    "particles/invoker_rem/reading36/guide_4.vpcf",
+    "particles/invoker_rem/reading36/quas_model.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_ice.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_mist.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_flakes_c.vpcf",
+    "particles/invoker_rem/reading36/quas_orb_light.vpcf",
+    "particles/invoker_rem/reading36/quas_orbit.vpcf",
+    "particles/invoker_rem/reading36/wex_model.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_electric.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_sparks_b.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_sparks.vpcf",
+    "particles/invoker_rem/reading36/wex_orb_light.vpcf",
+    "particles/invoker_rem/reading36/wex_orbit.vpcf",
+    "particles/invoker_rem/reading36/exort_model.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_glow.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_fire.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_embers.vpcf",
+    "particles/invoker_rem/reading36/exort_orb_light.vpcf",
+    "particles/invoker_rem/reading36/exort_orbit.vpcf",
+    "particles/invoker_rem/reading36/layout.vpcf",
+    "particles/invoker_rem/hand22/hand_orbit.vpcf"
+  ],
+  "vessel_status": "Replaced by Octarine courier-shell mesh; shared soul-container resource",
+  "container_model": "models/props_gameplay/soul_container/soul_container.vmdl",
+  "container_material": "models/invoker_rem/octarine35/octarine_core.vmat"
+}

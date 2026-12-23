@@ -1,0 +1,19 @@
+VERSION 1.0
+PLAINTEXT
+{
+}
+WORDS
+{
+	WORD hm 0.288 0.784
+	{
+		104 h 0.288 0.592 1
+		109 m 0.592 0.784 1
+	}
+}
+EMPHASIS
+{
+}
+OPTIONS
+{
+	voice_duck 0
+}
